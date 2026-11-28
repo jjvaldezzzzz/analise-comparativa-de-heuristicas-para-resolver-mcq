@@ -1,0 +1,58 @@
+[
+  {
+    "id": 13,
+    "disciplina": "Análise e Complexidade de Algoritmos",
+    "assunto": "Busca em Grafos e Componentes Fortemente Conexos",
+    "enunciado": "O algoritmo de Kosaraju determina os componentes fortemente conexos (SCCs) de um grafo direcionado G = (V, E) em tempo linear O(|V| + |E|) combinando duas passagens de Busca em Profundidade (DFS) sobre G e sobre seu grafo transposto G^T. Considerando a ordem correta de execução dessas buscas e as propriedades estruturais da condensação de G, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Executa-se uma DFS em G para ordenar os vértices por ordem decrescente de tempo de término (post-order reverso) e, em seguida, executa-se uma DFS em G^T processando os vértices nessa ordem, de modo que cada árvore da segunda busca corresponda exatamente a um componente fortemente conexo.",
+      "B": "Executa-se inicialmente uma DFS em G^T para identificar os vértices de grau de saída nulo e, em seguida, executa-se uma busca em largura sobre G sem necessidade de inverter a direção das arestas.",
+      "C": "O algoritmo de Kosaraju requer que o grafo direcionado G seja acíclico (DAG) como pré-requisito, pois a presença de arestas de retorno no grafo transposto impede a partição em componentes disjuntos.",
+      "D": "A segunda passagem de DFS em G^T deve processar os vértices em ordem crescente de tempo de descoberta (pre-order) da primeira busca para garantir que cada árvore cubra apenas um componente fortemente conexo.",
+      "E": "Em um grafo direcionado, dois vértices u e v pertencem ao mesmo componente fortemente conexo se, e somente se, existe um caminho direcionado de u até v, dispensando a existência de um caminho de v até u."
+    },
+    "gabarito": "A"
+  },
+  {
+    "id": 18,
+    "disciplina": "Análise e Complexidade de Algoritmos",
+    "assunto": "Complexidade de Espaço (PSPACE e NPSPACE)",
+    "enunciado": "Na teoria da complexidade espacial, classes como L, NL, PSPACE e NPSPACE relacionam o consumo de memória de máquinas de Turing determinísticas e não determinísticas em função do tamanho n da entrada. Sobre as propriedades e inclusões conhecidas entre essas classes, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pelo Teorema de Immerman-Szelepcsényi, a classe NL é fechada sob complemento (NL = co-NL), o que estabelece que a não alcançabilidade entre dois vértices em um grafo direcionado pertence a NL.",
+      "B": "A classe PSPACE está estritamente contida na classe P, pois qualquer algoritmo que utiliza espaço polinomial executa no máximo um número polinomial de passos elementares.",
+      "C": "A definição de completude para a classe PSPACE exige reduções em tempo exponencial, uma vez que reduções em espaço logarítmico ou tempo polinomial não preservam a pertinência a PSPACE.",
+      "D": "O Teorema da Hierarquia de Espaço estabelece que máquinas de Turing determinísticas com espaço O(n²) decidem exatamente o mesmo conjunto de linguagens que máquinas determinísticas com espaço O(n).",
+      "E": "Na definição da classe L (espaço logarítmico determinístico), a fita de entrada somente leitura é contabilizada dentro do limite O(log n) permitido para a memória de trabalho."
+    },
+    "gabarito": "A"
+  },
+  {
+    "id": 80,
+    "disciplina": "Sistemas Distribuídos e Paralelos",
+    "assunto": "Tabelas Hash Distribuídas (DHT) e Hashing Consistente",
+    "enunciado": "Em redes par-a-par (P2P) estruturadas baseadas em Tabelas Hash Distribuídas (DHTs), como Kademlia, os identificadores de nós e chaves compartilham um espaço uniforme e as mensagens de roteamento localizam os responsáveis pelas chaves de forma descentralizada. Sobre a métrica de distância e a organização das tabelas de roteamento no Kademlia, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O Kademlia mensura a distância entre dois identificadores no espaço de chaves por meio da operação lógica XOR bit a bit, cuja simetria faz com que consultas que convergem para um mesmo identificador atravessem caminhos com estruturas equivalentes.",
+      "B": "No protocolo Kademlia, cada nó mantém uma tabela de roteamento única ordenada por latência física real de rede, dispensando partições logarítmicas por prefixo comum de bits.",
+      "C": "A distância baseada em XOR no Kademlia não é simétrica, exigindo que cada nó armazene duas tabelas distintas para encaminhar requisições de leitura e de escrita.",
+      "D": "As buscas de nós e valores no Kademlia são estritamente síncronas e sequenciais, impedindo o envio concorrente de consultas a múltiplos nós candidatos em cada passo da rota.",
+      "E": "Nos k-buckets do Kademlia, os nós mais antigos e continuamente responsivos são substituídos imediatamente por qualquer novo nó que ingresse na rede, priorizando a rotatividade máxima."
+    },
+    "gabarito": "A"
+  },
+  {
+    "id": 92,
+    "disciplina": "Sistemas Operacionais",
+    "assunto": "Sistemas de Arquivos e Alocação em Disco",
+    "enunciado": "Sistemas de arquivos contemporâneos de alto desempenho, como XFS, Btrfs e ZFS, empregam técnicas como alocação baseada em extensões (extents) e Copy-on-Write (CoW) para lidar com grandes volumes de dados e reduzir a fragmentação. Sobre essas abordagens, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Uma extensão (extent) representa um intervalo contíguo de blocos físicos especificado por um bloco inicial e um comprimento, reduzindo o tamanho dos metadados de mapeamento para arquivos grandes em comparação a ponteiros individuais por bloco.",
+      "B": "Em sistemas de arquivos baseados em Copy-on-Write (CoW), a atualização de um bloco existente sobrescreve obrigatoriamente o mesmo endereço físico no disco sem alocar novos blocos.",
+      "C": "A criação de snapshots em sistemas de arquivos Copy-on-Write exige duplicar fisicamente todos os blocos de dados do volume antes que qualquer operação de escrita possa continuar.",
+      "D": "A alocação por extensões elimina a necessidade de registrar a disponibilidade de blocos livres no sistema de arquivos, tornando desnecessárias estruturas de controle de espaço livre.",
+      "E": "O uso de árvores B ou B+ para gerenciar extensões e espaços livres degrada a busca por intervalos contíguos para tempo linear proporcional ao tamanho total do disco."
+    },
+    "gabarito": "A"
+  }
+]

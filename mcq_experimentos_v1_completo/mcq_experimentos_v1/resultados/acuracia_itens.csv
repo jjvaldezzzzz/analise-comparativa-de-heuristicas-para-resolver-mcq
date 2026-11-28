@@ -1,0 +1,2401 @@
+id,origem,fonte,disciplina,metodo,candidatos,gabarito,prob_acerto
+ENADE_2014_b1_prova_22,institucional,ENADE,Análise e Complexidade de Algoritmos,H0,ABCDE,E,0.2
+ENADE_2014_b1_prova_22,institucional,ENADE,Análise e Complexidade de Algoritmos,H1,E,E,1.0
+ENADE_2014_b1_prova_22,institucional,ENADE,Análise e Complexidade de Algoritmos,H2,ABCDE,E,0.2
+ENADE_2014_b1_prova_22,institucional,ENADE,Análise e Complexidade de Algoritmos,H3,E,E,1.0
+ENADE_2014_b1_prova_22,institucional,ENADE,Análise e Complexidade de Algoritmos,H4,E,E,1.0
+ENADE_2014_b1_prova_22,institucional,ENADE,Análise e Complexidade de Algoritmos,H5,E,E,1.0
+ENADE_2014_b1_prova_30,institucional,ENADE,Análise e Complexidade de Algoritmos,H0,ABCDE,A,0.2
+ENADE_2014_b1_prova_30,institucional,ENADE,Análise e Complexidade de Algoritmos,H1,E,A,0.0
+ENADE_2014_b1_prova_30,institucional,ENADE,Análise e Complexidade de Algoritmos,H2,ABCDE,A,0.2
+ENADE_2014_b1_prova_30,institucional,ENADE,Análise e Complexidade de Algoritmos,H3,E,A,0.0
+ENADE_2014_b1_prova_30,institucional,ENADE,Análise e Complexidade de Algoritmos,H4,E,A,0.0
+ENADE_2014_b1_prova_30,institucional,ENADE,Análise e Complexidade de Algoritmos,H5,E,A,0.0
+ENADE_2017_e1_prova_24,institucional,ENADE,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+ENADE_2017_e1_prova_24,institucional,ENADE,Análise e Complexidade de Algoritmos,H1,A,B,0.0
+ENADE_2017_e1_prova_24,institucional,ENADE,Análise e Complexidade de Algoritmos,H2,ABCDE,B,0.2
+ENADE_2017_e1_prova_24,institucional,ENADE,Análise e Complexidade de Algoritmos,H3,A,B,0.0
+ENADE_2017_e1_prova_24,institucional,ENADE,Análise e Complexidade de Algoritmos,H4,A,B,0.0
+ENADE_2017_e1_prova_24,institucional,ENADE,Análise e Complexidade de Algoritmos,H5,A,B,0.0
+POSCOMP_2014_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+POSCOMP_2014_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,AB,B,0.5
+POSCOMP_2014_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,B,0.2
+POSCOMP_2014_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,AB,B,0.5
+POSCOMP_2014_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,AB,B,0.5
+POSCOMP_2014_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,AB,B,0.5
+POSCOMP_2015_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+POSCOMP_2015_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,AE,C,0.0
+POSCOMP_2015_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,C,0.2
+POSCOMP_2015_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,AE,C,0.0
+POSCOMP_2015_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,AE,C,0.0
+POSCOMP_2015_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,AE,C,0.0
+POSCOMP_2015_mestrado/doutorado_26,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+POSCOMP_2015_mestrado/doutorado_26,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,BCDE,B,0.25
+POSCOMP_2015_mestrado/doutorado_26,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,B,0.2
+POSCOMP_2015_mestrado/doutorado_26,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,BCDE,B,0.25
+POSCOMP_2015_mestrado/doutorado_26,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,BCDE,B,0.25
+POSCOMP_2015_mestrado/doutorado_26,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,BCDE,B,0.25
+POSCOMP_2015_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+POSCOMP_2015_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,C,C,1.0
+POSCOMP_2015_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,C,0.2
+POSCOMP_2015_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,C,C,1.0
+POSCOMP_2015_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,C,C,1.0
+POSCOMP_2015_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,C,C,1.0
+POSCOMP_2017_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+POSCOMP_2017_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,ABCDE,B,0.2
+POSCOMP_2017_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,B,0.2
+POSCOMP_2017_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,ABCDE,B,0.2
+POSCOMP_2017_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,ABCDE,B,0.2
+POSCOMP_2017_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,ABCDE,B,0.2
+POSCOMP_2017_mestrado/doutorado_25,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+POSCOMP_2017_mestrado/doutorado_25,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,DE,C,0.0
+POSCOMP_2017_mestrado/doutorado_25,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,C,0.2
+POSCOMP_2017_mestrado/doutorado_25,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,DE,C,0.0
+POSCOMP_2017_mestrado/doutorado_25,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,DE,C,0.0
+POSCOMP_2017_mestrado/doutorado_25,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,DE,C,0.0
+POSCOMP_2017_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+POSCOMP_2017_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,A,B,0.0
+POSCOMP_2017_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,B,0.2
+POSCOMP_2017_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,A,B,0.0
+POSCOMP_2017_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,A,B,0.0
+POSCOMP_2017_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,A,B,0.0
+POSCOMP_2018_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,A,0.2
+POSCOMP_2018_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,AB,A,0.5
+POSCOMP_2018_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,A,0.2
+POSCOMP_2018_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,AB,A,0.5
+POSCOMP_2018_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,AB,A,0.5
+POSCOMP_2018_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,AB,A,0.5
+POSCOMP_2018_mestrado/doutorado_32,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,E,0.2
+POSCOMP_2018_mestrado/doutorado_32,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,B,E,0.0
+POSCOMP_2018_mestrado/doutorado_32,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ACDE,E,0.25
+POSCOMP_2018_mestrado/doutorado_32,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,E,E,1.0
+POSCOMP_2018_mestrado/doutorado_32,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,E,E,1.0
+POSCOMP_2018_mestrado/doutorado_32,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,E,E,1.0
+POSCOMP_2018_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+POSCOMP_2018_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,BCDE,B,0.25
+POSCOMP_2018_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,B,0.2
+POSCOMP_2018_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,BCDE,B,0.25
+POSCOMP_2018_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,BCDE,B,0.25
+POSCOMP_2018_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,BCDE,B,0.25
+POSCOMP_2018_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+POSCOMP_2018_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,C,C,1.0
+POSCOMP_2018_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ADE,C,0.0
+POSCOMP_2018_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,E,C,0.0
+POSCOMP_2018_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,E,C,0.0
+POSCOMP_2018_mestrado/doutorado_37,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,E,C,0.0
+POSCOMP_2019_mestrado/doutorado_24,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+POSCOMP_2019_mestrado/doutorado_24,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,BCE,C,0.3333333333333333
+POSCOMP_2019_mestrado/doutorado_24,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,C,0.2
+POSCOMP_2019_mestrado/doutorado_24,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,BCE,C,0.3333333333333333
+POSCOMP_2019_mestrado/doutorado_24,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,BCE,C,0.3333333333333333
+POSCOMP_2019_mestrado/doutorado_24,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,BCE,C,0.3333333333333333
+POSCOMP_2019_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+POSCOMP_2019_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,D,C,0.0
+POSCOMP_2019_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCE,C,0.25
+POSCOMP_2019_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,ABCE,C,0.25
+POSCOMP_2019_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,ABCE,C,0.25
+POSCOMP_2019_mestrado/doutorado_36,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,ABCE,C,0.25
+POSCOMP_2023_mestrado/doutorado_21,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,E,0.2
+POSCOMP_2023_mestrado/doutorado_21,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,E,E,1.0
+POSCOMP_2023_mestrado/doutorado_21,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,E,0.2
+POSCOMP_2023_mestrado/doutorado_21,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,E,E,1.0
+POSCOMP_2023_mestrado/doutorado_21,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,E,E,1.0
+POSCOMP_2023_mestrado/doutorado_21,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,E,E,1.0
+POSCOMP_2023_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,E,0.2
+POSCOMP_2023_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,E,E,1.0
+POSCOMP_2023_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,E,E,1.0
+POSCOMP_2023_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,E,E,1.0
+POSCOMP_2023_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,E,E,1.0
+POSCOMP_2023_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,E,E,1.0
+POSCOMP_2023_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,E,0.2
+POSCOMP_2023_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,B,E,0.0
+POSCOMP_2023_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABC,E,0.0
+POSCOMP_2023_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,B,E,0.0
+POSCOMP_2023_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,B,E,0.0
+POSCOMP_2023_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,B,E,0.0
+POSCOMP_2023_mestrado/doutorado_26,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+POSCOMP_2023_mestrado/doutorado_26,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,DE,C,0.0
+POSCOMP_2023_mestrado/doutorado_26,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,C,0.2
+POSCOMP_2023_mestrado/doutorado_26,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,DE,C,0.0
+POSCOMP_2023_mestrado/doutorado_26,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,DE,C,0.0
+POSCOMP_2023_mestrado/doutorado_26,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,DE,C,0.0
+POSCOMP_2023_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,A,0.2
+POSCOMP_2023_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,A,A,1.0
+POSCOMP_2023_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,A,0.2
+POSCOMP_2023_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,A,A,1.0
+POSCOMP_2023_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,A,A,1.0
+POSCOMP_2023_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,A,A,1.0
+POSCOMP_2023_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,E,B,0.0
+POSCOMP_2023_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,E,B,0.0
+POSCOMP_2023_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,E,B,0.0
+POSCOMP_2023_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,E,B,0.0
+POSCOMP_2024_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,E,0.2
+POSCOMP_2024_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,E,E,1.0
+POSCOMP_2024_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,E,0.2
+POSCOMP_2024_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,E,E,1.0
+POSCOMP_2024_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,E,E,1.0
+POSCOMP_2024_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,E,E,1.0
+POSCOMP_2024_mestrado/doutorado_40,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,A,0.2
+POSCOMP_2024_mestrado/doutorado_40,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,A,A,1.0
+POSCOMP_2024_mestrado/doutorado_40,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ACD,A,0.3333333333333333
+POSCOMP_2024_mestrado/doutorado_40,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,A,A,1.0
+POSCOMP_2024_mestrado/doutorado_40,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,A,A,1.0
+POSCOMP_2024_mestrado/doutorado_40,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,A,A,1.0
+POSCOMP_2024_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+POSCOMP_2024_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,BCE,C,0.3333333333333333
+POSCOMP_2024_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,C,0.2
+POSCOMP_2024_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,BCE,C,0.3333333333333333
+POSCOMP_2024_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,BCE,C,0.3333333333333333
+POSCOMP_2024_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,BCE,C,0.3333333333333333
+POSCOMP_2024_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,A,0.2
+POSCOMP_2024_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,ABCDE,A,0.2
+POSCOMP_2024_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,A,0.2
+POSCOMP_2024_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,ABCDE,A,0.2
+POSCOMP_2024_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,ABCDE,A,0.2
+POSCOMP_2024_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,ABCDE,A,0.2
+POSCOMP_2024_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+POSCOMP_2024_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,CE,B,0.0
+POSCOMP_2024_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,B,0.2
+POSCOMP_2024_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,CE,B,0.0
+POSCOMP_2024_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,CE,B,0.0
+POSCOMP_2024_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,CE,B,0.0
+POSCOMP_2025_mestrado/doutorado_21,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+POSCOMP_2025_mestrado/doutorado_21,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,CD,C,0.5
+POSCOMP_2025_mestrado/doutorado_21,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,C,0.2
+POSCOMP_2025_mestrado/doutorado_21,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,CD,C,0.5
+POSCOMP_2025_mestrado/doutorado_21,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,CD,C,0.5
+POSCOMP_2025_mestrado/doutorado_21,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,CD,C,0.5
+POSCOMP_2025_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+POSCOMP_2025_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,B,B,1.0
+POSCOMP_2025_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,B,0.2
+POSCOMP_2025_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,B,B,1.0
+POSCOMP_2025_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,B,B,1.0
+POSCOMP_2025_mestrado/doutorado_22,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,B,B,1.0
+POSCOMP_2025_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,D,0.2
+POSCOMP_2025_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,ADE,D,0.3333333333333333
+POSCOMP_2025_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,D,0.2
+POSCOMP_2025_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,ADE,D,0.3333333333333333
+POSCOMP_2025_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,ADE,D,0.3333333333333333
+POSCOMP_2025_mestrado/doutorado_23,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,ADE,D,0.3333333333333333
+POSCOMP_2025_mestrado/doutorado_24,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,A,0.2
+POSCOMP_2025_mestrado/doutorado_24,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,E,A,0.0
+POSCOMP_2025_mestrado/doutorado_24,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,A,0.2
+POSCOMP_2025_mestrado/doutorado_24,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,E,A,0.0
+POSCOMP_2025_mestrado/doutorado_24,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,E,A,0.0
+POSCOMP_2025_mestrado/doutorado_24,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,E,A,0.0
+POSCOMP_2025_mestrado/doutorado_47,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,A,0.2
+POSCOMP_2025_mestrado/doutorado_47,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,AB,A,0.5
+POSCOMP_2025_mestrado/doutorado_47,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,A,0.2
+POSCOMP_2025_mestrado/doutorado_47,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,AB,A,0.5
+POSCOMP_2025_mestrado/doutorado_47,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,AB,A,0.5
+POSCOMP_2025_mestrado/doutorado_47,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,AB,A,0.5
+POSCOMP_2025_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+POSCOMP_2025_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,B,B,1.0
+POSCOMP_2025_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,B,0.2
+POSCOMP_2025_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,B,B,1.0
+POSCOMP_2025_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,B,B,1.0
+POSCOMP_2025_mestrado/doutorado_48,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,B,B,1.0
+POSCOMP_2025_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,A,0.2
+POSCOMP_2025_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,BCDE,A,0.0
+POSCOMP_2025_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,A,0.2
+POSCOMP_2025_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,BCDE,A,0.0
+POSCOMP_2025_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,BCDE,A,0.0
+POSCOMP_2025_mestrado/doutorado_49,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,BCDE,A,0.0
+POSCOMP_2025_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+POSCOMP_2025_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H1,CDE,C,0.3333333333333333
+POSCOMP_2025_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H2,ABCDE,C,0.2
+POSCOMP_2025_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H3,CDE,C,0.3333333333333333
+POSCOMP_2025_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H4,CDE,C,0.3333333333333333
+POSCOMP_2025_mestrado/doutorado_50,institucional,POSCOMP,Análise e Complexidade de Algoritmos,H5,CDE,C,0.3333333333333333
+ENADE_2005_b1_prova_11,institucional,ENADE,Arquitetura de Computadores,H0,ABCDE,A,0.2
+ENADE_2005_b1_prova_11,institucional,ENADE,Arquitetura de Computadores,H1,D,A,0.0
+ENADE_2005_b1_prova_11,institucional,ENADE,Arquitetura de Computadores,H2,ABE,A,0.3333333333333333
+ENADE_2005_b1_prova_11,institucional,ENADE,Arquitetura de Computadores,H3,B,A,0.0
+ENADE_2005_b1_prova_11,institucional,ENADE,Arquitetura de Computadores,H4,B,A,0.0
+ENADE_2005_b1_prova_11,institucional,ENADE,Arquitetura de Computadores,H5,B,A,0.0
+ENADE_2005_b1_prova_41,institucional,ENADE,Arquitetura de Computadores,H0,ABCDE,C,0.2
+ENADE_2005_b1_prova_41,institucional,ENADE,Arquitetura de Computadores,H1,E,C,0.0
+ENADE_2005_b1_prova_41,institucional,ENADE,Arquitetura de Computadores,H2,ABCDE,C,0.2
+ENADE_2005_b1_prova_41,institucional,ENADE,Arquitetura de Computadores,H3,E,C,0.0
+ENADE_2005_b1_prova_41,institucional,ENADE,Arquitetura de Computadores,H4,E,C,0.0
+ENADE_2005_b1_prova_41,institucional,ENADE,Arquitetura de Computadores,H5,E,C,0.0
+POSCOMP_2010_mestrado/doutorado_33,institucional,POSCOMP,Arquitetura de Computadores,H0,ABCDE,C,0.2
+POSCOMP_2010_mestrado/doutorado_33,institucional,POSCOMP,Arquitetura de Computadores,H1,ABCDE,C,0.2
+POSCOMP_2010_mestrado/doutorado_33,institucional,POSCOMP,Arquitetura de Computadores,H2,ABCDE,C,0.2
+POSCOMP_2010_mestrado/doutorado_33,institucional,POSCOMP,Arquitetura de Computadores,H3,ABCDE,C,0.2
+POSCOMP_2010_mestrado/doutorado_33,institucional,POSCOMP,Arquitetura de Computadores,H4,ABCDE,C,0.2
+POSCOMP_2010_mestrado/doutorado_33,institucional,POSCOMP,Arquitetura de Computadores,H5,ABCDE,C,0.2
+POSCOMP_2013_mestrado/doutorado_45,institucional,POSCOMP,Arquitetura de Computadores,H0,ABCDE,E,0.2
+POSCOMP_2013_mestrado/doutorado_45,institucional,POSCOMP,Arquitetura de Computadores,H1,E,E,1.0
+POSCOMP_2013_mestrado/doutorado_45,institucional,POSCOMP,Arquitetura de Computadores,H2,ABCDE,E,0.2
+POSCOMP_2013_mestrado/doutorado_45,institucional,POSCOMP,Arquitetura de Computadores,H3,E,E,1.0
+POSCOMP_2013_mestrado/doutorado_45,institucional,POSCOMP,Arquitetura de Computadores,H4,E,E,1.0
+POSCOMP_2013_mestrado/doutorado_45,institucional,POSCOMP,Arquitetura de Computadores,H5,E,E,1.0
+POSCOMP_2014_mestrado/doutorado_49,institucional,POSCOMP,Arquitetura de Computadores,H0,ABCDE,B,0.2
+POSCOMP_2014_mestrado/doutorado_49,institucional,POSCOMP,Arquitetura de Computadores,H1,E,B,0.0
+POSCOMP_2014_mestrado/doutorado_49,institucional,POSCOMP,Arquitetura de Computadores,H2,ABCDE,B,0.2
+POSCOMP_2014_mestrado/doutorado_49,institucional,POSCOMP,Arquitetura de Computadores,H3,E,B,0.0
+POSCOMP_2014_mestrado/doutorado_49,institucional,POSCOMP,Arquitetura de Computadores,H4,E,B,0.0
+POSCOMP_2014_mestrado/doutorado_49,institucional,POSCOMP,Arquitetura de Computadores,H5,E,B,0.0
+POSCOMP_2015_mestrado/doutorado_48,institucional,POSCOMP,Arquitetura de Computadores,H0,ABCDE,D,0.2
+POSCOMP_2015_mestrado/doutorado_48,institucional,POSCOMP,Arquitetura de Computadores,H1,BD,D,0.5
+POSCOMP_2015_mestrado/doutorado_48,institucional,POSCOMP,Arquitetura de Computadores,H2,ABCDE,D,0.2
+POSCOMP_2015_mestrado/doutorado_48,institucional,POSCOMP,Arquitetura de Computadores,H3,BD,D,0.5
+POSCOMP_2015_mestrado/doutorado_48,institucional,POSCOMP,Arquitetura de Computadores,H4,BD,D,0.5
+POSCOMP_2015_mestrado/doutorado_48,institucional,POSCOMP,Arquitetura de Computadores,H5,BD,D,0.5
+POSCOMP_2016_mestrado/doutorado_49,institucional,POSCOMP,Arquitetura de Computadores,H0,ABCDE,B,0.2
+POSCOMP_2016_mestrado/doutorado_49,institucional,POSCOMP,Arquitetura de Computadores,H1,C,B,0.0
+POSCOMP_2016_mestrado/doutorado_49,institucional,POSCOMP,Arquitetura de Computadores,H2,ABCDE,B,0.2
+POSCOMP_2016_mestrado/doutorado_49,institucional,POSCOMP,Arquitetura de Computadores,H3,C,B,0.0
+POSCOMP_2016_mestrado/doutorado_49,institucional,POSCOMP,Arquitetura de Computadores,H4,C,B,0.0
+POSCOMP_2016_mestrado/doutorado_49,institucional,POSCOMP,Arquitetura de Computadores,H5,C,B,0.0
+POSCOMP_2017_mestrado/doutorado_42,institucional,POSCOMP,Arquitetura de Computadores,H0,ABCDE,D,0.2
+POSCOMP_2017_mestrado/doutorado_42,institucional,POSCOMP,Arquitetura de Computadores,H1,B,D,0.0
+POSCOMP_2017_mestrado/doutorado_42,institucional,POSCOMP,Arquitetura de Computadores,H2,ABCDE,D,0.2
+POSCOMP_2017_mestrado/doutorado_42,institucional,POSCOMP,Arquitetura de Computadores,H3,B,D,0.0
+POSCOMP_2017_mestrado/doutorado_42,institucional,POSCOMP,Arquitetura de Computadores,H4,B,D,0.0
+POSCOMP_2017_mestrado/doutorado_42,institucional,POSCOMP,Arquitetura de Computadores,H5,B,D,0.0
+POSCOMP_2024_mestrado/doutorado_29,institucional,POSCOMP,Arquitetura de Computadores,H0,ABCDE,D,0.2
+POSCOMP_2024_mestrado/doutorado_29,institucional,POSCOMP,Arquitetura de Computadores,H1,C,D,0.0
+POSCOMP_2024_mestrado/doutorado_29,institucional,POSCOMP,Arquitetura de Computadores,H2,ABCDE,D,0.2
+POSCOMP_2024_mestrado/doutorado_29,institucional,POSCOMP,Arquitetura de Computadores,H3,C,D,0.0
+POSCOMP_2024_mestrado/doutorado_29,institucional,POSCOMP,Arquitetura de Computadores,H4,C,D,0.0
+POSCOMP_2024_mestrado/doutorado_29,institucional,POSCOMP,Arquitetura de Computadores,H5,C,D,0.0
+POSCOMP_2025_mestrado/doutorado_28,institucional,POSCOMP,Arquitetura de Computadores,H0,ABCDE,E,0.2
+POSCOMP_2025_mestrado/doutorado_28,institucional,POSCOMP,Arquitetura de Computadores,H1,C,E,0.0
+POSCOMP_2025_mestrado/doutorado_28,institucional,POSCOMP,Arquitetura de Computadores,H2,ABCDE,E,0.2
+POSCOMP_2025_mestrado/doutorado_28,institucional,POSCOMP,Arquitetura de Computadores,H3,C,E,0.0
+POSCOMP_2025_mestrado/doutorado_28,institucional,POSCOMP,Arquitetura de Computadores,H4,C,E,0.0
+POSCOMP_2025_mestrado/doutorado_28,institucional,POSCOMP,Arquitetura de Computadores,H5,C,E,0.0
+ENADE_2008_b1_prova_76,institucional,ENADE,Banco de Dados,H0,ABCDE,D,0.2
+ENADE_2008_b1_prova_76,institucional,ENADE,Banco de Dados,H1,D,D,1.0
+ENADE_2008_b1_prova_76,institucional,ENADE,Banco de Dados,H2,ABCDE,D,0.2
+ENADE_2008_b1_prova_76,institucional,ENADE,Banco de Dados,H3,D,D,1.0
+ENADE_2008_b1_prova_76,institucional,ENADE,Banco de Dados,H4,D,D,1.0
+ENADE_2008_b1_prova_76,institucional,ENADE,Banco de Dados,H5,D,D,1.0
+POSCOMP_2014_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H0,ABCDE,A,0.2
+POSCOMP_2014_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H1,E,A,0.0
+POSCOMP_2014_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H2,ABCDE,A,0.2
+POSCOMP_2014_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H3,E,A,0.0
+POSCOMP_2014_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H4,E,A,0.0
+POSCOMP_2014_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H5,E,A,0.0
+POSCOMP_2015_mestrado/doutorado_34,institucional,POSCOMP,Banco de Dados,H0,ABCDE,B,0.2
+POSCOMP_2015_mestrado/doutorado_34,institucional,POSCOMP,Banco de Dados,H1,BC,B,0.5
+POSCOMP_2015_mestrado/doutorado_34,institucional,POSCOMP,Banco de Dados,H2,ABCDE,B,0.2
+POSCOMP_2015_mestrado/doutorado_34,institucional,POSCOMP,Banco de Dados,H3,BC,B,0.5
+POSCOMP_2015_mestrado/doutorado_34,institucional,POSCOMP,Banco de Dados,H4,BC,B,0.5
+POSCOMP_2015_mestrado/doutorado_34,institucional,POSCOMP,Banco de Dados,H5,BC,B,0.5
+POSCOMP_2015_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H0,ABCDE,C,0.2
+POSCOMP_2015_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H1,BDE,C,0.0
+POSCOMP_2015_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H2,ABCDE,C,0.2
+POSCOMP_2015_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H3,BDE,C,0.0
+POSCOMP_2015_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H4,BDE,C,0.0
+POSCOMP_2015_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H5,BDE,C,0.0
+POSCOMP_2015_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H0,ABCDE,A,0.2
+POSCOMP_2015_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H1,BDE,A,0.0
+POSCOMP_2015_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H2,ABCDE,A,0.2
+POSCOMP_2015_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H3,BDE,A,0.0
+POSCOMP_2015_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H4,BDE,A,0.0
+POSCOMP_2015_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H5,BDE,A,0.0
+POSCOMP_2016_mestrado/doutorado_29,institucional,POSCOMP,Banco de Dados,H0,ABCDE,D,0.2
+POSCOMP_2016_mestrado/doutorado_29,institucional,POSCOMP,Banco de Dados,H1,A,D,0.0
+POSCOMP_2016_mestrado/doutorado_29,institucional,POSCOMP,Banco de Dados,H2,ABCDE,D,0.2
+POSCOMP_2016_mestrado/doutorado_29,institucional,POSCOMP,Banco de Dados,H3,A,D,0.0
+POSCOMP_2016_mestrado/doutorado_29,institucional,POSCOMP,Banco de Dados,H4,A,D,0.0
+POSCOMP_2016_mestrado/doutorado_29,institucional,POSCOMP,Banco de Dados,H5,A,D,0.0
+POSCOMP_2016_mestrado/doutorado_35,institucional,POSCOMP,Banco de Dados,H0,ABCDE,E,0.2
+POSCOMP_2016_mestrado/doutorado_35,institucional,POSCOMP,Banco de Dados,H1,D,E,0.0
+POSCOMP_2016_mestrado/doutorado_35,institucional,POSCOMP,Banco de Dados,H2,ABCDE,E,0.2
+POSCOMP_2016_mestrado/doutorado_35,institucional,POSCOMP,Banco de Dados,H3,D,E,0.0
+POSCOMP_2016_mestrado/doutorado_35,institucional,POSCOMP,Banco de Dados,H4,D,E,0.0
+POSCOMP_2016_mestrado/doutorado_35,institucional,POSCOMP,Banco de Dados,H5,D,E,0.0
+POSCOMP_2016_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H0,ABCDE,C,0.2
+POSCOMP_2016_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H1,ABCDE,C,0.2
+POSCOMP_2016_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H2,ABCDE,C,0.2
+POSCOMP_2016_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H3,ABCDE,C,0.2
+POSCOMP_2016_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H4,ABCDE,C,0.2
+POSCOMP_2016_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H5,ABCDE,C,0.2
+POSCOMP_2017_mestrado/doutorado_34,institucional,POSCOMP,Banco de Dados,H0,ABCDE,D,0.2
+POSCOMP_2017_mestrado/doutorado_34,institucional,POSCOMP,Banco de Dados,H1,D,D,1.0
+POSCOMP_2017_mestrado/doutorado_34,institucional,POSCOMP,Banco de Dados,H2,ABCDE,D,0.2
+POSCOMP_2017_mestrado/doutorado_34,institucional,POSCOMP,Banco de Dados,H3,D,D,1.0
+POSCOMP_2017_mestrado/doutorado_34,institucional,POSCOMP,Banco de Dados,H4,D,D,1.0
+POSCOMP_2017_mestrado/doutorado_34,institucional,POSCOMP,Banco de Dados,H5,D,D,1.0
+POSCOMP_2017_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H0,ABCDE,C,0.2
+POSCOMP_2017_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H1,AE,C,0.0
+POSCOMP_2017_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H2,ABCDE,C,0.2
+POSCOMP_2017_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H3,AE,C,0.0
+POSCOMP_2017_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H4,AE,C,0.0
+POSCOMP_2017_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H5,AE,C,0.0
+POSCOMP_2018_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H0,ABCDE,A,0.2
+POSCOMP_2018_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H1,C,A,0.0
+POSCOMP_2018_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H2,ABCDE,A,0.2
+POSCOMP_2018_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H3,C,A,0.0
+POSCOMP_2018_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H4,C,A,0.0
+POSCOMP_2018_mestrado/doutorado_55,institucional,POSCOMP,Banco de Dados,H5,C,A,0.0
+POSCOMP_2023_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H0,ABCDE,D,0.2
+POSCOMP_2023_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H1,ABCDE,D,0.2
+POSCOMP_2023_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H2,ABCDE,D,0.2
+POSCOMP_2023_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H3,ABCDE,D,0.2
+POSCOMP_2023_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H4,ABCDE,D,0.2
+POSCOMP_2023_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H5,ABCDE,D,0.2
+POSCOMP_2024_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H0,ABCDE,B,0.2
+POSCOMP_2024_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H1,BDE,B,0.3333333333333333
+POSCOMP_2024_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H2,ABCDE,B,0.2
+POSCOMP_2024_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H3,BDE,B,0.3333333333333333
+POSCOMP_2024_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H4,BDE,B,0.3333333333333333
+POSCOMP_2024_mestrado/doutorado_52,institucional,POSCOMP,Banco de Dados,H5,BDE,B,0.3333333333333333
+POSCOMP_2025_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H0,ABCDE,D,0.2
+POSCOMP_2025_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H1,BD,D,0.5
+POSCOMP_2025_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H2,ABCDE,D,0.2
+POSCOMP_2025_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H3,BD,D,0.5
+POSCOMP_2025_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H4,BD,D,0.5
+POSCOMP_2025_mestrado/doutorado_51,institucional,POSCOMP,Banco de Dados,H5,BD,D,0.5
+ENADE_2005_b1_prova_16,institucional,ENADE,Engenharia de Software,H0,ABCDE,D,0.2
+ENADE_2005_b1_prova_16,institucional,ENADE,Engenharia de Software,H1,ABCDE,D,0.2
+ENADE_2005_b1_prova_16,institucional,ENADE,Engenharia de Software,H2,ABCDE,D,0.2
+ENADE_2005_b1_prova_16,institucional,ENADE,Engenharia de Software,H3,ABCDE,D,0.2
+ENADE_2005_b1_prova_16,institucional,ENADE,Engenharia de Software,H4,ABCDE,D,0.2
+ENADE_2005_b1_prova_16,institucional,ENADE,Engenharia de Software,H5,ABCDE,D,0.2
+ENADE_2005_b1_prova_27,institucional,ENADE,Engenharia de Software,H0,ABCDE,B,0.2
+ENADE_2005_b1_prova_27,institucional,ENADE,Engenharia de Software,H1,AC,B,0.0
+ENADE_2005_b1_prova_27,institucional,ENADE,Engenharia de Software,H2,ABCDE,B,0.2
+ENADE_2005_b1_prova_27,institucional,ENADE,Engenharia de Software,H3,AC,B,0.0
+ENADE_2005_b1_prova_27,institucional,ENADE,Engenharia de Software,H4,AC,B,0.0
+ENADE_2005_b1_prova_27,institucional,ENADE,Engenharia de Software,H5,AC,B,0.0
+ENADE_2005_b1_prova_30,institucional,ENADE,Engenharia de Software,H0,ABCDE,A,0.2
+ENADE_2005_b1_prova_30,institucional,ENADE,Engenharia de Software,H1,DE,A,0.0
+ENADE_2005_b1_prova_30,institucional,ENADE,Engenharia de Software,H2,ABCDE,A,0.2
+ENADE_2005_b1_prova_30,institucional,ENADE,Engenharia de Software,H3,DE,A,0.0
+ENADE_2005_b1_prova_30,institucional,ENADE,Engenharia de Software,H4,DE,A,0.0
+ENADE_2005_b1_prova_30,institucional,ENADE,Engenharia de Software,H5,DE,A,0.0
+ENADE_2005_b1_prova_31,institucional,ENADE,Engenharia de Software,H0,ABCDE,C,0.2
+ENADE_2005_b1_prova_31,institucional,ENADE,Engenharia de Software,H1,ABCDE,C,0.2
+ENADE_2005_b1_prova_31,institucional,ENADE,Engenharia de Software,H2,ABCDE,C,0.2
+ENADE_2005_b1_prova_31,institucional,ENADE,Engenharia de Software,H3,ABCDE,C,0.2
+ENADE_2005_b1_prova_31,institucional,ENADE,Engenharia de Software,H4,ABCDE,C,0.2
+ENADE_2005_b1_prova_31,institucional,ENADE,Engenharia de Software,H5,ABCDE,C,0.2
+ENADE_2005_b1_prova_46,institucional,ENADE,Engenharia de Software,H0,ABCDE,E,0.2
+ENADE_2005_b1_prova_46,institucional,ENADE,Engenharia de Software,H1,ABCDE,E,0.2
+ENADE_2005_b1_prova_46,institucional,ENADE,Engenharia de Software,H2,ABCDE,E,0.2
+ENADE_2005_b1_prova_46,institucional,ENADE,Engenharia de Software,H3,ABCDE,E,0.2
+ENADE_2005_b1_prova_46,institucional,ENADE,Engenharia de Software,H4,ABCDE,E,0.2
+ENADE_2005_b1_prova_46,institucional,ENADE,Engenharia de Software,H5,ABCDE,E,0.2
+ENADE_2008_b1_prova_65,institucional,ENADE,Engenharia de Software,H0,ABCDE,C,0.2
+ENADE_2008_b1_prova_65,institucional,ENADE,Engenharia de Software,H1,ABCDE,C,0.2
+ENADE_2008_b1_prova_65,institucional,ENADE,Engenharia de Software,H2,ABCDE,C,0.2
+ENADE_2008_b1_prova_65,institucional,ENADE,Engenharia de Software,H3,ABCDE,C,0.2
+ENADE_2008_b1_prova_65,institucional,ENADE,Engenharia de Software,H4,ABCDE,C,0.2
+ENADE_2008_b1_prova_65,institucional,ENADE,Engenharia de Software,H5,ABCDE,C,0.2
+ENADE_2008_b1_prova_74,institucional,ENADE,Engenharia de Software,H0,ABCDE,A,0.2
+ENADE_2008_b1_prova_74,institucional,ENADE,Engenharia de Software,H1,B,A,0.0
+ENADE_2008_b1_prova_74,institucional,ENADE,Engenharia de Software,H2,ABCDE,A,0.2
+ENADE_2008_b1_prova_74,institucional,ENADE,Engenharia de Software,H3,B,A,0.0
+ENADE_2008_b1_prova_74,institucional,ENADE,Engenharia de Software,H4,B,A,0.0
+ENADE_2008_b1_prova_74,institucional,ENADE,Engenharia de Software,H5,B,A,0.0
+ENADE_2011_1_prova_19,institucional,ENADE,Engenharia de Software,H0,ABCDE,E,0.2
+ENADE_2011_1_prova_19,institucional,ENADE,Engenharia de Software,H1,CDE,E,0.3333333333333333
+ENADE_2011_1_prova_19,institucional,ENADE,Engenharia de Software,H2,ABCDE,E,0.2
+ENADE_2011_1_prova_19,institucional,ENADE,Engenharia de Software,H3,CDE,E,0.3333333333333333
+ENADE_2011_1_prova_19,institucional,ENADE,Engenharia de Software,H4,CDE,E,0.3333333333333333
+ENADE_2011_1_prova_19,institucional,ENADE,Engenharia de Software,H5,CDE,E,0.3333333333333333
+ENADE_2017_s1_prova_28,institucional,ENADE,Engenharia de Software,H0,ABCDE,E,0.2
+ENADE_2017_s1_prova_28,institucional,ENADE,Engenharia de Software,H1,ABCDE,E,0.2
+ENADE_2017_s1_prova_28,institucional,ENADE,Engenharia de Software,H2,ABCDE,E,0.2
+ENADE_2017_s1_prova_28,institucional,ENADE,Engenharia de Software,H3,ABCDE,E,0.2
+ENADE_2017_s1_prova_28,institucional,ENADE,Engenharia de Software,H4,ABCDE,E,0.2
+ENADE_2017_s1_prova_28,institucional,ENADE,Engenharia de Software,H5,ABCDE,E,0.2
+ENADE_2019_ENGENHARIA_COMPUTACAO_20,institucional,ENADE,Engenharia de Software,H0,ABCDE,E,0.2
+ENADE_2019_ENGENHARIA_COMPUTACAO_20,institucional,ENADE,Engenharia de Software,H1,C,E,0.0
+ENADE_2019_ENGENHARIA_COMPUTACAO_20,institucional,ENADE,Engenharia de Software,H2,ABCDE,E,0.2
+ENADE_2019_ENGENHARIA_COMPUTACAO_20,institucional,ENADE,Engenharia de Software,H3,C,E,0.0
+ENADE_2019_ENGENHARIA_COMPUTACAO_20,institucional,ENADE,Engenharia de Software,H4,C,E,0.0
+ENADE_2019_ENGENHARIA_COMPUTACAO_20,institucional,ENADE,Engenharia de Software,H5,C,E,0.0
+ENADE_2019_ENGENHARIA_COMPUTACAO_35,institucional,ENADE,Engenharia de Software,H0,ABCDE,C,0.2
+ENADE_2019_ENGENHARIA_COMPUTACAO_35,institucional,ENADE,Engenharia de Software,H1,DE,C,0.0
+ENADE_2019_ENGENHARIA_COMPUTACAO_35,institucional,ENADE,Engenharia de Software,H2,ABCDE,C,0.2
+ENADE_2019_ENGENHARIA_COMPUTACAO_35,institucional,ENADE,Engenharia de Software,H3,DE,C,0.0
+ENADE_2019_ENGENHARIA_COMPUTACAO_35,institucional,ENADE,Engenharia de Software,H4,DE,C,0.0
+ENADE_2019_ENGENHARIA_COMPUTACAO_35,institucional,ENADE,Engenharia de Software,H5,DE,C,0.0
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_13,institucional,ENADE,Engenharia de Software,H0,ABCDE,E,0.2
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_13,institucional,ENADE,Engenharia de Software,H1,C,E,0.0
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_13,institucional,ENADE,Engenharia de Software,H2,ABCD,E,0.0
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_13,institucional,ENADE,Engenharia de Software,H3,C,E,0.0
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_13,institucional,ENADE,Engenharia de Software,H4,C,E,0.0
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_13,institucional,ENADE,Engenharia de Software,H5,C,E,0.0
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_14,institucional,ENADE,Engenharia de Software,H0,ABCDE,E,0.2
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_14,institucional,ENADE,Engenharia de Software,H1,E,E,1.0
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_14,institucional,ENADE,Engenharia de Software,H2,ABCDE,E,0.2
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_14,institucional,ENADE,Engenharia de Software,H3,E,E,1.0
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_14,institucional,ENADE,Engenharia de Software,H4,E,E,1.0
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_14,institucional,ENADE,Engenharia de Software,H5,E,E,1.0
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_21,institucional,ENADE,Engenharia de Software,H0,ABCDE,B,0.2
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_21,institucional,ENADE,Engenharia de Software,H1,BC,B,0.5
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_21,institucional,ENADE,Engenharia de Software,H2,ABCDE,B,0.2
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_21,institucional,ENADE,Engenharia de Software,H3,BC,B,0.5
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_21,institucional,ENADE,Engenharia de Software,H4,BC,B,0.5
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_21,institucional,ENADE,Engenharia de Software,H5,BC,B,0.5
+POSCOMP_2014_mestrado/doutorado_53,institucional,POSCOMP,Engenharia de Software,H0,ABCDE,C,0.2
+POSCOMP_2014_mestrado/doutorado_53,institucional,POSCOMP,Engenharia de Software,H1,B,C,0.0
+POSCOMP_2014_mestrado/doutorado_53,institucional,POSCOMP,Engenharia de Software,H2,ABCDE,C,0.2
+POSCOMP_2014_mestrado/doutorado_53,institucional,POSCOMP,Engenharia de Software,H3,B,C,0.0
+POSCOMP_2014_mestrado/doutorado_53,institucional,POSCOMP,Engenharia de Software,H4,B,C,0.0
+POSCOMP_2014_mestrado/doutorado_53,institucional,POSCOMP,Engenharia de Software,H5,B,C,0.0
+POSCOMP_2016_mestrado/doutorado_33,institucional,POSCOMP,Engenharia de Software,H0,ABCDE,B,0.2
+POSCOMP_2016_mestrado/doutorado_33,institucional,POSCOMP,Engenharia de Software,H1,B,B,1.0
+POSCOMP_2016_mestrado/doutorado_33,institucional,POSCOMP,Engenharia de Software,H2,ABCDE,B,0.2
+POSCOMP_2016_mestrado/doutorado_33,institucional,POSCOMP,Engenharia de Software,H3,B,B,1.0
+POSCOMP_2016_mestrado/doutorado_33,institucional,POSCOMP,Engenharia de Software,H4,B,B,1.0
+POSCOMP_2016_mestrado/doutorado_33,institucional,POSCOMP,Engenharia de Software,H5,B,B,1.0
+POSCOMP_2023_mestrado/doutorado_59,institucional,POSCOMP,Engenharia de Software,H0,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_59,institucional,POSCOMP,Engenharia de Software,H1,B,B,1.0
+POSCOMP_2023_mestrado/doutorado_59,institucional,POSCOMP,Engenharia de Software,H2,ABC,B,0.3333333333333333
+POSCOMP_2023_mestrado/doutorado_59,institucional,POSCOMP,Engenharia de Software,H3,B,B,1.0
+POSCOMP_2023_mestrado/doutorado_59,institucional,POSCOMP,Engenharia de Software,H4,B,B,1.0
+POSCOMP_2023_mestrado/doutorado_59,institucional,POSCOMP,Engenharia de Software,H5,B,B,1.0
+POSCOMP_2025_mestrado/doutorado_59,institucional,POSCOMP,Engenharia de Software,H0,ABCDE,B,0.2
+POSCOMP_2025_mestrado/doutorado_59,institucional,POSCOMP,Engenharia de Software,H1,E,B,0.0
+POSCOMP_2025_mestrado/doutorado_59,institucional,POSCOMP,Engenharia de Software,H2,ABCDE,B,0.2
+POSCOMP_2025_mestrado/doutorado_59,institucional,POSCOMP,Engenharia de Software,H3,E,B,0.0
+POSCOMP_2025_mestrado/doutorado_59,institucional,POSCOMP,Engenharia de Software,H4,E,B,0.0
+POSCOMP_2025_mestrado/doutorado_59,institucional,POSCOMP,Engenharia de Software,H5,E,B,0.0
+ENADE_2011_1_prova_21,institucional,ENADE,Estruturas de Dados,H0,ABCDE,A,0.2
+ENADE_2011_1_prova_21,institucional,ENADE,Estruturas de Dados,H1,ABCDE,A,0.2
+ENADE_2011_1_prova_21,institucional,ENADE,Estruturas de Dados,H2,ABCDE,A,0.2
+ENADE_2011_1_prova_21,institucional,ENADE,Estruturas de Dados,H3,ABCDE,A,0.2
+ENADE_2011_1_prova_21,institucional,ENADE,Estruturas de Dados,H4,ABCDE,A,0.2
+ENADE_2011_1_prova_21,institucional,ENADE,Estruturas de Dados,H5,ABCDE,A,0.2
+ENADE_2017_s1_prova_35,institucional,ENADE,Estruturas de Dados,H0,ABCDE,C,0.2
+ENADE_2017_s1_prova_35,institucional,ENADE,Estruturas de Dados,H1,D,C,0.0
+ENADE_2017_s1_prova_35,institucional,ENADE,Estruturas de Dados,H2,ABCDE,C,0.2
+ENADE_2017_s1_prova_35,institucional,ENADE,Estruturas de Dados,H3,D,C,0.0
+ENADE_2017_s1_prova_35,institucional,ENADE,Estruturas de Dados,H4,D,C,0.0
+ENADE_2017_s1_prova_35,institucional,ENADE,Estruturas de Dados,H5,D,C,0.0
+POSCOMP_2009_mestrado/doutorado_34,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,B,0.2
+POSCOMP_2009_mestrado/doutorado_34,institucional,POSCOMP,Estruturas de Dados,H1,D,B,0.0
+POSCOMP_2009_mestrado/doutorado_34,institucional,POSCOMP,Estruturas de Dados,H2,ABCDE,B,0.2
+POSCOMP_2009_mestrado/doutorado_34,institucional,POSCOMP,Estruturas de Dados,H3,D,B,0.0
+POSCOMP_2009_mestrado/doutorado_34,institucional,POSCOMP,Estruturas de Dados,H4,D,B,0.0
+POSCOMP_2009_mestrado/doutorado_34,institucional,POSCOMP,Estruturas de Dados,H5,D,B,0.0
+POSCOMP_2009_mestrado/doutorado_41,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,C,0.2
+POSCOMP_2009_mestrado/doutorado_41,institucional,POSCOMP,Estruturas de Dados,H1,E,C,0.0
+POSCOMP_2009_mestrado/doutorado_41,institucional,POSCOMP,Estruturas de Dados,H2,ABCD,C,0.25
+POSCOMP_2009_mestrado/doutorado_41,institucional,POSCOMP,Estruturas de Dados,H3,CD,C,0.5
+POSCOMP_2009_mestrado/doutorado_41,institucional,POSCOMP,Estruturas de Dados,H4,CD,C,0.5
+POSCOMP_2009_mestrado/doutorado_41,institucional,POSCOMP,Estruturas de Dados,H5,CD,C,0.5
+POSCOMP_2010_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,C,0.2
+POSCOMP_2010_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H1,B,C,0.0
+POSCOMP_2010_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H2,ACDE,C,0.25
+POSCOMP_2010_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H3,D,C,0.0
+POSCOMP_2010_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H4,D,C,0.0
+POSCOMP_2010_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H5,D,C,0.0
+POSCOMP_2010_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,D,0.2
+POSCOMP_2010_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H1,ABCDE,D,0.2
+POSCOMP_2010_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H2,ABCDE,D,0.2
+POSCOMP_2010_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H3,ABCDE,D,0.2
+POSCOMP_2010_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H4,ABCDE,D,0.2
+POSCOMP_2010_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H5,ABCDE,D,0.2
+POSCOMP_2010_mestrado/doutorado_49,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,A,0.2
+POSCOMP_2010_mestrado/doutorado_49,institucional,POSCOMP,Estruturas de Dados,H1,C,A,0.0
+POSCOMP_2010_mestrado/doutorado_49,institucional,POSCOMP,Estruturas de Dados,H2,ABCDE,A,0.2
+POSCOMP_2010_mestrado/doutorado_49,institucional,POSCOMP,Estruturas de Dados,H3,C,A,0.0
+POSCOMP_2010_mestrado/doutorado_49,institucional,POSCOMP,Estruturas de Dados,H4,C,A,0.0
+POSCOMP_2010_mestrado/doutorado_49,institucional,POSCOMP,Estruturas de Dados,H5,C,A,0.0
+POSCOMP_2011_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,E,0.2
+POSCOMP_2011_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H1,C,E,0.0
+POSCOMP_2011_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H2,ABCDE,E,0.2
+POSCOMP_2011_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H3,C,E,0.0
+POSCOMP_2011_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H4,C,E,0.0
+POSCOMP_2011_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H5,C,E,0.0
+POSCOMP_2013_mestrado/doutorado_25,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,C,0.2
+POSCOMP_2013_mestrado/doutorado_25,institucional,POSCOMP,Estruturas de Dados,H1,E,C,0.0
+POSCOMP_2013_mestrado/doutorado_25,institucional,POSCOMP,Estruturas de Dados,H2,ABCD,C,0.25
+POSCOMP_2013_mestrado/doutorado_25,institucional,POSCOMP,Estruturas de Dados,H3,A,C,0.0
+POSCOMP_2013_mestrado/doutorado_25,institucional,POSCOMP,Estruturas de Dados,H4,A,C,0.0
+POSCOMP_2013_mestrado/doutorado_25,institucional,POSCOMP,Estruturas de Dados,H5,A,C,0.0
+POSCOMP_2015_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,D,0.2
+POSCOMP_2015_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H1,E,D,0.0
+POSCOMP_2015_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H2,ABCDE,D,0.2
+POSCOMP_2015_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H3,E,D,0.0
+POSCOMP_2015_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H4,E,D,0.0
+POSCOMP_2015_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H5,E,D,0.0
+POSCOMP_2016_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,E,0.2
+POSCOMP_2016_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H1,ABE,E,0.3333333333333333
+POSCOMP_2016_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H2,ABCDE,E,0.2
+POSCOMP_2016_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H3,ABE,E,0.3333333333333333
+POSCOMP_2016_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H4,ABE,E,0.3333333333333333
+POSCOMP_2016_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H5,ABE,E,0.3333333333333333
+POSCOMP_2016_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,D,0.2
+POSCOMP_2016_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H1,C,D,0.0
+POSCOMP_2016_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H2,ABCDE,D,0.2
+POSCOMP_2016_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H3,C,D,0.0
+POSCOMP_2016_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H4,C,D,0.0
+POSCOMP_2016_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H5,C,D,0.0
+POSCOMP_2016_mestrado/doutorado_32,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,A,0.2
+POSCOMP_2016_mestrado/doutorado_32,institucional,POSCOMP,Estruturas de Dados,H1,ABC,A,0.3333333333333333
+POSCOMP_2016_mestrado/doutorado_32,institucional,POSCOMP,Estruturas de Dados,H2,ABCDE,A,0.2
+POSCOMP_2016_mestrado/doutorado_32,institucional,POSCOMP,Estruturas de Dados,H3,ABC,A,0.3333333333333333
+POSCOMP_2016_mestrado/doutorado_32,institucional,POSCOMP,Estruturas de Dados,H4,ABC,A,0.3333333333333333
+POSCOMP_2016_mestrado/doutorado_32,institucional,POSCOMP,Estruturas de Dados,H5,ABC,A,0.3333333333333333
+POSCOMP_2018_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,B,0.2
+POSCOMP_2018_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H1,E,B,0.0
+POSCOMP_2018_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H2,BCDE,B,0.25
+POSCOMP_2018_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H3,E,B,0.0
+POSCOMP_2018_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H4,E,B,0.0
+POSCOMP_2018_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H5,E,B,0.0
+POSCOMP_2019_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,B,0.2
+POSCOMP_2019_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H1,C,B,0.0
+POSCOMP_2019_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H2,ABCDE,B,0.2
+POSCOMP_2019_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H3,C,B,0.0
+POSCOMP_2019_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H4,C,B,0.0
+POSCOMP_2019_mestrado/doutorado_23,institucional,POSCOMP,Estruturas de Dados,H5,C,B,0.0
+POSCOMP_2023_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H1,B,B,1.0
+POSCOMP_2023_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H2,ADE,B,0.0
+POSCOMP_2023_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H3,A,B,0.0
+POSCOMP_2023_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H4,A,B,0.0
+POSCOMP_2023_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H5,A,B,0.0
+POSCOMP_2024_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,E,0.2
+POSCOMP_2024_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H1,D,E,0.0
+POSCOMP_2024_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H2,ABCDE,E,0.2
+POSCOMP_2024_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H3,D,E,0.0
+POSCOMP_2024_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H4,D,E,0.0
+POSCOMP_2024_mestrado/doutorado_24,institucional,POSCOMP,Estruturas de Dados,H5,D,E,0.0
+POSCOMP_2024_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,D,0.2
+POSCOMP_2024_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H1,BDE,D,0.3333333333333333
+POSCOMP_2024_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H2,ABCDE,D,0.2
+POSCOMP_2024_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H3,BDE,D,0.3333333333333333
+POSCOMP_2024_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H4,BDE,D,0.3333333333333333
+POSCOMP_2024_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H5,BDE,D,0.3333333333333333
+POSCOMP_2024_mestrado/doutorado_39,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,C,0.2
+POSCOMP_2024_mestrado/doutorado_39,institucional,POSCOMP,Estruturas de Dados,H1,C,C,1.0
+POSCOMP_2024_mestrado/doutorado_39,institucional,POSCOMP,Estruturas de Dados,H2,ABCDE,C,0.2
+POSCOMP_2024_mestrado/doutorado_39,institucional,POSCOMP,Estruturas de Dados,H3,C,C,1.0
+POSCOMP_2024_mestrado/doutorado_39,institucional,POSCOMP,Estruturas de Dados,H4,C,C,1.0
+POSCOMP_2024_mestrado/doutorado_39,institucional,POSCOMP,Estruturas de Dados,H5,C,C,1.0
+POSCOMP_2025_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H0,ABCDE,B,0.2
+POSCOMP_2025_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H1,E,B,0.0
+POSCOMP_2025_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H2,ABCDE,B,0.2
+POSCOMP_2025_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H3,E,B,0.0
+POSCOMP_2025_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H4,E,B,0.0
+POSCOMP_2025_mestrado/doutorado_26,institucional,POSCOMP,Estruturas de Dados,H5,E,B,0.0
+ENADE_2008_b1_prova_22,institucional,ENADE,Linguagens Formais e Compiladores,H0,ABCDE,A,0.2
+ENADE_2008_b1_prova_22,institucional,ENADE,Linguagens Formais e Compiladores,H1,E,A,0.0
+ENADE_2008_b1_prova_22,institucional,ENADE,Linguagens Formais e Compiladores,H2,ABCDE,A,0.2
+ENADE_2008_b1_prova_22,institucional,ENADE,Linguagens Formais e Compiladores,H3,E,A,0.0
+ENADE_2008_b1_prova_22,institucional,ENADE,Linguagens Formais e Compiladores,H4,E,A,0.0
+ENADE_2008_b1_prova_22,institucional,ENADE,Linguagens Formais e Compiladores,H5,E,A,0.0
+POSCOMP_2011_mestrado/doutorado_36,institucional,POSCOMP,Linguagens Formais e Compiladores,H0,ABCDE,E,0.2
+POSCOMP_2011_mestrado/doutorado_36,institucional,POSCOMP,Linguagens Formais e Compiladores,H1,B,E,0.0
+POSCOMP_2011_mestrado/doutorado_36,institucional,POSCOMP,Linguagens Formais e Compiladores,H2,ABCDE,E,0.2
+POSCOMP_2011_mestrado/doutorado_36,institucional,POSCOMP,Linguagens Formais e Compiladores,H3,B,E,0.0
+POSCOMP_2011_mestrado/doutorado_36,institucional,POSCOMP,Linguagens Formais e Compiladores,H4,B,E,0.0
+POSCOMP_2011_mestrado/doutorado_36,institucional,POSCOMP,Linguagens Formais e Compiladores,H5,B,E,0.0
+POSCOMP_2013_mestrado/doutorado_41,institucional,POSCOMP,Linguagens Formais e Compiladores,H0,ABCDE,D,0.2
+POSCOMP_2013_mestrado/doutorado_41,institucional,POSCOMP,Linguagens Formais e Compiladores,H1,AB,D,0.0
+POSCOMP_2013_mestrado/doutorado_41,institucional,POSCOMP,Linguagens Formais e Compiladores,H2,ABCDE,D,0.2
+POSCOMP_2013_mestrado/doutorado_41,institucional,POSCOMP,Linguagens Formais e Compiladores,H3,AB,D,0.0
+POSCOMP_2013_mestrado/doutorado_41,institucional,POSCOMP,Linguagens Formais e Compiladores,H4,AB,D,0.0
+POSCOMP_2013_mestrado/doutorado_41,institucional,POSCOMP,Linguagens Formais e Compiladores,H5,AB,D,0.0
+POSCOMP_2014_mestrado/doutorado_39,institucional,POSCOMP,Linguagens Formais e Compiladores,H0,ABCDE,B,0.2
+POSCOMP_2014_mestrado/doutorado_39,institucional,POSCOMP,Linguagens Formais e Compiladores,H1,CE,B,0.0
+POSCOMP_2014_mestrado/doutorado_39,institucional,POSCOMP,Linguagens Formais e Compiladores,H2,ABCDE,B,0.2
+POSCOMP_2014_mestrado/doutorado_39,institucional,POSCOMP,Linguagens Formais e Compiladores,H3,CE,B,0.0
+POSCOMP_2014_mestrado/doutorado_39,institucional,POSCOMP,Linguagens Formais e Compiladores,H4,CE,B,0.0
+POSCOMP_2014_mestrado/doutorado_39,institucional,POSCOMP,Linguagens Formais e Compiladores,H5,CE,B,0.0
+POSCOMP_2015_mestrado/doutorado_39,institucional,POSCOMP,Linguagens Formais e Compiladores,H0,ABCDE,C,0.2
+POSCOMP_2015_mestrado/doutorado_39,institucional,POSCOMP,Linguagens Formais e Compiladores,H1,E,C,0.0
+POSCOMP_2015_mestrado/doutorado_39,institucional,POSCOMP,Linguagens Formais e Compiladores,H2,ABCDE,C,0.2
+POSCOMP_2015_mestrado/doutorado_39,institucional,POSCOMP,Linguagens Formais e Compiladores,H3,E,C,0.0
+POSCOMP_2015_mestrado/doutorado_39,institucional,POSCOMP,Linguagens Formais e Compiladores,H4,E,C,0.0
+POSCOMP_2015_mestrado/doutorado_39,institucional,POSCOMP,Linguagens Formais e Compiladores,H5,E,C,0.0
+POSCOMP_2015_mestrado/doutorado_40,institucional,POSCOMP,Linguagens Formais e Compiladores,H0,ABCDE,A,0.2
+POSCOMP_2015_mestrado/doutorado_40,institucional,POSCOMP,Linguagens Formais e Compiladores,H1,A,A,1.0
+POSCOMP_2015_mestrado/doutorado_40,institucional,POSCOMP,Linguagens Formais e Compiladores,H2,ABCDE,A,0.2
+POSCOMP_2015_mestrado/doutorado_40,institucional,POSCOMP,Linguagens Formais e Compiladores,H3,A,A,1.0
+POSCOMP_2015_mestrado/doutorado_40,institucional,POSCOMP,Linguagens Formais e Compiladores,H4,A,A,1.0
+POSCOMP_2015_mestrado/doutorado_40,institucional,POSCOMP,Linguagens Formais e Compiladores,H5,A,A,1.0
+POSCOMP_2015_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H0,ABCDE,B,0.2
+POSCOMP_2015_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H1,D,B,0.0
+POSCOMP_2015_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H2,ABCDE,B,0.2
+POSCOMP_2015_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H3,D,B,0.0
+POSCOMP_2015_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H4,D,B,0.0
+POSCOMP_2015_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H5,D,B,0.0
+POSCOMP_2015_mestrado/doutorado_68,institucional,POSCOMP,Linguagens Formais e Compiladores,H0,ABCDE,B,0.2
+POSCOMP_2015_mestrado/doutorado_68,institucional,POSCOMP,Linguagens Formais e Compiladores,H1,C,B,0.0
+POSCOMP_2015_mestrado/doutorado_68,institucional,POSCOMP,Linguagens Formais e Compiladores,H2,ABCDE,B,0.2
+POSCOMP_2015_mestrado/doutorado_68,institucional,POSCOMP,Linguagens Formais e Compiladores,H3,C,B,0.0
+POSCOMP_2015_mestrado/doutorado_68,institucional,POSCOMP,Linguagens Formais e Compiladores,H4,C,B,0.0
+POSCOMP_2015_mestrado/doutorado_68,institucional,POSCOMP,Linguagens Formais e Compiladores,H5,C,B,0.0
+POSCOMP_2016_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H0,ABCDE,D,0.2
+POSCOMP_2016_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H1,A,D,0.0
+POSCOMP_2016_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H2,ABCDE,D,0.2
+POSCOMP_2016_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H3,A,D,0.0
+POSCOMP_2016_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H4,A,D,0.0
+POSCOMP_2016_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H5,A,D,0.0
+POSCOMP_2017_mestrado/doutorado_31,institucional,POSCOMP,Linguagens Formais e Compiladores,H0,ABCDE,A,0.2
+POSCOMP_2017_mestrado/doutorado_31,institucional,POSCOMP,Linguagens Formais e Compiladores,H1,B,A,0.0
+POSCOMP_2017_mestrado/doutorado_31,institucional,POSCOMP,Linguagens Formais e Compiladores,H2,ABCDE,A,0.2
+POSCOMP_2017_mestrado/doutorado_31,institucional,POSCOMP,Linguagens Formais e Compiladores,H3,B,A,0.0
+POSCOMP_2017_mestrado/doutorado_31,institucional,POSCOMP,Linguagens Formais e Compiladores,H4,B,A,0.0
+POSCOMP_2017_mestrado/doutorado_31,institucional,POSCOMP,Linguagens Formais e Compiladores,H5,B,A,0.0
+POSCOMP_2017_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H0,ABCDE,D,0.2
+POSCOMP_2017_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H1,D,D,1.0
+POSCOMP_2017_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H2,ABCDE,D,0.2
+POSCOMP_2017_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H3,D,D,1.0
+POSCOMP_2017_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H4,D,D,1.0
+POSCOMP_2017_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H5,D,D,1.0
+POSCOMP_2019_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H0,ABCDE,A,0.2
+POSCOMP_2019_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H1,DE,A,0.0
+POSCOMP_2019_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H2,ABCDE,A,0.2
+POSCOMP_2019_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H3,DE,A,0.0
+POSCOMP_2019_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H4,DE,A,0.0
+POSCOMP_2019_mestrado/doutorado_63,institucional,POSCOMP,Linguagens Formais e Compiladores,H5,DE,A,0.0
+POSCOMP_2023_mestrado/doutorado_47,institucional,POSCOMP,Linguagens Formais e Compiladores,H0,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_47,institucional,POSCOMP,Linguagens Formais e Compiladores,H1,AB,B,0.5
+POSCOMP_2023_mestrado/doutorado_47,institucional,POSCOMP,Linguagens Formais e Compiladores,H2,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_47,institucional,POSCOMP,Linguagens Formais e Compiladores,H3,AB,B,0.5
+POSCOMP_2023_mestrado/doutorado_47,institucional,POSCOMP,Linguagens Formais e Compiladores,H4,AB,B,0.5
+POSCOMP_2023_mestrado/doutorado_47,institucional,POSCOMP,Linguagens Formais e Compiladores,H5,AB,B,0.5
+POSCOMP_2024_mestrado/doutorado_36,institucional,POSCOMP,Linguagens Formais e Compiladores,H0,ABCDE,C,0.2
+POSCOMP_2024_mestrado/doutorado_36,institucional,POSCOMP,Linguagens Formais e Compiladores,H1,C,C,1.0
+POSCOMP_2024_mestrado/doutorado_36,institucional,POSCOMP,Linguagens Formais e Compiladores,H2,ABCDE,C,0.2
+POSCOMP_2024_mestrado/doutorado_36,institucional,POSCOMP,Linguagens Formais e Compiladores,H3,C,C,1.0
+POSCOMP_2024_mestrado/doutorado_36,institucional,POSCOMP,Linguagens Formais e Compiladores,H4,C,C,1.0
+POSCOMP_2024_mestrado/doutorado_36,institucional,POSCOMP,Linguagens Formais e Compiladores,H5,C,C,1.0
+POSCOMP_2024_mestrado/doutorado_54,institucional,POSCOMP,Linguagens Formais e Compiladores,H0,ABCDE,E,0.2
+POSCOMP_2024_mestrado/doutorado_54,institucional,POSCOMP,Linguagens Formais e Compiladores,H1,D,E,0.0
+POSCOMP_2024_mestrado/doutorado_54,institucional,POSCOMP,Linguagens Formais e Compiladores,H2,ABCDE,E,0.2
+POSCOMP_2024_mestrado/doutorado_54,institucional,POSCOMP,Linguagens Formais e Compiladores,H3,D,E,0.0
+POSCOMP_2024_mestrado/doutorado_54,institucional,POSCOMP,Linguagens Formais e Compiladores,H4,D,E,0.0
+POSCOMP_2024_mestrado/doutorado_54,institucional,POSCOMP,Linguagens Formais e Compiladores,H5,D,E,0.0
+POSCOMP_2025_mestrado/doutorado_34,institucional,POSCOMP,Linguagens Formais e Compiladores,H0,ABCDE,C,0.2
+POSCOMP_2025_mestrado/doutorado_34,institucional,POSCOMP,Linguagens Formais e Compiladores,H1,C,C,1.0
+POSCOMP_2025_mestrado/doutorado_34,institucional,POSCOMP,Linguagens Formais e Compiladores,H2,ABCD,C,0.25
+POSCOMP_2025_mestrado/doutorado_34,institucional,POSCOMP,Linguagens Formais e Compiladores,H3,C,C,1.0
+POSCOMP_2025_mestrado/doutorado_34,institucional,POSCOMP,Linguagens Formais e Compiladores,H4,C,C,1.0
+POSCOMP_2025_mestrado/doutorado_34,institucional,POSCOMP,Linguagens Formais e Compiladores,H5,C,C,1.0
+POSCOMP_2025_mestrado/doutorado_54,institucional,POSCOMP,Linguagens Formais e Compiladores,H0,ABCDE,C,0.2
+POSCOMP_2025_mestrado/doutorado_54,institucional,POSCOMP,Linguagens Formais e Compiladores,H1,BC,C,0.5
+POSCOMP_2025_mestrado/doutorado_54,institucional,POSCOMP,Linguagens Formais e Compiladores,H2,E,C,0.0
+POSCOMP_2025_mestrado/doutorado_54,institucional,POSCOMP,Linguagens Formais e Compiladores,H3,E,C,0.0
+POSCOMP_2025_mestrado/doutorado_54,institucional,POSCOMP,Linguagens Formais e Compiladores,H4,E,C,0.0
+POSCOMP_2025_mestrado/doutorado_54,institucional,POSCOMP,Linguagens Formais e Compiladores,H5,E,C,0.0
+POSCOMP_2025_mestrado/doutorado_55,institucional,POSCOMP,Linguagens Formais e Compiladores,H0,ABCDE,E,0.2
+POSCOMP_2025_mestrado/doutorado_55,institucional,POSCOMP,Linguagens Formais e Compiladores,H1,E,E,1.0
+POSCOMP_2025_mestrado/doutorado_55,institucional,POSCOMP,Linguagens Formais e Compiladores,H2,ABCDE,E,0.2
+POSCOMP_2025_mestrado/doutorado_55,institucional,POSCOMP,Linguagens Formais e Compiladores,H3,E,E,1.0
+POSCOMP_2025_mestrado/doutorado_55,institucional,POSCOMP,Linguagens Formais e Compiladores,H4,E,E,1.0
+POSCOMP_2025_mestrado/doutorado_55,institucional,POSCOMP,Linguagens Formais e Compiladores,H5,E,E,1.0
+ENADE_2005_b1_prova_83,institucional,ENADE,Redes de Computadores,H0,ABCDE,B,0.2
+ENADE_2005_b1_prova_83,institucional,ENADE,Redes de Computadores,H1,C,B,0.0
+ENADE_2005_b1_prova_83,institucional,ENADE,Redes de Computadores,H2,ABCDE,B,0.2
+ENADE_2005_b1_prova_83,institucional,ENADE,Redes de Computadores,H3,C,B,0.0
+ENADE_2005_b1_prova_83,institucional,ENADE,Redes de Computadores,H4,C,B,0.0
+ENADE_2005_b1_prova_83,institucional,ENADE,Redes de Computadores,H5,C,B,0.0
+ENADE_2008_b1_prova_27,institucional,ENADE,Redes de Computadores,H0,ABCDE,D,0.2
+ENADE_2008_b1_prova_27,institucional,ENADE,Redes de Computadores,H1,AD,D,0.5
+ENADE_2008_b1_prova_27,institucional,ENADE,Redes de Computadores,H2,ABCDE,D,0.2
+ENADE_2008_b1_prova_27,institucional,ENADE,Redes de Computadores,H3,AD,D,0.5
+ENADE_2008_b1_prova_27,institucional,ENADE,Redes de Computadores,H4,AD,D,0.5
+ENADE_2008_b1_prova_27,institucional,ENADE,Redes de Computadores,H5,AD,D,0.5
+ENADE_2008_b1_prova_42,institucional,ENADE,Redes de Computadores,H0,ABCDE,D,0.2
+ENADE_2008_b1_prova_42,institucional,ENADE,Redes de Computadores,H1,AB,D,0.0
+ENADE_2008_b1_prova_42,institucional,ENADE,Redes de Computadores,H2,ABCDE,D,0.2
+ENADE_2008_b1_prova_42,institucional,ENADE,Redes de Computadores,H3,AB,D,0.0
+ENADE_2008_b1_prova_42,institucional,ENADE,Redes de Computadores,H4,AB,D,0.0
+ENADE_2008_b1_prova_42,institucional,ENADE,Redes de Computadores,H5,AB,D,0.0
+ENADE_2008_b1_prova_47,institucional,ENADE,Redes de Computadores,H0,ABCDE,C,0.2
+ENADE_2008_b1_prova_47,institucional,ENADE,Redes de Computadores,H1,BCDE,C,0.25
+ENADE_2008_b1_prova_47,institucional,ENADE,Redes de Computadores,H2,ABCDE,C,0.2
+ENADE_2008_b1_prova_47,institucional,ENADE,Redes de Computadores,H3,BCDE,C,0.25
+ENADE_2008_b1_prova_47,institucional,ENADE,Redes de Computadores,H4,BCDE,C,0.25
+ENADE_2008_b1_prova_47,institucional,ENADE,Redes de Computadores,H5,BCDE,C,0.25
+ENADE_2008_b1_prova_67,institucional,ENADE,Redes de Computadores,H0,ABCDE,B,0.2
+ENADE_2008_b1_prova_67,institucional,ENADE,Redes de Computadores,H1,BCD,B,0.3333333333333333
+ENADE_2008_b1_prova_67,institucional,ENADE,Redes de Computadores,H2,ABCDE,B,0.2
+ENADE_2008_b1_prova_67,institucional,ENADE,Redes de Computadores,H3,BCD,B,0.3333333333333333
+ENADE_2008_b1_prova_67,institucional,ENADE,Redes de Computadores,H4,BCD,B,0.3333333333333333
+ENADE_2008_b1_prova_67,institucional,ENADE,Redes de Computadores,H5,BCD,B,0.3333333333333333
+ENADE_2011_1_prova_15,institucional,ENADE,Redes de Computadores,H0,ABCDE,D,0.2
+ENADE_2011_1_prova_15,institucional,ENADE,Redes de Computadores,H1,DE,D,0.5
+ENADE_2011_1_prova_15,institucional,ENADE,Redes de Computadores,H2,ABCDE,D,0.2
+ENADE_2011_1_prova_15,institucional,ENADE,Redes de Computadores,H3,DE,D,0.5
+ENADE_2011_1_prova_15,institucional,ENADE,Redes de Computadores,H4,DE,D,0.5
+ENADE_2011_1_prova_15,institucional,ENADE,Redes de Computadores,H5,DE,D,0.5
+ENADE_2011_1_prova_16,institucional,ENADE,Redes de Computadores,H0,ABCDE,A,0.2
+ENADE_2011_1_prova_16,institucional,ENADE,Redes de Computadores,H1,ABCDE,A,0.2
+ENADE_2011_1_prova_16,institucional,ENADE,Redes de Computadores,H2,ABCDE,A,0.2
+ENADE_2011_1_prova_16,institucional,ENADE,Redes de Computadores,H3,ABCDE,A,0.2
+ENADE_2011_1_prova_16,institucional,ENADE,Redes de Computadores,H4,ABCDE,A,0.2
+ENADE_2011_1_prova_16,institucional,ENADE,Redes de Computadores,H5,ABCDE,A,0.2
+ENADE_2017_e1_prova_25,institucional,ENADE,Redes de Computadores,H0,ABCDE,D,0.2
+ENADE_2017_e1_prova_25,institucional,ENADE,Redes de Computadores,H1,C,D,0.0
+ENADE_2017_e1_prova_25,institucional,ENADE,Redes de Computadores,H2,ABCDE,D,0.2
+ENADE_2017_e1_prova_25,institucional,ENADE,Redes de Computadores,H3,C,D,0.0
+ENADE_2017_e1_prova_25,institucional,ENADE,Redes de Computadores,H4,C,D,0.0
+ENADE_2017_e1_prova_25,institucional,ENADE,Redes de Computadores,H5,C,D,0.0
+ENADE_2021_2021_PV_tecnologia_redes_computadores_10,institucional,ENADE,Redes de Computadores,H0,ABCDE,C,0.2
+ENADE_2021_2021_PV_tecnologia_redes_computadores_10,institucional,ENADE,Redes de Computadores,H1,D,C,0.0
+ENADE_2021_2021_PV_tecnologia_redes_computadores_10,institucional,ENADE,Redes de Computadores,H2,BCDE,C,0.25
+ENADE_2021_2021_PV_tecnologia_redes_computadores_10,institucional,ENADE,Redes de Computadores,H3,D,C,0.0
+ENADE_2021_2021_PV_tecnologia_redes_computadores_10,institucional,ENADE,Redes de Computadores,H4,D,C,0.0
+ENADE_2021_2021_PV_tecnologia_redes_computadores_10,institucional,ENADE,Redes de Computadores,H5,D,C,0.0
+ENADE_2021_2021_PV_tecnologia_redes_computadores_15,institucional,ENADE,Redes de Computadores,H0,ABCDE,B,0.2
+ENADE_2021_2021_PV_tecnologia_redes_computadores_15,institucional,ENADE,Redes de Computadores,H1,E,B,0.0
+ENADE_2021_2021_PV_tecnologia_redes_computadores_15,institucional,ENADE,Redes de Computadores,H2,ABCDE,B,0.2
+ENADE_2021_2021_PV_tecnologia_redes_computadores_15,institucional,ENADE,Redes de Computadores,H3,E,B,0.0
+ENADE_2021_2021_PV_tecnologia_redes_computadores_15,institucional,ENADE,Redes de Computadores,H4,E,B,0.0
+ENADE_2021_2021_PV_tecnologia_redes_computadores_15,institucional,ENADE,Redes de Computadores,H5,E,B,0.0
+ENADE_2021_2021_PV_tecnologia_redes_computadores_20,institucional,ENADE,Redes de Computadores,H0,ABCDE,B,0.2
+ENADE_2021_2021_PV_tecnologia_redes_computadores_20,institucional,ENADE,Redes de Computadores,H1,DE,B,0.0
+ENADE_2021_2021_PV_tecnologia_redes_computadores_20,institucional,ENADE,Redes de Computadores,H2,ABCDE,B,0.2
+ENADE_2021_2021_PV_tecnologia_redes_computadores_20,institucional,ENADE,Redes de Computadores,H3,DE,B,0.0
+ENADE_2021_2021_PV_tecnologia_redes_computadores_20,institucional,ENADE,Redes de Computadores,H4,DE,B,0.0
+ENADE_2021_2021_PV_tecnologia_redes_computadores_20,institucional,ENADE,Redes de Computadores,H5,DE,B,0.0
+ENADE_2021_2021_PV_tecnologia_redes_computadores_29,institucional,ENADE,Redes de Computadores,H0,ABCDE,A,0.2
+ENADE_2021_2021_PV_tecnologia_redes_computadores_29,institucional,ENADE,Redes de Computadores,H1,ABCDE,A,0.2
+ENADE_2021_2021_PV_tecnologia_redes_computadores_29,institucional,ENADE,Redes de Computadores,H2,ABCDE,A,0.2
+ENADE_2021_2021_PV_tecnologia_redes_computadores_29,institucional,ENADE,Redes de Computadores,H3,ABCDE,A,0.2
+ENADE_2021_2021_PV_tecnologia_redes_computadores_29,institucional,ENADE,Redes de Computadores,H4,ABCDE,A,0.2
+ENADE_2021_2021_PV_tecnologia_redes_computadores_29,institucional,ENADE,Redes de Computadores,H5,ABCDE,A,0.2
+POSCOMP_2010_mestrado/doutorado_56,institucional,POSCOMP,Redes de Computadores,H0,ABCDE,A,0.2
+POSCOMP_2010_mestrado/doutorado_56,institucional,POSCOMP,Redes de Computadores,H1,A,A,1.0
+POSCOMP_2010_mestrado/doutorado_56,institucional,POSCOMP,Redes de Computadores,H2,ABCDE,A,0.2
+POSCOMP_2010_mestrado/doutorado_56,institucional,POSCOMP,Redes de Computadores,H3,A,A,1.0
+POSCOMP_2010_mestrado/doutorado_56,institucional,POSCOMP,Redes de Computadores,H4,A,A,1.0
+POSCOMP_2010_mestrado/doutorado_56,institucional,POSCOMP,Redes de Computadores,H5,A,A,1.0
+POSCOMP_2010_mestrado/doutorado_58,institucional,POSCOMP,Redes de Computadores,H0,ABCDE,E,0.2
+POSCOMP_2010_mestrado/doutorado_58,institucional,POSCOMP,Redes de Computadores,H1,A,E,0.0
+POSCOMP_2010_mestrado/doutorado_58,institucional,POSCOMP,Redes de Computadores,H2,ABCDE,E,0.2
+POSCOMP_2010_mestrado/doutorado_58,institucional,POSCOMP,Redes de Computadores,H3,A,E,0.0
+POSCOMP_2010_mestrado/doutorado_58,institucional,POSCOMP,Redes de Computadores,H4,A,E,0.0
+POSCOMP_2010_mestrado/doutorado_58,institucional,POSCOMP,Redes de Computadores,H5,A,E,0.0
+POSCOMP_2011_mestrado/doutorado_69,institucional,POSCOMP,Redes de Computadores,H0,ABCDE,B,0.2
+POSCOMP_2011_mestrado/doutorado_69,institucional,POSCOMP,Redes de Computadores,H1,C,B,0.0
+POSCOMP_2011_mestrado/doutorado_69,institucional,POSCOMP,Redes de Computadores,H2,ABCDE,B,0.2
+POSCOMP_2011_mestrado/doutorado_69,institucional,POSCOMP,Redes de Computadores,H3,C,B,0.0
+POSCOMP_2011_mestrado/doutorado_69,institucional,POSCOMP,Redes de Computadores,H4,C,B,0.0
+POSCOMP_2011_mestrado/doutorado_69,institucional,POSCOMP,Redes de Computadores,H5,C,B,0.0
+POSCOMP_2013_mestrado/doutorado_63,institucional,POSCOMP,Redes de Computadores,H0,ABCDE,D,0.2
+POSCOMP_2013_mestrado/doutorado_63,institucional,POSCOMP,Redes de Computadores,H1,B,D,0.0
+POSCOMP_2013_mestrado/doutorado_63,institucional,POSCOMP,Redes de Computadores,H2,ABCDE,D,0.2
+POSCOMP_2013_mestrado/doutorado_63,institucional,POSCOMP,Redes de Computadores,H3,B,D,0.0
+POSCOMP_2013_mestrado/doutorado_63,institucional,POSCOMP,Redes de Computadores,H4,B,D,0.0
+POSCOMP_2013_mestrado/doutorado_63,institucional,POSCOMP,Redes de Computadores,H5,B,D,0.0
+POSCOMP_2014_mestrado/doutorado_65,institucional,POSCOMP,Redes de Computadores,H0,ABCDE,A,0.2
+POSCOMP_2014_mestrado/doutorado_65,institucional,POSCOMP,Redes de Computadores,H1,ABCDE,A,0.2
+POSCOMP_2014_mestrado/doutorado_65,institucional,POSCOMP,Redes de Computadores,H2,ABCDE,A,0.2
+POSCOMP_2014_mestrado/doutorado_65,institucional,POSCOMP,Redes de Computadores,H3,ABCDE,A,0.2
+POSCOMP_2014_mestrado/doutorado_65,institucional,POSCOMP,Redes de Computadores,H4,ABCDE,A,0.2
+POSCOMP_2014_mestrado/doutorado_65,institucional,POSCOMP,Redes de Computadores,H5,ABCDE,A,0.2
+POSCOMP_2015_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H0,ABCDE,A,0.2
+POSCOMP_2015_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H1,ABCDE,A,0.2
+POSCOMP_2015_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H2,ABCDE,A,0.2
+POSCOMP_2015_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H3,ABCDE,A,0.2
+POSCOMP_2015_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H4,ABCDE,A,0.2
+POSCOMP_2015_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H5,ABCDE,A,0.2
+POSCOMP_2017_mestrado/doutorado_60,institucional,POSCOMP,Redes de Computadores,H0,ABCDE,E,0.2
+POSCOMP_2017_mestrado/doutorado_60,institucional,POSCOMP,Redes de Computadores,H1,A,E,0.0
+POSCOMP_2017_mestrado/doutorado_60,institucional,POSCOMP,Redes de Computadores,H2,ABCDE,E,0.2
+POSCOMP_2017_mestrado/doutorado_60,institucional,POSCOMP,Redes de Computadores,H3,A,E,0.0
+POSCOMP_2017_mestrado/doutorado_60,institucional,POSCOMP,Redes de Computadores,H4,A,E,0.0
+POSCOMP_2017_mestrado/doutorado_60,institucional,POSCOMP,Redes de Computadores,H5,A,E,0.0
+POSCOMP_2018_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H0,ABCDE,A,0.2
+POSCOMP_2018_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H1,ABCDE,A,0.2
+POSCOMP_2018_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H2,ABCDE,A,0.2
+POSCOMP_2018_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H3,ABCDE,A,0.2
+POSCOMP_2018_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H4,ABCDE,A,0.2
+POSCOMP_2018_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H5,ABCDE,A,0.2
+POSCOMP_2018_mestrado/doutorado_60,institucional,POSCOMP,Redes de Computadores,H0,ABCDE,B,0.2
+POSCOMP_2018_mestrado/doutorado_60,institucional,POSCOMP,Redes de Computadores,H1,ABCDE,B,0.2
+POSCOMP_2018_mestrado/doutorado_60,institucional,POSCOMP,Redes de Computadores,H2,ABCDE,B,0.2
+POSCOMP_2018_mestrado/doutorado_60,institucional,POSCOMP,Redes de Computadores,H3,ABCDE,B,0.2
+POSCOMP_2018_mestrado/doutorado_60,institucional,POSCOMP,Redes de Computadores,H4,ABCDE,B,0.2
+POSCOMP_2018_mestrado/doutorado_60,institucional,POSCOMP,Redes de Computadores,H5,ABCDE,B,0.2
+POSCOMP_2019_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H0,ABCDE,B,0.2
+POSCOMP_2019_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H1,B,B,1.0
+POSCOMP_2019_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H2,ABCDE,B,0.2
+POSCOMP_2019_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H3,B,B,1.0
+POSCOMP_2019_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H4,B,B,1.0
+POSCOMP_2019_mestrado/doutorado_54,institucional,POSCOMP,Redes de Computadores,H5,B,B,1.0
+POSCOMP_2023_mestrado/doutorado_66,institucional,POSCOMP,Redes de Computadores,H0,ABCDE,E,0.2
+POSCOMP_2023_mestrado/doutorado_66,institucional,POSCOMP,Redes de Computadores,H1,ABCDE,E,0.2
+POSCOMP_2023_mestrado/doutorado_66,institucional,POSCOMP,Redes de Computadores,H2,ABCDE,E,0.2
+POSCOMP_2023_mestrado/doutorado_66,institucional,POSCOMP,Redes de Computadores,H3,ABCDE,E,0.2
+POSCOMP_2023_mestrado/doutorado_66,institucional,POSCOMP,Redes de Computadores,H4,ABCDE,E,0.2
+POSCOMP_2023_mestrado/doutorado_66,institucional,POSCOMP,Redes de Computadores,H5,ABCDE,E,0.2
+POSCOMP_2024_mestrado/doutorado_67,institucional,POSCOMP,Redes de Computadores,H0,ABCDE,E,0.2
+POSCOMP_2024_mestrado/doutorado_67,institucional,POSCOMP,Redes de Computadores,H1,B,E,0.0
+POSCOMP_2024_mestrado/doutorado_67,institucional,POSCOMP,Redes de Computadores,H2,ABCDE,E,0.2
+POSCOMP_2024_mestrado/doutorado_67,institucional,POSCOMP,Redes de Computadores,H3,B,E,0.0
+POSCOMP_2024_mestrado/doutorado_67,institucional,POSCOMP,Redes de Computadores,H4,B,E,0.0
+POSCOMP_2024_mestrado/doutorado_67,institucional,POSCOMP,Redes de Computadores,H5,B,E,0.0
+POSCOMP_2025_mestrado/doutorado_65,institucional,POSCOMP,Redes de Computadores,H0,ABCDE,D,0.2
+POSCOMP_2025_mestrado/doutorado_65,institucional,POSCOMP,Redes de Computadores,H1,D,D,1.0
+POSCOMP_2025_mestrado/doutorado_65,institucional,POSCOMP,Redes de Computadores,H2,ABCDE,D,0.2
+POSCOMP_2025_mestrado/doutorado_65,institucional,POSCOMP,Redes de Computadores,H3,D,D,1.0
+POSCOMP_2025_mestrado/doutorado_65,institucional,POSCOMP,Redes de Computadores,H4,D,D,1.0
+POSCOMP_2025_mestrado/doutorado_65,institucional,POSCOMP,Redes de Computadores,H5,D,D,1.0
+POSCOMP_2025_mestrado/doutorado_67,institucional,POSCOMP,Redes de Computadores,H0,ABCDE,B,0.2
+POSCOMP_2025_mestrado/doutorado_67,institucional,POSCOMP,Redes de Computadores,H1,DE,B,0.0
+POSCOMP_2025_mestrado/doutorado_67,institucional,POSCOMP,Redes de Computadores,H2,ABCDE,B,0.2
+POSCOMP_2025_mestrado/doutorado_67,institucional,POSCOMP,Redes de Computadores,H3,DE,B,0.0
+POSCOMP_2025_mestrado/doutorado_67,institucional,POSCOMP,Redes de Computadores,H4,DE,B,0.0
+POSCOMP_2025_mestrado/doutorado_67,institucional,POSCOMP,Redes de Computadores,H5,DE,B,0.0
+ENADE_2005_b1_prova_42,institucional,ENADE,Sistemas Distribuídos e Paralelos,H0,ABCDE,E,0.2
+ENADE_2005_b1_prova_42,institucional,ENADE,Sistemas Distribuídos e Paralelos,H1,A,E,0.0
+ENADE_2005_b1_prova_42,institucional,ENADE,Sistemas Distribuídos e Paralelos,H2,ACDE,E,0.25
+ENADE_2005_b1_prova_42,institucional,ENADE,Sistemas Distribuídos e Paralelos,H3,A,E,0.0
+ENADE_2005_b1_prova_42,institucional,ENADE,Sistemas Distribuídos e Paralelos,H4,A,E,0.0
+ENADE_2005_b1_prova_42,institucional,ENADE,Sistemas Distribuídos e Paralelos,H5,A,E,0.0
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_35,institucional,ENADE,Sistemas Distribuídos e Paralelos,H0,ABCDE,D,0.2
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_35,institucional,ENADE,Sistemas Distribuídos e Paralelos,H1,A,D,0.0
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_35,institucional,ENADE,Sistemas Distribuídos e Paralelos,H2,ACDE,D,0.25
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_35,institucional,ENADE,Sistemas Distribuídos e Paralelos,H3,A,D,0.0
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_35,institucional,ENADE,Sistemas Distribuídos e Paralelos,H4,A,D,0.0
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_35,institucional,ENADE,Sistemas Distribuídos e Paralelos,H5,A,D,0.0
+ENADE_2023_2023_PV_engenharia_da_computacao_38,institucional,ENADE,Sistemas Distribuídos e Paralelos,H0,ABCDE,A,0.2
+ENADE_2023_2023_PV_engenharia_da_computacao_38,institucional,ENADE,Sistemas Distribuídos e Paralelos,H1,E,A,0.0
+ENADE_2023_2023_PV_engenharia_da_computacao_38,institucional,ENADE,Sistemas Distribuídos e Paralelos,H2,ABCDE,A,0.2
+ENADE_2023_2023_PV_engenharia_da_computacao_38,institucional,ENADE,Sistemas Distribuídos e Paralelos,H3,E,A,0.0
+ENADE_2023_2023_PV_engenharia_da_computacao_38,institucional,ENADE,Sistemas Distribuídos e Paralelos,H4,E,A,0.0
+ENADE_2023_2023_PV_engenharia_da_computacao_38,institucional,ENADE,Sistemas Distribuídos e Paralelos,H5,E,A,0.0
+POSCOMP_2010_mestrado/doutorado_57,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,C,0.2
+POSCOMP_2010_mestrado/doutorado_57,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,CD,C,0.5
+POSCOMP_2010_mestrado/doutorado_57,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ACDE,C,0.25
+POSCOMP_2010_mestrado/doutorado_57,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,CD,C,0.5
+POSCOMP_2010_mestrado/doutorado_57,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,CD,C,0.5
+POSCOMP_2010_mestrado/doutorado_57,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,CD,C,0.5
+POSCOMP_2010_mestrado/doutorado_59,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,D,0.2
+POSCOMP_2010_mestrado/doutorado_59,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,E,D,0.0
+POSCOMP_2010_mestrado/doutorado_59,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,D,0.2
+POSCOMP_2010_mestrado/doutorado_59,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,E,D,0.0
+POSCOMP_2010_mestrado/doutorado_59,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,E,D,0.0
+POSCOMP_2010_mestrado/doutorado_59,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,E,D,0.0
+POSCOMP_2010_mestrado/doutorado_60,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,B,0.2
+POSCOMP_2010_mestrado/doutorado_60,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,D,B,0.0
+POSCOMP_2010_mestrado/doutorado_60,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,B,0.2
+POSCOMP_2010_mestrado/doutorado_60,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,D,B,0.0
+POSCOMP_2010_mestrado/doutorado_60,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,D,B,0.0
+POSCOMP_2010_mestrado/doutorado_60,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,D,B,0.0
+POSCOMP_2011_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,E,0.2
+POSCOMP_2011_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,D,E,0.0
+POSCOMP_2011_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,E,0.2
+POSCOMP_2011_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,D,E,0.0
+POSCOMP_2011_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,D,E,0.0
+POSCOMP_2011_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,D,E,0.0
+POSCOMP_2011_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,A,0.2
+POSCOMP_2011_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,A,A,1.0
+POSCOMP_2011_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,A,0.2
+POSCOMP_2011_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,A,A,1.0
+POSCOMP_2011_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,A,A,1.0
+POSCOMP_2011_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,A,A,1.0
+POSCOMP_2013_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,B,0.2
+POSCOMP_2013_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,C,B,0.0
+POSCOMP_2013_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,B,0.2
+POSCOMP_2013_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,C,B,0.0
+POSCOMP_2013_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,C,B,0.0
+POSCOMP_2013_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,C,B,0.0
+POSCOMP_2013_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,E,0.2
+POSCOMP_2013_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,C,E,0.0
+POSCOMP_2013_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,E,0.2
+POSCOMP_2013_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,C,E,0.0
+POSCOMP_2013_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,C,E,0.0
+POSCOMP_2013_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,C,E,0.0
+POSCOMP_2014_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,D,0.2
+POSCOMP_2014_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,B,D,0.0
+POSCOMP_2014_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABDE,D,0.25
+POSCOMP_2014_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,B,D,0.0
+POSCOMP_2014_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,B,D,0.0
+POSCOMP_2014_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,B,D,0.0
+POSCOMP_2015_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,C,0.2
+POSCOMP_2015_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,ABCDE,C,0.2
+POSCOMP_2015_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,C,0.2
+POSCOMP_2015_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,ABCDE,C,0.2
+POSCOMP_2015_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,ABCDE,C,0.2
+POSCOMP_2015_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,ABCDE,C,0.2
+POSCOMP_2016_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,A,0.2
+POSCOMP_2016_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,D,A,0.0
+POSCOMP_2016_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,A,0.2
+POSCOMP_2016_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,D,A,0.0
+POSCOMP_2016_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,D,A,0.0
+POSCOMP_2016_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,D,A,0.0
+POSCOMP_2016_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,A,0.2
+POSCOMP_2016_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,ACDE,A,0.25
+POSCOMP_2016_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,A,0.2
+POSCOMP_2016_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,ACDE,A,0.25
+POSCOMP_2016_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,ACDE,A,0.25
+POSCOMP_2016_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,ACDE,A,0.25
+POSCOMP_2017_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,B,0.2
+POSCOMP_2017_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,ABCDE,B,0.2
+POSCOMP_2017_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,B,0.2
+POSCOMP_2017_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,ABCDE,B,0.2
+POSCOMP_2017_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,ABCDE,B,0.2
+POSCOMP_2017_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,ABCDE,B,0.2
+POSCOMP_2018_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,A,0.2
+POSCOMP_2018_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,C,A,0.0
+POSCOMP_2018_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,A,0.2
+POSCOMP_2018_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,C,A,0.0
+POSCOMP_2018_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,C,A,0.0
+POSCOMP_2018_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,C,A,0.0
+POSCOMP_2018_mestrado/doutorado_67,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,C,0.2
+POSCOMP_2018_mestrado/doutorado_67,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,C,C,1.0
+POSCOMP_2018_mestrado/doutorado_67,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,C,0.2
+POSCOMP_2018_mestrado/doutorado_67,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,C,C,1.0
+POSCOMP_2018_mestrado/doutorado_67,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,C,C,1.0
+POSCOMP_2018_mestrado/doutorado_67,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,C,C,1.0
+POSCOMP_2019_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,C,0.2
+POSCOMP_2019_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,BE,C,0.0
+POSCOMP_2019_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,C,0.2
+POSCOMP_2019_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,BE,C,0.0
+POSCOMP_2019_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,BE,C,0.0
+POSCOMP_2019_mestrado/doutorado_62,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,BE,C,0.0
+POSCOMP_2019_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,A,0.2
+POSCOMP_2019_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,ACD,A,0.3333333333333333
+POSCOMP_2019_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,A,0.2
+POSCOMP_2019_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,ACD,A,0.3333333333333333
+POSCOMP_2019_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,ACD,A,0.3333333333333333
+POSCOMP_2019_mestrado/doutorado_64,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,ACD,A,0.3333333333333333
+POSCOMP_2019_mestrado/doutorado_67,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,E,0.2
+POSCOMP_2019_mestrado/doutorado_67,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,D,E,0.0
+POSCOMP_2019_mestrado/doutorado_67,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,E,0.2
+POSCOMP_2019_mestrado/doutorado_67,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,D,E,0.0
+POSCOMP_2019_mestrado/doutorado_67,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,D,E,0.0
+POSCOMP_2019_mestrado/doutorado_67,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,D,E,0.0
+POSCOMP_2023_mestrado/doutorado_43,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,E,0.2
+POSCOMP_2023_mestrado/doutorado_43,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,CE,E,0.5
+POSCOMP_2023_mestrado/doutorado_43,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,E,0.2
+POSCOMP_2023_mestrado/doutorado_43,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,CE,E,0.5
+POSCOMP_2023_mestrado/doutorado_43,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,CE,E,0.5
+POSCOMP_2023_mestrado/doutorado_43,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,CE,E,0.5
+POSCOMP_2023_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,A,0.2
+POSCOMP_2023_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,D,A,0.0
+POSCOMP_2023_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,A,0.2
+POSCOMP_2023_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,D,A,0.0
+POSCOMP_2023_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,D,A,0.0
+POSCOMP_2023_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,D,A,0.0
+POSCOMP_2023_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,B,B,1.0
+POSCOMP_2023_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,B,B,1.0
+POSCOMP_2023_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,B,B,1.0
+POSCOMP_2023_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,B,B,1.0
+POSCOMP_2023_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,C,0.2
+POSCOMP_2023_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,D,C,0.0
+POSCOMP_2023_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,BD,C,0.0
+POSCOMP_2023_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,D,C,0.0
+POSCOMP_2023_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,D,C,0.0
+POSCOMP_2023_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,D,C,0.0
+POSCOMP_2024_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,B,0.2
+POSCOMP_2024_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,E,B,0.0
+POSCOMP_2024_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,B,0.2
+POSCOMP_2024_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,E,B,0.0
+POSCOMP_2024_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,E,B,0.0
+POSCOMP_2024_mestrado/doutorado_68,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,E,B,0.0
+POSCOMP_2024_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,E,0.2
+POSCOMP_2024_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,ABCE,E,0.25
+POSCOMP_2024_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,E,0.2
+POSCOMP_2024_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,ABCE,E,0.25
+POSCOMP_2024_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,ABCE,E,0.25
+POSCOMP_2024_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,ABCE,E,0.25
+POSCOMP_2025_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,D,0.2
+POSCOMP_2025_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,BC,D,0.0
+POSCOMP_2025_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,D,0.2
+POSCOMP_2025_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,BC,D,0.0
+POSCOMP_2025_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,BC,D,0.0
+POSCOMP_2025_mestrado/doutorado_69,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,BC,D,0.0
+POSCOMP_2025_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H0,ABCDE,C,0.2
+POSCOMP_2025_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H1,B,C,0.0
+POSCOMP_2025_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H2,ABCDE,C,0.2
+POSCOMP_2025_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H3,B,C,0.0
+POSCOMP_2025_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H4,B,C,0.0
+POSCOMP_2025_mestrado/doutorado_70,institucional,POSCOMP,Sistemas Distribuídos e Paralelos,H5,B,C,0.0
+ENADE_2005_b1_prova_22,institucional,ENADE,Sistemas Operacionais,H0,ABCDE,D,0.2
+ENADE_2005_b1_prova_22,institucional,ENADE,Sistemas Operacionais,H1,A,D,0.0
+ENADE_2005_b1_prova_22,institucional,ENADE,Sistemas Operacionais,H2,ABCDE,D,0.2
+ENADE_2005_b1_prova_22,institucional,ENADE,Sistemas Operacionais,H3,A,D,0.0
+ENADE_2005_b1_prova_22,institucional,ENADE,Sistemas Operacionais,H4,A,D,0.0
+ENADE_2005_b1_prova_22,institucional,ENADE,Sistemas Operacionais,H5,A,D,0.0
+ENADE_2017_s1_prova_22,institucional,ENADE,Sistemas Operacionais,H0,ABCDE,D,0.2
+ENADE_2017_s1_prova_22,institucional,ENADE,Sistemas Operacionais,H1,E,D,0.0
+ENADE_2017_s1_prova_22,institucional,ENADE,Sistemas Operacionais,H2,ABCDE,D,0.2
+ENADE_2017_s1_prova_22,institucional,ENADE,Sistemas Operacionais,H3,E,D,0.0
+ENADE_2017_s1_prova_22,institucional,ENADE,Sistemas Operacionais,H4,E,D,0.0
+ENADE_2017_s1_prova_22,institucional,ENADE,Sistemas Operacionais,H5,E,D,0.0
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_09,institucional,ENADE,Sistemas Operacionais,H0,ABCDE,E,0.2
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_09,institucional,ENADE,Sistemas Operacionais,H1,A,E,0.0
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_09,institucional,ENADE,Sistemas Operacionais,H2,ABCDE,E,0.2
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_09,institucional,ENADE,Sistemas Operacionais,H3,A,E,0.0
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_09,institucional,ENADE,Sistemas Operacionais,H4,A,E,0.0
+ENADE_2021_2021_PV_bacharelado_ciencia_computacao_09,institucional,ENADE,Sistemas Operacionais,H5,A,E,0.0
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_28,institucional,ENADE,Sistemas Operacionais,H0,ABCDE,B,0.2
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_28,institucional,ENADE,Sistemas Operacionais,H1,E,B,0.0
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_28,institucional,ENADE,Sistemas Operacionais,H2,ABCDE,B,0.2
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_28,institucional,ENADE,Sistemas Operacionais,H3,E,B,0.0
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_28,institucional,ENADE,Sistemas Operacionais,H4,E,B,0.0
+ENADE_2021_2021_PV_tecnologia_analise_desenvolvimento_sistemas_28,institucional,ENADE,Sistemas Operacionais,H5,E,B,0.0
+POSCOMP_2010_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,B,0.2
+POSCOMP_2010_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H1,D,B,0.0
+POSCOMP_2010_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,B,0.2
+POSCOMP_2010_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H3,D,B,0.0
+POSCOMP_2010_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H4,D,B,0.0
+POSCOMP_2010_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H5,D,B,0.0
+POSCOMP_2010_mestrado/doutorado_36,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,D,0.2
+POSCOMP_2010_mestrado/doutorado_36,institucional,POSCOMP,Sistemas Operacionais,H1,C,D,0.0
+POSCOMP_2010_mestrado/doutorado_36,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,D,0.2
+POSCOMP_2010_mestrado/doutorado_36,institucional,POSCOMP,Sistemas Operacionais,H3,C,D,0.0
+POSCOMP_2010_mestrado/doutorado_36,institucional,POSCOMP,Sistemas Operacionais,H4,C,D,0.0
+POSCOMP_2010_mestrado/doutorado_36,institucional,POSCOMP,Sistemas Operacionais,H5,C,D,0.0
+POSCOMP_2010_mestrado/doutorado_38,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,A,0.2
+POSCOMP_2010_mestrado/doutorado_38,institucional,POSCOMP,Sistemas Operacionais,H1,D,A,0.0
+POSCOMP_2010_mestrado/doutorado_38,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,A,0.2
+POSCOMP_2010_mestrado/doutorado_38,institucional,POSCOMP,Sistemas Operacionais,H3,D,A,0.0
+POSCOMP_2010_mestrado/doutorado_38,institucional,POSCOMP,Sistemas Operacionais,H4,D,A,0.0
+POSCOMP_2010_mestrado/doutorado_38,institucional,POSCOMP,Sistemas Operacionais,H5,D,A,0.0
+POSCOMP_2011_mestrado/doutorado_40,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,E,0.2
+POSCOMP_2011_mestrado/doutorado_40,institucional,POSCOMP,Sistemas Operacionais,H1,A,E,0.0
+POSCOMP_2011_mestrado/doutorado_40,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,E,0.2
+POSCOMP_2011_mestrado/doutorado_40,institucional,POSCOMP,Sistemas Operacionais,H3,A,E,0.0
+POSCOMP_2011_mestrado/doutorado_40,institucional,POSCOMP,Sistemas Operacionais,H4,A,E,0.0
+POSCOMP_2011_mestrado/doutorado_40,institucional,POSCOMP,Sistemas Operacionais,H5,A,E,0.0
+POSCOMP_2011_mestrado/doutorado_41,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,A,0.2
+POSCOMP_2011_mestrado/doutorado_41,institucional,POSCOMP,Sistemas Operacionais,H1,D,A,0.0
+POSCOMP_2011_mestrado/doutorado_41,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,A,0.2
+POSCOMP_2011_mestrado/doutorado_41,institucional,POSCOMP,Sistemas Operacionais,H3,D,A,0.0
+POSCOMP_2011_mestrado/doutorado_41,institucional,POSCOMP,Sistemas Operacionais,H4,D,A,0.0
+POSCOMP_2011_mestrado/doutorado_41,institucional,POSCOMP,Sistemas Operacionais,H5,D,A,0.0
+POSCOMP_2011_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,B,0.2
+POSCOMP_2011_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H1,ABC,B,0.3333333333333333
+POSCOMP_2011_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,B,0.2
+POSCOMP_2011_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H3,ABC,B,0.3333333333333333
+POSCOMP_2011_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H4,ABC,B,0.3333333333333333
+POSCOMP_2011_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H5,ABC,B,0.3333333333333333
+POSCOMP_2013_mestrado/doutorado_43,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,C,0.2
+POSCOMP_2013_mestrado/doutorado_43,institucional,POSCOMP,Sistemas Operacionais,H1,BE,C,0.0
+POSCOMP_2013_mestrado/doutorado_43,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,C,0.2
+POSCOMP_2013_mestrado/doutorado_43,institucional,POSCOMP,Sistemas Operacionais,H3,BE,C,0.0
+POSCOMP_2013_mestrado/doutorado_43,institucional,POSCOMP,Sistemas Operacionais,H4,BE,C,0.0
+POSCOMP_2013_mestrado/doutorado_43,institucional,POSCOMP,Sistemas Operacionais,H5,BE,C,0.0
+POSCOMP_2013_mestrado/doutorado_49,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,D,0.2
+POSCOMP_2013_mestrado/doutorado_49,institucional,POSCOMP,Sistemas Operacionais,H1,D,D,1.0
+POSCOMP_2013_mestrado/doutorado_49,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,D,0.2
+POSCOMP_2013_mestrado/doutorado_49,institucional,POSCOMP,Sistemas Operacionais,H3,D,D,1.0
+POSCOMP_2013_mestrado/doutorado_49,institucional,POSCOMP,Sistemas Operacionais,H4,D,D,1.0
+POSCOMP_2013_mestrado/doutorado_49,institucional,POSCOMP,Sistemas Operacionais,H5,D,D,1.0
+POSCOMP_2014_mestrado/doutorado_34,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,C,0.2
+POSCOMP_2014_mestrado/doutorado_34,institucional,POSCOMP,Sistemas Operacionais,H1,AD,C,0.0
+POSCOMP_2014_mestrado/doutorado_34,institucional,POSCOMP,Sistemas Operacionais,H2,ABCD,C,0.25
+POSCOMP_2014_mestrado/doutorado_34,institucional,POSCOMP,Sistemas Operacionais,H3,AD,C,0.0
+POSCOMP_2014_mestrado/doutorado_34,institucional,POSCOMP,Sistemas Operacionais,H4,AD,C,0.0
+POSCOMP_2014_mestrado/doutorado_34,institucional,POSCOMP,Sistemas Operacionais,H5,AD,C,0.0
+POSCOMP_2014_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,B,0.2
+POSCOMP_2014_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H1,D,B,0.0
+POSCOMP_2014_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,B,0.2
+POSCOMP_2014_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H3,D,B,0.0
+POSCOMP_2014_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H4,D,B,0.0
+POSCOMP_2014_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H5,D,B,0.0
+POSCOMP_2015_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,D,0.2
+POSCOMP_2015_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H1,E,D,0.0
+POSCOMP_2015_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,D,0.2
+POSCOMP_2015_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H3,E,D,0.0
+POSCOMP_2015_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H4,E,D,0.0
+POSCOMP_2015_mestrado/doutorado_35,institucional,POSCOMP,Sistemas Operacionais,H5,E,D,0.0
+POSCOMP_2015_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,D,0.2
+POSCOMP_2015_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H1,B,D,0.0
+POSCOMP_2015_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,D,0.2
+POSCOMP_2015_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H3,B,D,0.0
+POSCOMP_2015_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H4,B,D,0.0
+POSCOMP_2015_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H5,B,D,0.0
+POSCOMP_2016_mestrado/doutorado_45,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,B,0.2
+POSCOMP_2016_mestrado/doutorado_45,institucional,POSCOMP,Sistemas Operacionais,H1,E,B,0.0
+POSCOMP_2016_mestrado/doutorado_45,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,B,0.2
+POSCOMP_2016_mestrado/doutorado_45,institucional,POSCOMP,Sistemas Operacionais,H3,E,B,0.0
+POSCOMP_2016_mestrado/doutorado_45,institucional,POSCOMP,Sistemas Operacionais,H4,E,B,0.0
+POSCOMP_2016_mestrado/doutorado_45,institucional,POSCOMP,Sistemas Operacionais,H5,E,B,0.0
+POSCOMP_2016_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,A,0.2
+POSCOMP_2016_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H1,E,A,0.0
+POSCOMP_2016_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,A,0.2
+POSCOMP_2016_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H3,E,A,0.0
+POSCOMP_2016_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H4,E,A,0.0
+POSCOMP_2016_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H5,E,A,0.0
+POSCOMP_2018_mestrado/doutorado_45,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,B,0.2
+POSCOMP_2018_mestrado/doutorado_45,institucional,POSCOMP,Sistemas Operacionais,H1,E,B,0.0
+POSCOMP_2018_mestrado/doutorado_45,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,B,0.2
+POSCOMP_2018_mestrado/doutorado_45,institucional,POSCOMP,Sistemas Operacionais,H3,E,B,0.0
+POSCOMP_2018_mestrado/doutorado_45,institucional,POSCOMP,Sistemas Operacionais,H4,E,B,0.0
+POSCOMP_2018_mestrado/doutorado_45,institucional,POSCOMP,Sistemas Operacionais,H5,E,B,0.0
+POSCOMP_2018_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,B,0.2
+POSCOMP_2018_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H1,ABCDE,B,0.2
+POSCOMP_2018_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,B,0.2
+POSCOMP_2018_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H3,ABCDE,B,0.2
+POSCOMP_2018_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H4,ABCDE,B,0.2
+POSCOMP_2018_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H5,ABCDE,B,0.2
+POSCOMP_2019_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,D,0.2
+POSCOMP_2019_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H1,ABCDE,D,0.2
+POSCOMP_2019_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,D,0.2
+POSCOMP_2019_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H3,ABCDE,D,0.2
+POSCOMP_2019_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H4,ABCDE,D,0.2
+POSCOMP_2019_mestrado/doutorado_46,institucional,POSCOMP,Sistemas Operacionais,H5,ABCDE,D,0.2
+POSCOMP_2023_mestrado/doutorado_40,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,E,0.2
+POSCOMP_2023_mestrado/doutorado_40,institucional,POSCOMP,Sistemas Operacionais,H1,E,E,1.0
+POSCOMP_2023_mestrado/doutorado_40,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,E,0.2
+POSCOMP_2023_mestrado/doutorado_40,institucional,POSCOMP,Sistemas Operacionais,H3,E,E,1.0
+POSCOMP_2023_mestrado/doutorado_40,institucional,POSCOMP,Sistemas Operacionais,H4,E,E,1.0
+POSCOMP_2023_mestrado/doutorado_40,institucional,POSCOMP,Sistemas Operacionais,H5,E,E,1.0
+POSCOMP_2023_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,D,0.2
+POSCOMP_2023_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H1,AB,D,0.0
+POSCOMP_2023_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,D,0.2
+POSCOMP_2023_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H3,AB,D,0.0
+POSCOMP_2023_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H4,AB,D,0.0
+POSCOMP_2023_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H5,AB,D,0.0
+POSCOMP_2023_mestrado/doutorado_44,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_44,institucional,POSCOMP,Sistemas Operacionais,H1,A,B,0.0
+POSCOMP_2023_mestrado/doutorado_44,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_44,institucional,POSCOMP,Sistemas Operacionais,H3,A,B,0.0
+POSCOMP_2023_mestrado/doutorado_44,institucional,POSCOMP,Sistemas Operacionais,H4,A,B,0.0
+POSCOMP_2023_mestrado/doutorado_44,institucional,POSCOMP,Sistemas Operacionais,H5,A,B,0.0
+POSCOMP_2024_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,E,0.2
+POSCOMP_2024_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H1,CD,E,0.0
+POSCOMP_2024_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,E,0.2
+POSCOMP_2024_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H3,CD,E,0.0
+POSCOMP_2024_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H4,CD,E,0.0
+POSCOMP_2024_mestrado/doutorado_42,institucional,POSCOMP,Sistemas Operacionais,H5,CD,E,0.0
+POSCOMP_2025_mestrado/doutorado_41,institucional,POSCOMP,Sistemas Operacionais,H0,ABCDE,A,0.2
+POSCOMP_2025_mestrado/doutorado_41,institucional,POSCOMP,Sistemas Operacionais,H1,ACD,A,0.3333333333333333
+POSCOMP_2025_mestrado/doutorado_41,institucional,POSCOMP,Sistemas Operacionais,H2,ABCDE,A,0.2
+POSCOMP_2025_mestrado/doutorado_41,institucional,POSCOMP,Sistemas Operacionais,H3,ACD,A,0.3333333333333333
+POSCOMP_2025_mestrado/doutorado_41,institucional,POSCOMP,Sistemas Operacionais,H4,ACD,A,0.3333333333333333
+POSCOMP_2025_mestrado/doutorado_41,institucional,POSCOMP,Sistemas Operacionais,H5,ACD,A,0.3333333333333333
+ENADE_2011_1_prova_11,institucional,ENADE,Teoria da Computabilidade,H0,ABCDE,C,0.2
+ENADE_2011_1_prova_11,institucional,ENADE,Teoria da Computabilidade,H1,DE,C,0.0
+ENADE_2011_1_prova_11,institucional,ENADE,Teoria da Computabilidade,H2,ABCDE,C,0.2
+ENADE_2011_1_prova_11,institucional,ENADE,Teoria da Computabilidade,H3,DE,C,0.0
+ENADE_2011_1_prova_11,institucional,ENADE,Teoria da Computabilidade,H4,DE,C,0.0
+ENADE_2011_1_prova_11,institucional,ENADE,Teoria da Computabilidade,H5,DE,C,0.0
+POSCOMP_2017_mestrado/doutorado_40,institucional,POSCOMP,Teoria da Computabilidade,H0,ABCDE,D,0.2
+POSCOMP_2017_mestrado/doutorado_40,institucional,POSCOMP,Teoria da Computabilidade,H1,D,D,1.0
+POSCOMP_2017_mestrado/doutorado_40,institucional,POSCOMP,Teoria da Computabilidade,H2,ABCDE,D,0.2
+POSCOMP_2017_mestrado/doutorado_40,institucional,POSCOMP,Teoria da Computabilidade,H3,D,D,1.0
+POSCOMP_2017_mestrado/doutorado_40,institucional,POSCOMP,Teoria da Computabilidade,H4,D,D,1.0
+POSCOMP_2017_mestrado/doutorado_40,institucional,POSCOMP,Teoria da Computabilidade,H5,D,D,1.0
+POSCOMP_2023_mestrado/doutorado_36,institucional,POSCOMP,Teoria da Computabilidade,H0,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_36,institucional,POSCOMP,Teoria da Computabilidade,H1,C,B,0.0
+POSCOMP_2023_mestrado/doutorado_36,institucional,POSCOMP,Teoria da Computabilidade,H2,ABCDE,B,0.2
+POSCOMP_2023_mestrado/doutorado_36,institucional,POSCOMP,Teoria da Computabilidade,H3,C,B,0.0
+POSCOMP_2023_mestrado/doutorado_36,institucional,POSCOMP,Teoria da Computabilidade,H4,C,B,0.0
+POSCOMP_2023_mestrado/doutorado_36,institucional,POSCOMP,Teoria da Computabilidade,H5,C,B,0.0
+POSCOMP_2024_mestrado/doutorado_38,institucional,POSCOMP,Teoria da Computabilidade,H0,ABCDE,B,0.2
+POSCOMP_2024_mestrado/doutorado_38,institucional,POSCOMP,Teoria da Computabilidade,H1,ABCDE,B,0.2
+POSCOMP_2024_mestrado/doutorado_38,institucional,POSCOMP,Teoria da Computabilidade,H2,ABCDE,B,0.2
+POSCOMP_2024_mestrado/doutorado_38,institucional,POSCOMP,Teoria da Computabilidade,H3,ABCDE,B,0.2
+POSCOMP_2024_mestrado/doutorado_38,institucional,POSCOMP,Teoria da Computabilidade,H4,ABCDE,B,0.2
+POSCOMP_2024_mestrado/doutorado_38,institucional,POSCOMP,Teoria da Computabilidade,H5,ABCDE,B,0.2
+GEMINI_001,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,A,0.2
+GEMINI_001,ia,Gemini,Análise e Complexidade de Algoritmos,H1,A,A,1.0
+GEMINI_001,ia,Gemini,Análise e Complexidade de Algoritmos,H2,ABDE,A,0.25
+GEMINI_001,ia,Gemini,Análise e Complexidade de Algoritmos,H3,A,A,1.0
+GEMINI_001,ia,Gemini,Análise e Complexidade de Algoritmos,H4,A,A,1.0
+GEMINI_001,ia,Gemini,Análise e Complexidade de Algoritmos,H5,A,A,1.0
+GEMINI_002,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+GEMINI_002,ia,Gemini,Análise e Complexidade de Algoritmos,H1,BE,B,0.5
+GEMINI_002,ia,Gemini,Análise e Complexidade de Algoritmos,H2,ABCDE,B,0.2
+GEMINI_002,ia,Gemini,Análise e Complexidade de Algoritmos,H3,BE,B,0.5
+GEMINI_002,ia,Gemini,Análise e Complexidade de Algoritmos,H4,BE,B,0.5
+GEMINI_002,ia,Gemini,Análise e Complexidade de Algoritmos,H5,BE,B,0.5
+GEMINI_003,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+GEMINI_003,ia,Gemini,Análise e Complexidade de Algoritmos,H1,D,C,0.0
+GEMINI_003,ia,Gemini,Análise e Complexidade de Algoritmos,H2,ABCDE,C,0.2
+GEMINI_003,ia,Gemini,Análise e Complexidade de Algoritmos,H3,D,C,0.0
+GEMINI_003,ia,Gemini,Análise e Complexidade de Algoritmos,H4,D,C,0.0
+GEMINI_003,ia,Gemini,Análise e Complexidade de Algoritmos,H5,D,C,0.0
+GEMINI_004,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,D,0.2
+GEMINI_004,ia,Gemini,Análise e Complexidade de Algoritmos,H1,B,D,0.0
+GEMINI_004,ia,Gemini,Análise e Complexidade de Algoritmos,H2,BCE,D,0.0
+GEMINI_004,ia,Gemini,Análise e Complexidade de Algoritmos,H3,B,D,0.0
+GEMINI_004,ia,Gemini,Análise e Complexidade de Algoritmos,H4,B,D,0.0
+GEMINI_004,ia,Gemini,Análise e Complexidade de Algoritmos,H5,B,D,0.0
+GEMINI_005,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,E,0.2
+GEMINI_005,ia,Gemini,Análise e Complexidade de Algoritmos,H1,D,E,0.0
+GEMINI_005,ia,Gemini,Análise e Complexidade de Algoritmos,H2,BCD,E,0.0
+GEMINI_005,ia,Gemini,Análise e Complexidade de Algoritmos,H3,D,E,0.0
+GEMINI_005,ia,Gemini,Análise e Complexidade de Algoritmos,H4,D,E,0.0
+GEMINI_005,ia,Gemini,Análise e Complexidade de Algoritmos,H5,D,E,0.0
+GEMINI_006,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,A,0.2
+GEMINI_006,ia,Gemini,Análise e Complexidade de Algoritmos,H1,AB,A,0.5
+GEMINI_006,ia,Gemini,Análise e Complexidade de Algoritmos,H2,ABCDE,A,0.2
+GEMINI_006,ia,Gemini,Análise e Complexidade de Algoritmos,H3,AB,A,0.5
+GEMINI_006,ia,Gemini,Análise e Complexidade de Algoritmos,H4,AB,A,0.5
+GEMINI_006,ia,Gemini,Análise e Complexidade de Algoritmos,H5,AB,A,0.5
+GEMINI_007,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+GEMINI_007,ia,Gemini,Análise e Complexidade de Algoritmos,H1,B,B,1.0
+GEMINI_007,ia,Gemini,Análise e Complexidade de Algoritmos,H2,ABDE,B,0.25
+GEMINI_007,ia,Gemini,Análise e Complexidade de Algoritmos,H3,B,B,1.0
+GEMINI_007,ia,Gemini,Análise e Complexidade de Algoritmos,H4,B,B,1.0
+GEMINI_007,ia,Gemini,Análise e Complexidade de Algoritmos,H5,B,B,1.0
+GEMINI_008,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+GEMINI_008,ia,Gemini,Análise e Complexidade de Algoritmos,H1,D,C,0.0
+GEMINI_008,ia,Gemini,Análise e Complexidade de Algoritmos,H2,ABCDE,C,0.2
+GEMINI_008,ia,Gemini,Análise e Complexidade de Algoritmos,H3,D,C,0.0
+GEMINI_008,ia,Gemini,Análise e Complexidade de Algoritmos,H4,D,C,0.0
+GEMINI_008,ia,Gemini,Análise e Complexidade de Algoritmos,H5,D,C,0.0
+GEMINI_009,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,D,0.2
+GEMINI_009,ia,Gemini,Análise e Complexidade de Algoritmos,H1,CD,D,0.5
+GEMINI_009,ia,Gemini,Análise e Complexidade de Algoritmos,H2,ABCDE,D,0.2
+GEMINI_009,ia,Gemini,Análise e Complexidade de Algoritmos,H3,CD,D,0.5
+GEMINI_009,ia,Gemini,Análise e Complexidade de Algoritmos,H4,CD,D,0.5
+GEMINI_009,ia,Gemini,Análise e Complexidade de Algoritmos,H5,CD,D,0.5
+GEMINI_010,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,E,0.2
+GEMINI_010,ia,Gemini,Análise e Complexidade de Algoritmos,H1,B,E,0.0
+GEMINI_010,ia,Gemini,Análise e Complexidade de Algoritmos,H2,ABC,E,0.0
+GEMINI_010,ia,Gemini,Análise e Complexidade de Algoritmos,H3,B,E,0.0
+GEMINI_010,ia,Gemini,Análise e Complexidade de Algoritmos,H4,B,E,0.0
+GEMINI_010,ia,Gemini,Análise e Complexidade de Algoritmos,H5,B,E,0.0
+GEMINI_011,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,A,0.2
+GEMINI_011,ia,Gemini,Análise e Complexidade de Algoritmos,H1,A,A,1.0
+GEMINI_011,ia,Gemini,Análise e Complexidade de Algoritmos,H2,BCE,A,0.0
+GEMINI_011,ia,Gemini,Análise e Complexidade de Algoritmos,H3,BC,A,0.0
+GEMINI_011,ia,Gemini,Análise e Complexidade de Algoritmos,H4,BC,A,0.0
+GEMINI_011,ia,Gemini,Análise e Complexidade de Algoritmos,H5,BC,A,0.0
+GEMINI_012,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+GEMINI_012,ia,Gemini,Análise e Complexidade de Algoritmos,H1,D,B,0.0
+GEMINI_012,ia,Gemini,Análise e Complexidade de Algoritmos,H2,CDE,B,0.0
+GEMINI_012,ia,Gemini,Análise e Complexidade de Algoritmos,H3,D,B,0.0
+GEMINI_012,ia,Gemini,Análise e Complexidade de Algoritmos,H4,D,B,0.0
+GEMINI_012,ia,Gemini,Análise e Complexidade de Algoritmos,H5,D,B,0.0
+GEMINI_013,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,A,0.2
+GEMINI_013,ia,Gemini,Análise e Complexidade de Algoritmos,H1,A,A,1.0
+GEMINI_013,ia,Gemini,Análise e Complexidade de Algoritmos,H2,ABCDE,A,0.2
+GEMINI_013,ia,Gemini,Análise e Complexidade de Algoritmos,H3,A,A,1.0
+GEMINI_013,ia,Gemini,Análise e Complexidade de Algoritmos,H4,A,A,1.0
+GEMINI_013,ia,Gemini,Análise e Complexidade de Algoritmos,H5,A,A,1.0
+GEMINI_014,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,D,0.2
+GEMINI_014,ia,Gemini,Análise e Complexidade de Algoritmos,H1,D,D,1.0
+GEMINI_014,ia,Gemini,Análise e Complexidade de Algoritmos,H2,ABCDE,D,0.2
+GEMINI_014,ia,Gemini,Análise e Complexidade de Algoritmos,H3,D,D,1.0
+GEMINI_014,ia,Gemini,Análise e Complexidade de Algoritmos,H4,D,D,1.0
+GEMINI_014,ia,Gemini,Análise e Complexidade de Algoritmos,H5,D,D,1.0
+GEMINI_015,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,E,0.2
+GEMINI_015,ia,Gemini,Análise e Complexidade de Algoritmos,H1,E,E,1.0
+GEMINI_015,ia,Gemini,Análise e Complexidade de Algoritmos,H2,ABCDE,E,0.2
+GEMINI_015,ia,Gemini,Análise e Complexidade de Algoritmos,H3,E,E,1.0
+GEMINI_015,ia,Gemini,Análise e Complexidade de Algoritmos,H4,E,E,1.0
+GEMINI_015,ia,Gemini,Análise e Complexidade de Algoritmos,H5,E,E,1.0
+GEMINI_016,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,A,0.2
+GEMINI_016,ia,Gemini,Análise e Complexidade de Algoritmos,H1,AC,A,0.5
+GEMINI_016,ia,Gemini,Análise e Complexidade de Algoritmos,H2,ABDE,A,0.25
+GEMINI_016,ia,Gemini,Análise e Complexidade de Algoritmos,H3,A,A,1.0
+GEMINI_016,ia,Gemini,Análise e Complexidade de Algoritmos,H4,A,A,1.0
+GEMINI_016,ia,Gemini,Análise e Complexidade de Algoritmos,H5,A,A,1.0
+GEMINI_017,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+GEMINI_017,ia,Gemini,Análise e Complexidade de Algoritmos,H1,D,B,0.0
+GEMINI_017,ia,Gemini,Análise e Complexidade de Algoritmos,H2,ABCDE,B,0.2
+GEMINI_017,ia,Gemini,Análise e Complexidade de Algoritmos,H3,D,B,0.0
+GEMINI_017,ia,Gemini,Análise e Complexidade de Algoritmos,H4,D,B,0.0
+GEMINI_017,ia,Gemini,Análise e Complexidade de Algoritmos,H5,D,B,0.0
+GEMINI_018,ia,Gemini,Análise e Complexidade de Algoritmos,H0,ABCDE,A,0.2
+GEMINI_018,ia,Gemini,Análise e Complexidade de Algoritmos,H1,A,A,1.0
+GEMINI_018,ia,Gemini,Análise e Complexidade de Algoritmos,H2,ABCDE,A,0.2
+GEMINI_018,ia,Gemini,Análise e Complexidade de Algoritmos,H3,A,A,1.0
+GEMINI_018,ia,Gemini,Análise e Complexidade de Algoritmos,H4,A,A,1.0
+GEMINI_018,ia,Gemini,Análise e Complexidade de Algoritmos,H5,A,A,1.0
+GEMINI_019,ia,Gemini,Arquitetura de Computadores,H0,ABCDE,D,0.2
+GEMINI_019,ia,Gemini,Arquitetura de Computadores,H1,D,D,1.0
+GEMINI_019,ia,Gemini,Arquitetura de Computadores,H2,BCDE,D,0.25
+GEMINI_019,ia,Gemini,Arquitetura de Computadores,H3,D,D,1.0
+GEMINI_019,ia,Gemini,Arquitetura de Computadores,H4,D,D,1.0
+GEMINI_019,ia,Gemini,Arquitetura de Computadores,H5,D,D,1.0
+GEMINI_020,ia,Gemini,Arquitetura de Computadores,H0,ABCDE,E,0.2
+GEMINI_020,ia,Gemini,Arquitetura de Computadores,H1,B,E,0.0
+GEMINI_020,ia,Gemini,Arquitetura de Computadores,H2,ABCDE,E,0.2
+GEMINI_020,ia,Gemini,Arquitetura de Computadores,H3,B,E,0.0
+GEMINI_020,ia,Gemini,Arquitetura de Computadores,H4,B,E,0.0
+GEMINI_020,ia,Gemini,Arquitetura de Computadores,H5,B,E,0.0
+GEMINI_021,ia,Gemini,Arquitetura de Computadores,H0,ABCDE,A,0.2
+GEMINI_021,ia,Gemini,Arquitetura de Computadores,H1,A,A,1.0
+GEMINI_021,ia,Gemini,Arquitetura de Computadores,H2,ABCDE,A,0.2
+GEMINI_021,ia,Gemini,Arquitetura de Computadores,H3,A,A,1.0
+GEMINI_021,ia,Gemini,Arquitetura de Computadores,H4,A,A,1.0
+GEMINI_021,ia,Gemini,Arquitetura de Computadores,H5,A,A,1.0
+GEMINI_022,ia,Gemini,Arquitetura de Computadores,H0,ABCDE,B,0.2
+GEMINI_022,ia,Gemini,Arquitetura de Computadores,H1,A,B,0.0
+GEMINI_022,ia,Gemini,Arquitetura de Computadores,H2,ABCDE,B,0.2
+GEMINI_022,ia,Gemini,Arquitetura de Computadores,H3,A,B,0.0
+GEMINI_022,ia,Gemini,Arquitetura de Computadores,H4,A,B,0.0
+GEMINI_022,ia,Gemini,Arquitetura de Computadores,H5,A,B,0.0
+GEMINI_023,ia,Gemini,Arquitetura de Computadores,H0,ABCDE,C,0.2
+GEMINI_023,ia,Gemini,Arquitetura de Computadores,H1,C,C,1.0
+GEMINI_023,ia,Gemini,Arquitetura de Computadores,H2,BCDE,C,0.25
+GEMINI_023,ia,Gemini,Arquitetura de Computadores,H3,C,C,1.0
+GEMINI_023,ia,Gemini,Arquitetura de Computadores,H4,C,C,1.0
+GEMINI_023,ia,Gemini,Arquitetura de Computadores,H5,C,C,1.0
+GEMINI_024,ia,Gemini,Banco de Dados,H0,ABCDE,D,0.2
+GEMINI_024,ia,Gemini,Banco de Dados,H1,A,D,0.0
+GEMINI_024,ia,Gemini,Banco de Dados,H2,ABCDE,D,0.2
+GEMINI_024,ia,Gemini,Banco de Dados,H3,A,D,0.0
+GEMINI_024,ia,Gemini,Banco de Dados,H4,A,D,0.0
+GEMINI_024,ia,Gemini,Banco de Dados,H5,A,D,0.0
+GEMINI_025,ia,Gemini,Banco de Dados,H0,ABCDE,E,0.2
+GEMINI_025,ia,Gemini,Banco de Dados,H1,A,E,0.0
+GEMINI_025,ia,Gemini,Banco de Dados,H2,BCDE,E,0.25
+GEMINI_025,ia,Gemini,Banco de Dados,H3,B,E,0.0
+GEMINI_025,ia,Gemini,Banco de Dados,H4,B,E,0.0
+GEMINI_025,ia,Gemini,Banco de Dados,H5,B,E,0.0
+GEMINI_026,ia,Gemini,Banco de Dados,H0,ABCDE,A,0.2
+GEMINI_026,ia,Gemini,Banco de Dados,H1,A,A,1.0
+GEMINI_026,ia,Gemini,Banco de Dados,H2,ACE,A,0.3333333333333333
+GEMINI_026,ia,Gemini,Banco de Dados,H3,A,A,1.0
+GEMINI_026,ia,Gemini,Banco de Dados,H4,A,A,1.0
+GEMINI_026,ia,Gemini,Banco de Dados,H5,A,A,1.0
+GEMINI_027,ia,Gemini,Banco de Dados,H0,ABCDE,B,0.2
+GEMINI_027,ia,Gemini,Banco de Dados,H1,B,B,1.0
+GEMINI_027,ia,Gemini,Banco de Dados,H2,ACDE,B,0.0
+GEMINI_027,ia,Gemini,Banco de Dados,H3,A,B,0.0
+GEMINI_027,ia,Gemini,Banco de Dados,H4,A,B,0.0
+GEMINI_027,ia,Gemini,Banco de Dados,H5,A,B,0.0
+GEMINI_028,ia,Gemini,Banco de Dados,H0,ABCDE,C,0.2
+GEMINI_028,ia,Gemini,Banco de Dados,H1,A,C,0.0
+GEMINI_028,ia,Gemini,Banco de Dados,H2,ABCDE,C,0.2
+GEMINI_028,ia,Gemini,Banco de Dados,H3,A,C,0.0
+GEMINI_028,ia,Gemini,Banco de Dados,H4,A,C,0.0
+GEMINI_028,ia,Gemini,Banco de Dados,H5,A,C,0.0
+GEMINI_029,ia,Gemini,Banco de Dados,H0,ABCDE,D,0.2
+GEMINI_029,ia,Gemini,Banco de Dados,H1,D,D,1.0
+GEMINI_029,ia,Gemini,Banco de Dados,H2,ABCD,D,0.25
+GEMINI_029,ia,Gemini,Banco de Dados,H3,D,D,1.0
+GEMINI_029,ia,Gemini,Banco de Dados,H4,D,D,1.0
+GEMINI_029,ia,Gemini,Banco de Dados,H5,D,D,1.0
+GEMINI_030,ia,Gemini,Banco de Dados,H0,ABCDE,E,0.2
+GEMINI_030,ia,Gemini,Banco de Dados,H1,E,E,1.0
+GEMINI_030,ia,Gemini,Banco de Dados,H2,ABCDE,E,0.2
+GEMINI_030,ia,Gemini,Banco de Dados,H3,E,E,1.0
+GEMINI_030,ia,Gemini,Banco de Dados,H4,E,E,1.0
+GEMINI_030,ia,Gemini,Banco de Dados,H5,E,E,1.0
+GEMINI_031,ia,Gemini,Engenharia de Software,H0,ABCDE,A,0.2
+GEMINI_031,ia,Gemini,Engenharia de Software,H1,AE,A,0.5
+GEMINI_031,ia,Gemini,Engenharia de Software,H2,ABCDE,A,0.2
+GEMINI_031,ia,Gemini,Engenharia de Software,H3,AE,A,0.5
+GEMINI_031,ia,Gemini,Engenharia de Software,H4,AE,A,0.5
+GEMINI_031,ia,Gemini,Engenharia de Software,H5,AE,A,0.5
+GEMINI_032,ia,Gemini,Engenharia de Software,H0,ABCDE,B,0.2
+GEMINI_032,ia,Gemini,Engenharia de Software,H1,AE,B,0.0
+GEMINI_032,ia,Gemini,Engenharia de Software,H2,ABCE,B,0.25
+GEMINI_032,ia,Gemini,Engenharia de Software,H3,AE,B,0.0
+GEMINI_032,ia,Gemini,Engenharia de Software,H4,AE,B,0.0
+GEMINI_032,ia,Gemini,Engenharia de Software,H5,AE,B,0.0
+GEMINI_033,ia,Gemini,Engenharia de Software,H0,ABCDE,C,0.2
+GEMINI_033,ia,Gemini,Engenharia de Software,H1,C,C,1.0
+GEMINI_033,ia,Gemini,Engenharia de Software,H2,ABCE,C,0.25
+GEMINI_033,ia,Gemini,Engenharia de Software,H3,C,C,1.0
+GEMINI_033,ia,Gemini,Engenharia de Software,H4,C,C,1.0
+GEMINI_033,ia,Gemini,Engenharia de Software,H5,C,C,1.0
+GEMINI_034,ia,Gemini,Engenharia de Software,H0,ABCDE,D,0.2
+GEMINI_034,ia,Gemini,Engenharia de Software,H1,D,D,1.0
+GEMINI_034,ia,Gemini,Engenharia de Software,H2,ABCE,D,0.0
+GEMINI_034,ia,Gemini,Engenharia de Software,H3,B,D,0.0
+GEMINI_034,ia,Gemini,Engenharia de Software,H4,B,D,0.0
+GEMINI_034,ia,Gemini,Engenharia de Software,H5,B,D,0.0
+GEMINI_035,ia,Gemini,Engenharia de Software,H0,ABCDE,E,0.2
+GEMINI_035,ia,Gemini,Engenharia de Software,H1,E,E,1.0
+GEMINI_035,ia,Gemini,Engenharia de Software,H2,ABCDE,E,0.2
+GEMINI_035,ia,Gemini,Engenharia de Software,H3,E,E,1.0
+GEMINI_035,ia,Gemini,Engenharia de Software,H4,E,E,1.0
+GEMINI_035,ia,Gemini,Engenharia de Software,H5,E,E,1.0
+GEMINI_036,ia,Gemini,Engenharia de Software,H0,ABCDE,A,0.2
+GEMINI_036,ia,Gemini,Engenharia de Software,H1,A,A,1.0
+GEMINI_036,ia,Gemini,Engenharia de Software,H2,ADE,A,0.3333333333333333
+GEMINI_036,ia,Gemini,Engenharia de Software,H3,A,A,1.0
+GEMINI_036,ia,Gemini,Engenharia de Software,H4,A,A,1.0
+GEMINI_036,ia,Gemini,Engenharia de Software,H5,A,A,1.0
+GEMINI_037,ia,Gemini,Engenharia de Software,H0,ABCDE,B,0.2
+GEMINI_037,ia,Gemini,Engenharia de Software,H1,C,B,0.0
+GEMINI_037,ia,Gemini,Engenharia de Software,H2,ABCDE,B,0.2
+GEMINI_037,ia,Gemini,Engenharia de Software,H3,C,B,0.0
+GEMINI_037,ia,Gemini,Engenharia de Software,H4,C,B,0.0
+GEMINI_037,ia,Gemini,Engenharia de Software,H5,C,B,0.0
+GEMINI_038,ia,Gemini,Engenharia de Software,H0,ABCDE,C,0.2
+GEMINI_038,ia,Gemini,Engenharia de Software,H1,D,C,0.0
+GEMINI_038,ia,Gemini,Engenharia de Software,H2,ABCDE,C,0.2
+GEMINI_038,ia,Gemini,Engenharia de Software,H3,D,C,0.0
+GEMINI_038,ia,Gemini,Engenharia de Software,H4,D,C,0.0
+GEMINI_038,ia,Gemini,Engenharia de Software,H5,D,C,0.0
+GEMINI_039,ia,Gemini,Engenharia de Software,H0,ABCDE,D,0.2
+GEMINI_039,ia,Gemini,Engenharia de Software,H1,D,D,1.0
+GEMINI_039,ia,Gemini,Engenharia de Software,H2,ABCDE,D,0.2
+GEMINI_039,ia,Gemini,Engenharia de Software,H3,D,D,1.0
+GEMINI_039,ia,Gemini,Engenharia de Software,H4,D,D,1.0
+GEMINI_039,ia,Gemini,Engenharia de Software,H5,D,D,1.0
+GEMINI_040,ia,Gemini,Estruturas de Dados,H0,ABCDE,E,0.2
+GEMINI_040,ia,Gemini,Estruturas de Dados,H1,E,E,1.0
+GEMINI_040,ia,Gemini,Estruturas de Dados,H2,ADE,E,0.3333333333333333
+GEMINI_040,ia,Gemini,Estruturas de Dados,H3,E,E,1.0
+GEMINI_040,ia,Gemini,Estruturas de Dados,H4,E,E,1.0
+GEMINI_040,ia,Gemini,Estruturas de Dados,H5,E,E,1.0
+GEMINI_041,ia,Gemini,Estruturas de Dados,H0,ABCDE,A,0.2
+GEMINI_041,ia,Gemini,Estruturas de Dados,H1,A,A,1.0
+GEMINI_041,ia,Gemini,Estruturas de Dados,H2,ABD,A,0.3333333333333333
+GEMINI_041,ia,Gemini,Estruturas de Dados,H3,A,A,1.0
+GEMINI_041,ia,Gemini,Estruturas de Dados,H4,A,A,1.0
+GEMINI_041,ia,Gemini,Estruturas de Dados,H5,A,A,1.0
+GEMINI_042,ia,Gemini,Estruturas de Dados,H0,ABCDE,B,0.2
+GEMINI_042,ia,Gemini,Estruturas de Dados,H1,B,B,1.0
+GEMINI_042,ia,Gemini,Estruturas de Dados,H2,ABCDE,B,0.2
+GEMINI_042,ia,Gemini,Estruturas de Dados,H3,B,B,1.0
+GEMINI_042,ia,Gemini,Estruturas de Dados,H4,B,B,1.0
+GEMINI_042,ia,Gemini,Estruturas de Dados,H5,B,B,1.0
+GEMINI_043,ia,Gemini,Estruturas de Dados,H0,ABCDE,C,0.2
+GEMINI_043,ia,Gemini,Estruturas de Dados,H1,C,C,1.0
+GEMINI_043,ia,Gemini,Estruturas de Dados,H2,ABCDE,C,0.2
+GEMINI_043,ia,Gemini,Estruturas de Dados,H3,C,C,1.0
+GEMINI_043,ia,Gemini,Estruturas de Dados,H4,C,C,1.0
+GEMINI_043,ia,Gemini,Estruturas de Dados,H5,C,C,1.0
+GEMINI_044,ia,Gemini,Estruturas de Dados,H0,ABCDE,D,0.2
+GEMINI_044,ia,Gemini,Estruturas de Dados,H1,CD,D,0.5
+GEMINI_044,ia,Gemini,Estruturas de Dados,H2,ABCDE,D,0.2
+GEMINI_044,ia,Gemini,Estruturas de Dados,H3,CD,D,0.5
+GEMINI_044,ia,Gemini,Estruturas de Dados,H4,CD,D,0.5
+GEMINI_044,ia,Gemini,Estruturas de Dados,H5,CD,D,0.5
+GEMINI_045,ia,Gemini,Estruturas de Dados,H0,ABCDE,E,0.2
+GEMINI_045,ia,Gemini,Estruturas de Dados,H1,E,E,1.0
+GEMINI_045,ia,Gemini,Estruturas de Dados,H2,ABDE,E,0.25
+GEMINI_045,ia,Gemini,Estruturas de Dados,H3,E,E,1.0
+GEMINI_045,ia,Gemini,Estruturas de Dados,H4,E,E,1.0
+GEMINI_045,ia,Gemini,Estruturas de Dados,H5,E,E,1.0
+GEMINI_046,ia,Gemini,Estruturas de Dados,H0,ABCDE,A,0.2
+GEMINI_046,ia,Gemini,Estruturas de Dados,H1,A,A,1.0
+GEMINI_046,ia,Gemini,Estruturas de Dados,H2,ABDE,A,0.25
+GEMINI_046,ia,Gemini,Estruturas de Dados,H3,A,A,1.0
+GEMINI_046,ia,Gemini,Estruturas de Dados,H4,A,A,1.0
+GEMINI_046,ia,Gemini,Estruturas de Dados,H5,A,A,1.0
+GEMINI_047,ia,Gemini,Estruturas de Dados,H0,ABCDE,B,0.2
+GEMINI_047,ia,Gemini,Estruturas de Dados,H1,B,B,1.0
+GEMINI_047,ia,Gemini,Estruturas de Dados,H2,ACE,B,0.0
+GEMINI_047,ia,Gemini,Estruturas de Dados,H3,C,B,0.0
+GEMINI_047,ia,Gemini,Estruturas de Dados,H4,C,B,0.0
+GEMINI_047,ia,Gemini,Estruturas de Dados,H5,C,B,0.0
+GEMINI_048,ia,Gemini,Estruturas de Dados,H0,ABCDE,C,0.2
+GEMINI_048,ia,Gemini,Estruturas de Dados,H1,A,C,0.0
+GEMINI_048,ia,Gemini,Estruturas de Dados,H2,ACDE,C,0.25
+GEMINI_048,ia,Gemini,Estruturas de Dados,H3,A,C,0.0
+GEMINI_048,ia,Gemini,Estruturas de Dados,H4,A,C,0.0
+GEMINI_048,ia,Gemini,Estruturas de Dados,H5,A,C,0.0
+GEMINI_049,ia,Gemini,Estruturas de Dados,H0,ABCDE,D,0.2
+GEMINI_049,ia,Gemini,Estruturas de Dados,H1,D,D,1.0
+GEMINI_049,ia,Gemini,Estruturas de Dados,H2,ABDE,D,0.25
+GEMINI_049,ia,Gemini,Estruturas de Dados,H3,D,D,1.0
+GEMINI_049,ia,Gemini,Estruturas de Dados,H4,D,D,1.0
+GEMINI_049,ia,Gemini,Estruturas de Dados,H5,D,D,1.0
+GEMINI_050,ia,Gemini,Linguagens Formais e Compiladores,H0,ABCDE,E,0.2
+GEMINI_050,ia,Gemini,Linguagens Formais e Compiladores,H1,C,E,0.0
+GEMINI_050,ia,Gemini,Linguagens Formais e Compiladores,H2,ABCDE,E,0.2
+GEMINI_050,ia,Gemini,Linguagens Formais e Compiladores,H3,C,E,0.0
+GEMINI_050,ia,Gemini,Linguagens Formais e Compiladores,H4,C,E,0.0
+GEMINI_050,ia,Gemini,Linguagens Formais e Compiladores,H5,C,E,0.0
+GEMINI_051,ia,Gemini,Linguagens Formais e Compiladores,H0,ABCDE,A,0.2
+GEMINI_051,ia,Gemini,Linguagens Formais e Compiladores,H1,C,A,0.0
+GEMINI_051,ia,Gemini,Linguagens Formais e Compiladores,H2,ABCDE,A,0.2
+GEMINI_051,ia,Gemini,Linguagens Formais e Compiladores,H3,C,A,0.0
+GEMINI_051,ia,Gemini,Linguagens Formais e Compiladores,H4,C,A,0.0
+GEMINI_051,ia,Gemini,Linguagens Formais e Compiladores,H5,C,A,0.0
+GEMINI_052,ia,Gemini,Linguagens Formais e Compiladores,H0,ABCDE,B,0.2
+GEMINI_052,ia,Gemini,Linguagens Formais e Compiladores,H1,B,B,1.0
+GEMINI_052,ia,Gemini,Linguagens Formais e Compiladores,H2,ABCD,B,0.25
+GEMINI_052,ia,Gemini,Linguagens Formais e Compiladores,H3,B,B,1.0
+GEMINI_052,ia,Gemini,Linguagens Formais e Compiladores,H4,B,B,1.0
+GEMINI_052,ia,Gemini,Linguagens Formais e Compiladores,H5,B,B,1.0
+GEMINI_053,ia,Gemini,Linguagens Formais e Compiladores,H0,ABCDE,C,0.2
+GEMINI_053,ia,Gemini,Linguagens Formais e Compiladores,H1,D,C,0.0
+GEMINI_053,ia,Gemini,Linguagens Formais e Compiladores,H2,ABCDE,C,0.2
+GEMINI_053,ia,Gemini,Linguagens Formais e Compiladores,H3,D,C,0.0
+GEMINI_053,ia,Gemini,Linguagens Formais e Compiladores,H4,D,C,0.0
+GEMINI_053,ia,Gemini,Linguagens Formais e Compiladores,H5,D,C,0.0
+GEMINI_054,ia,Gemini,Linguagens Formais e Compiladores,H0,ABCDE,D,0.2
+GEMINI_054,ia,Gemini,Linguagens Formais e Compiladores,H1,D,D,1.0
+GEMINI_054,ia,Gemini,Linguagens Formais e Compiladores,H2,ABDE,D,0.25
+GEMINI_054,ia,Gemini,Linguagens Formais e Compiladores,H3,D,D,1.0
+GEMINI_054,ia,Gemini,Linguagens Formais e Compiladores,H4,D,D,1.0
+GEMINI_054,ia,Gemini,Linguagens Formais e Compiladores,H5,D,D,1.0
+GEMINI_055,ia,Gemini,Linguagens Formais e Compiladores,H0,ABCDE,E,0.2
+GEMINI_055,ia,Gemini,Linguagens Formais e Compiladores,H1,E,E,1.0
+GEMINI_055,ia,Gemini,Linguagens Formais e Compiladores,H2,ABCDE,E,0.2
+GEMINI_055,ia,Gemini,Linguagens Formais e Compiladores,H3,E,E,1.0
+GEMINI_055,ia,Gemini,Linguagens Formais e Compiladores,H4,E,E,1.0
+GEMINI_055,ia,Gemini,Linguagens Formais e Compiladores,H5,E,E,1.0
+GEMINI_056,ia,Gemini,Linguagens Formais e Compiladores,H0,ABCDE,A,0.2
+GEMINI_056,ia,Gemini,Linguagens Formais e Compiladores,H1,A,A,1.0
+GEMINI_056,ia,Gemini,Linguagens Formais e Compiladores,H2,ABE,A,0.3333333333333333
+GEMINI_056,ia,Gemini,Linguagens Formais e Compiladores,H3,A,A,1.0
+GEMINI_056,ia,Gemini,Linguagens Formais e Compiladores,H4,A,A,1.0
+GEMINI_056,ia,Gemini,Linguagens Formais e Compiladores,H5,A,A,1.0
+GEMINI_057,ia,Gemini,Linguagens Formais e Compiladores,H0,ABCDE,B,0.2
+GEMINI_057,ia,Gemini,Linguagens Formais e Compiladores,H1,B,B,1.0
+GEMINI_057,ia,Gemini,Linguagens Formais e Compiladores,H2,ABCDE,B,0.2
+GEMINI_057,ia,Gemini,Linguagens Formais e Compiladores,H3,B,B,1.0
+GEMINI_057,ia,Gemini,Linguagens Formais e Compiladores,H4,B,B,1.0
+GEMINI_057,ia,Gemini,Linguagens Formais e Compiladores,H5,B,B,1.0
+GEMINI_058,ia,Gemini,Linguagens Formais e Compiladores,H0,ABCDE,C,0.2
+GEMINI_058,ia,Gemini,Linguagens Formais e Compiladores,H1,C,C,1.0
+GEMINI_058,ia,Gemini,Linguagens Formais e Compiladores,H2,ABCDE,C,0.2
+GEMINI_058,ia,Gemini,Linguagens Formais e Compiladores,H3,C,C,1.0
+GEMINI_058,ia,Gemini,Linguagens Formais e Compiladores,H4,C,C,1.0
+GEMINI_058,ia,Gemini,Linguagens Formais e Compiladores,H5,C,C,1.0
+GEMINI_059,ia,Gemini,Redes de Computadores,H0,ABCDE,D,0.2
+GEMINI_059,ia,Gemini,Redes de Computadores,H1,D,D,1.0
+GEMINI_059,ia,Gemini,Redes de Computadores,H2,ABCDE,D,0.2
+GEMINI_059,ia,Gemini,Redes de Computadores,H3,D,D,1.0
+GEMINI_059,ia,Gemini,Redes de Computadores,H4,D,D,1.0
+GEMINI_059,ia,Gemini,Redes de Computadores,H5,D,D,1.0
+GEMINI_060,ia,Gemini,Redes de Computadores,H0,ABCDE,E,0.2
+GEMINI_060,ia,Gemini,Redes de Computadores,H1,E,E,1.0
+GEMINI_060,ia,Gemini,Redes de Computadores,H2,ABCDE,E,0.2
+GEMINI_060,ia,Gemini,Redes de Computadores,H3,E,E,1.0
+GEMINI_060,ia,Gemini,Redes de Computadores,H4,E,E,1.0
+GEMINI_060,ia,Gemini,Redes de Computadores,H5,E,E,1.0
+GEMINI_061,ia,Gemini,Redes de Computadores,H0,ABCDE,A,0.2
+GEMINI_061,ia,Gemini,Redes de Computadores,H1,A,A,1.0
+GEMINI_061,ia,Gemini,Redes de Computadores,H2,ABCD,A,0.25
+GEMINI_061,ia,Gemini,Redes de Computadores,H3,A,A,1.0
+GEMINI_061,ia,Gemini,Redes de Computadores,H4,A,A,1.0
+GEMINI_061,ia,Gemini,Redes de Computadores,H5,A,A,1.0
+GEMINI_062,ia,Gemini,Redes de Computadores,H0,ABCDE,B,0.2
+GEMINI_062,ia,Gemini,Redes de Computadores,H1,B,B,1.0
+GEMINI_062,ia,Gemini,Redes de Computadores,H2,ABCDE,B,0.2
+GEMINI_062,ia,Gemini,Redes de Computadores,H3,B,B,1.0
+GEMINI_062,ia,Gemini,Redes de Computadores,H4,B,B,1.0
+GEMINI_062,ia,Gemini,Redes de Computadores,H5,B,B,1.0
+GEMINI_063,ia,Gemini,Redes de Computadores,H0,ABCDE,C,0.2
+GEMINI_063,ia,Gemini,Redes de Computadores,H1,C,C,1.0
+GEMINI_063,ia,Gemini,Redes de Computadores,H2,ABCDE,C,0.2
+GEMINI_063,ia,Gemini,Redes de Computadores,H3,C,C,1.0
+GEMINI_063,ia,Gemini,Redes de Computadores,H4,C,C,1.0
+GEMINI_063,ia,Gemini,Redes de Computadores,H5,C,C,1.0
+GEMINI_064,ia,Gemini,Redes de Computadores,H0,ABCDE,D,0.2
+GEMINI_064,ia,Gemini,Redes de Computadores,H1,D,D,1.0
+GEMINI_064,ia,Gemini,Redes de Computadores,H2,ABCDE,D,0.2
+GEMINI_064,ia,Gemini,Redes de Computadores,H3,D,D,1.0
+GEMINI_064,ia,Gemini,Redes de Computadores,H4,D,D,1.0
+GEMINI_064,ia,Gemini,Redes de Computadores,H5,D,D,1.0
+GEMINI_065,ia,Gemini,Redes de Computadores,H0,ABCDE,E,0.2
+GEMINI_065,ia,Gemini,Redes de Computadores,H1,E,E,1.0
+GEMINI_065,ia,Gemini,Redes de Computadores,H2,ABCDE,E,0.2
+GEMINI_065,ia,Gemini,Redes de Computadores,H3,E,E,1.0
+GEMINI_065,ia,Gemini,Redes de Computadores,H4,E,E,1.0
+GEMINI_065,ia,Gemini,Redes de Computadores,H5,E,E,1.0
+GEMINI_066,ia,Gemini,Redes de Computadores,H0,ABCDE,A,0.2
+GEMINI_066,ia,Gemini,Redes de Computadores,H1,A,A,1.0
+GEMINI_066,ia,Gemini,Redes de Computadores,H2,ABCDE,A,0.2
+GEMINI_066,ia,Gemini,Redes de Computadores,H3,A,A,1.0
+GEMINI_066,ia,Gemini,Redes de Computadores,H4,A,A,1.0
+GEMINI_066,ia,Gemini,Redes de Computadores,H5,A,A,1.0
+GEMINI_067,ia,Gemini,Redes de Computadores,H0,ABCDE,B,0.2
+GEMINI_067,ia,Gemini,Redes de Computadores,H1,B,B,1.0
+GEMINI_067,ia,Gemini,Redes de Computadores,H2,BDE,B,0.3333333333333333
+GEMINI_067,ia,Gemini,Redes de Computadores,H3,B,B,1.0
+GEMINI_067,ia,Gemini,Redes de Computadores,H4,B,B,1.0
+GEMINI_067,ia,Gemini,Redes de Computadores,H5,B,B,1.0
+GEMINI_068,ia,Gemini,Redes de Computadores,H0,ABCDE,C,0.2
+GEMINI_068,ia,Gemini,Redes de Computadores,H1,A,C,0.0
+GEMINI_068,ia,Gemini,Redes de Computadores,H2,ABCDE,C,0.2
+GEMINI_068,ia,Gemini,Redes de Computadores,H3,A,C,0.0
+GEMINI_068,ia,Gemini,Redes de Computadores,H4,A,C,0.0
+GEMINI_068,ia,Gemini,Redes de Computadores,H5,A,C,0.0
+GEMINI_069,ia,Gemini,Redes de Computadores,H0,ABCDE,D,0.2
+GEMINI_069,ia,Gemini,Redes de Computadores,H1,D,D,1.0
+GEMINI_069,ia,Gemini,Redes de Computadores,H2,ABCDE,D,0.2
+GEMINI_069,ia,Gemini,Redes de Computadores,H3,D,D,1.0
+GEMINI_069,ia,Gemini,Redes de Computadores,H4,D,D,1.0
+GEMINI_069,ia,Gemini,Redes de Computadores,H5,D,D,1.0
+GEMINI_070,ia,Gemini,Redes de Computadores,H0,ABCDE,E,0.2
+GEMINI_070,ia,Gemini,Redes de Computadores,H1,E,E,1.0
+GEMINI_070,ia,Gemini,Redes de Computadores,H2,ABCE,E,0.25
+GEMINI_070,ia,Gemini,Redes de Computadores,H3,E,E,1.0
+GEMINI_070,ia,Gemini,Redes de Computadores,H4,E,E,1.0
+GEMINI_070,ia,Gemini,Redes de Computadores,H5,E,E,1.0
+GEMINI_071,ia,Gemini,Redes de Computadores,H0,ABCDE,A,0.2
+GEMINI_071,ia,Gemini,Redes de Computadores,H1,A,A,1.0
+GEMINI_071,ia,Gemini,Redes de Computadores,H2,ABCDE,A,0.2
+GEMINI_071,ia,Gemini,Redes de Computadores,H3,A,A,1.0
+GEMINI_071,ia,Gemini,Redes de Computadores,H4,A,A,1.0
+GEMINI_071,ia,Gemini,Redes de Computadores,H5,A,A,1.0
+GEMINI_072,ia,Gemini,Sistemas Distribuídos e Paralelos,H0,ABCDE,B,0.2
+GEMINI_072,ia,Gemini,Sistemas Distribuídos e Paralelos,H1,B,B,1.0
+GEMINI_072,ia,Gemini,Sistemas Distribuídos e Paralelos,H2,ABCE,B,0.25
+GEMINI_072,ia,Gemini,Sistemas Distribuídos e Paralelos,H3,B,B,1.0
+GEMINI_072,ia,Gemini,Sistemas Distribuídos e Paralelos,H4,B,B,1.0
+GEMINI_072,ia,Gemini,Sistemas Distribuídos e Paralelos,H5,B,B,1.0
+GEMINI_073,ia,Gemini,Sistemas Distribuídos e Paralelos,H0,ABCDE,C,0.2
+GEMINI_073,ia,Gemini,Sistemas Distribuídos e Paralelos,H1,C,C,1.0
+GEMINI_073,ia,Gemini,Sistemas Distribuídos e Paralelos,H2,ACD,C,0.3333333333333333
+GEMINI_073,ia,Gemini,Sistemas Distribuídos e Paralelos,H3,C,C,1.0
+GEMINI_073,ia,Gemini,Sistemas Distribuídos e Paralelos,H4,C,C,1.0
+GEMINI_073,ia,Gemini,Sistemas Distribuídos e Paralelos,H5,C,C,1.0
+GEMINI_074,ia,Gemini,Sistemas Distribuídos e Paralelos,H0,ABCDE,D,0.2
+GEMINI_074,ia,Gemini,Sistemas Distribuídos e Paralelos,H1,D,D,1.0
+GEMINI_074,ia,Gemini,Sistemas Distribuídos e Paralelos,H2,ABCE,D,0.0
+GEMINI_074,ia,Gemini,Sistemas Distribuídos e Paralelos,H3,A,D,0.0
+GEMINI_074,ia,Gemini,Sistemas Distribuídos e Paralelos,H4,A,D,0.0
+GEMINI_074,ia,Gemini,Sistemas Distribuídos e Paralelos,H5,A,D,0.0
+GEMINI_075,ia,Gemini,Sistemas Distribuídos e Paralelos,H0,ABCDE,E,0.2
+GEMINI_075,ia,Gemini,Sistemas Distribuídos e Paralelos,H1,E,E,1.0
+GEMINI_075,ia,Gemini,Sistemas Distribuídos e Paralelos,H2,ABDE,E,0.25
+GEMINI_075,ia,Gemini,Sistemas Distribuídos e Paralelos,H3,E,E,1.0
+GEMINI_075,ia,Gemini,Sistemas Distribuídos e Paralelos,H4,E,E,1.0
+GEMINI_075,ia,Gemini,Sistemas Distribuídos e Paralelos,H5,E,E,1.0
+GEMINI_076,ia,Gemini,Sistemas Distribuídos e Paralelos,H0,ABCDE,A,0.2
+GEMINI_076,ia,Gemini,Sistemas Distribuídos e Paralelos,H1,A,A,1.0
+GEMINI_076,ia,Gemini,Sistemas Distribuídos e Paralelos,H2,ABCDE,A,0.2
+GEMINI_076,ia,Gemini,Sistemas Distribuídos e Paralelos,H3,A,A,1.0
+GEMINI_076,ia,Gemini,Sistemas Distribuídos e Paralelos,H4,A,A,1.0
+GEMINI_076,ia,Gemini,Sistemas Distribuídos e Paralelos,H5,A,A,1.0
+GEMINI_077,ia,Gemini,Sistemas Distribuídos e Paralelos,H0,ABCDE,B,0.2
+GEMINI_077,ia,Gemini,Sistemas Distribuídos e Paralelos,H1,B,B,1.0
+GEMINI_077,ia,Gemini,Sistemas Distribuídos e Paralelos,H2,BCDE,B,0.25
+GEMINI_077,ia,Gemini,Sistemas Distribuídos e Paralelos,H3,B,B,1.0
+GEMINI_077,ia,Gemini,Sistemas Distribuídos e Paralelos,H4,B,B,1.0
+GEMINI_077,ia,Gemini,Sistemas Distribuídos e Paralelos,H5,B,B,1.0
+GEMINI_078,ia,Gemini,Sistemas Distribuídos e Paralelos,H0,ABCDE,C,0.2
+GEMINI_078,ia,Gemini,Sistemas Distribuídos e Paralelos,H1,C,C,1.0
+GEMINI_078,ia,Gemini,Sistemas Distribuídos e Paralelos,H2,BCDE,C,0.25
+GEMINI_078,ia,Gemini,Sistemas Distribuídos e Paralelos,H3,C,C,1.0
+GEMINI_078,ia,Gemini,Sistemas Distribuídos e Paralelos,H4,C,C,1.0
+GEMINI_078,ia,Gemini,Sistemas Distribuídos e Paralelos,H5,C,C,1.0
+GEMINI_079,ia,Gemini,Sistemas Distribuídos e Paralelos,H0,ABCDE,D,0.2
+GEMINI_079,ia,Gemini,Sistemas Distribuídos e Paralelos,H1,A,D,0.0
+GEMINI_079,ia,Gemini,Sistemas Distribuídos e Paralelos,H2,ABCDE,D,0.2
+GEMINI_079,ia,Gemini,Sistemas Distribuídos e Paralelos,H3,A,D,0.0
+GEMINI_079,ia,Gemini,Sistemas Distribuídos e Paralelos,H4,A,D,0.0
+GEMINI_079,ia,Gemini,Sistemas Distribuídos e Paralelos,H5,A,D,0.0
+GEMINI_080,ia,Gemini,Sistemas Distribuídos e Paralelos,H0,ABCDE,A,0.2
+GEMINI_080,ia,Gemini,Sistemas Distribuídos e Paralelos,H1,A,A,1.0
+GEMINI_080,ia,Gemini,Sistemas Distribuídos e Paralelos,H2,ABCDE,A,0.2
+GEMINI_080,ia,Gemini,Sistemas Distribuídos e Paralelos,H3,A,A,1.0
+GEMINI_080,ia,Gemini,Sistemas Distribuídos e Paralelos,H4,A,A,1.0
+GEMINI_080,ia,Gemini,Sistemas Distribuídos e Paralelos,H5,A,A,1.0
+GEMINI_081,ia,Gemini,Sistemas Distribuídos e Paralelos,H0,ABCDE,A,0.2
+GEMINI_081,ia,Gemini,Sistemas Distribuídos e Paralelos,H1,A,A,1.0
+GEMINI_081,ia,Gemini,Sistemas Distribuídos e Paralelos,H2,ACDE,A,0.25
+GEMINI_081,ia,Gemini,Sistemas Distribuídos e Paralelos,H3,A,A,1.0
+GEMINI_081,ia,Gemini,Sistemas Distribuídos e Paralelos,H4,A,A,1.0
+GEMINI_081,ia,Gemini,Sistemas Distribuídos e Paralelos,H5,A,A,1.0
+GEMINI_082,ia,Gemini,Sistemas Distribuídos e Paralelos,H0,ABCDE,B,0.2
+GEMINI_082,ia,Gemini,Sistemas Distribuídos e Paralelos,H1,B,B,1.0
+GEMINI_082,ia,Gemini,Sistemas Distribuídos e Paralelos,H2,ACDE,B,0.0
+GEMINI_082,ia,Gemini,Sistemas Distribuídos e Paralelos,H3,C,B,0.0
+GEMINI_082,ia,Gemini,Sistemas Distribuídos e Paralelos,H4,C,B,0.0
+GEMINI_082,ia,Gemini,Sistemas Distribuídos e Paralelos,H5,C,B,0.0
+GEMINI_083,ia,Gemini,Sistemas Distribuídos e Paralelos,H0,ABCDE,C,0.2
+GEMINI_083,ia,Gemini,Sistemas Distribuídos e Paralelos,H1,AC,C,0.5
+GEMINI_083,ia,Gemini,Sistemas Distribuídos e Paralelos,H2,ABCDE,C,0.2
+GEMINI_083,ia,Gemini,Sistemas Distribuídos e Paralelos,H3,AC,C,0.5
+GEMINI_083,ia,Gemini,Sistemas Distribuídos e Paralelos,H4,AC,C,0.5
+GEMINI_083,ia,Gemini,Sistemas Distribuídos e Paralelos,H5,AC,C,0.5
+GEMINI_084,ia,Gemini,Sistemas Distribuídos e Paralelos,H0,ABCDE,D,0.2
+GEMINI_084,ia,Gemini,Sistemas Distribuídos e Paralelos,H1,D,D,1.0
+GEMINI_084,ia,Gemini,Sistemas Distribuídos e Paralelos,H2,ABCE,D,0.0
+GEMINI_084,ia,Gemini,Sistemas Distribuídos e Paralelos,H3,A,D,0.0
+GEMINI_084,ia,Gemini,Sistemas Distribuídos e Paralelos,H4,A,D,0.0
+GEMINI_084,ia,Gemini,Sistemas Distribuídos e Paralelos,H5,A,D,0.0
+GEMINI_085,ia,Gemini,Sistemas Distribuídos e Paralelos,H0,ABCDE,E,0.2
+GEMINI_085,ia,Gemini,Sistemas Distribuídos e Paralelos,H1,E,E,1.0
+GEMINI_085,ia,Gemini,Sistemas Distribuídos e Paralelos,H2,ABCDE,E,0.2
+GEMINI_085,ia,Gemini,Sistemas Distribuídos e Paralelos,H3,E,E,1.0
+GEMINI_085,ia,Gemini,Sistemas Distribuídos e Paralelos,H4,E,E,1.0
+GEMINI_085,ia,Gemini,Sistemas Distribuídos e Paralelos,H5,E,E,1.0
+GEMINI_086,ia,Gemini,Sistemas Operacionais,H0,ABCDE,A,0.2
+GEMINI_086,ia,Gemini,Sistemas Operacionais,H1,A,A,1.0
+GEMINI_086,ia,Gemini,Sistemas Operacionais,H2,ABCDE,A,0.2
+GEMINI_086,ia,Gemini,Sistemas Operacionais,H3,A,A,1.0
+GEMINI_086,ia,Gemini,Sistemas Operacionais,H4,A,A,1.0
+GEMINI_086,ia,Gemini,Sistemas Operacionais,H5,A,A,1.0
+GEMINI_087,ia,Gemini,Sistemas Operacionais,H0,ABCDE,B,0.2
+GEMINI_087,ia,Gemini,Sistemas Operacionais,H1,B,B,1.0
+GEMINI_087,ia,Gemini,Sistemas Operacionais,H2,ABCE,B,0.25
+GEMINI_087,ia,Gemini,Sistemas Operacionais,H3,B,B,1.0
+GEMINI_087,ia,Gemini,Sistemas Operacionais,H4,B,B,1.0
+GEMINI_087,ia,Gemini,Sistemas Operacionais,H5,B,B,1.0
+GEMINI_088,ia,Gemini,Sistemas Operacionais,H0,ABCDE,C,0.2
+GEMINI_088,ia,Gemini,Sistemas Operacionais,H1,D,C,0.0
+GEMINI_088,ia,Gemini,Sistemas Operacionais,H2,BCDE,C,0.25
+GEMINI_088,ia,Gemini,Sistemas Operacionais,H3,D,C,0.0
+GEMINI_088,ia,Gemini,Sistemas Operacionais,H4,D,C,0.0
+GEMINI_088,ia,Gemini,Sistemas Operacionais,H5,D,C,0.0
+GEMINI_089,ia,Gemini,Sistemas Operacionais,H0,ABCDE,D,0.2
+GEMINI_089,ia,Gemini,Sistemas Operacionais,H1,B,D,0.0
+GEMINI_089,ia,Gemini,Sistemas Operacionais,H2,CD,D,0.5
+GEMINI_089,ia,Gemini,Sistemas Operacionais,H3,C,D,0.0
+GEMINI_089,ia,Gemini,Sistemas Operacionais,H4,C,D,0.0
+GEMINI_089,ia,Gemini,Sistemas Operacionais,H5,C,D,0.0
+GEMINI_090,ia,Gemini,Sistemas Operacionais,H0,ABCDE,E,0.2
+GEMINI_090,ia,Gemini,Sistemas Operacionais,H1,E,E,1.0
+GEMINI_090,ia,Gemini,Sistemas Operacionais,H2,BCDE,E,0.25
+GEMINI_090,ia,Gemini,Sistemas Operacionais,H3,E,E,1.0
+GEMINI_090,ia,Gemini,Sistemas Operacionais,H4,E,E,1.0
+GEMINI_090,ia,Gemini,Sistemas Operacionais,H5,E,E,1.0
+GEMINI_091,ia,Gemini,Sistemas Operacionais,H0,ABCDE,A,0.2
+GEMINI_091,ia,Gemini,Sistemas Operacionais,H1,A,A,1.0
+GEMINI_091,ia,Gemini,Sistemas Operacionais,H2,ABDE,A,0.25
+GEMINI_091,ia,Gemini,Sistemas Operacionais,H3,A,A,1.0
+GEMINI_091,ia,Gemini,Sistemas Operacionais,H4,A,A,1.0
+GEMINI_091,ia,Gemini,Sistemas Operacionais,H5,A,A,1.0
+GEMINI_092,ia,Gemini,Sistemas Operacionais,H0,ABCDE,A,0.2
+GEMINI_092,ia,Gemini,Sistemas Operacionais,H1,A,A,1.0
+GEMINI_092,ia,Gemini,Sistemas Operacionais,H2,ABDE,A,0.25
+GEMINI_092,ia,Gemini,Sistemas Operacionais,H3,A,A,1.0
+GEMINI_092,ia,Gemini,Sistemas Operacionais,H4,A,A,1.0
+GEMINI_092,ia,Gemini,Sistemas Operacionais,H5,A,A,1.0
+GEMINI_093,ia,Gemini,Sistemas Operacionais,H0,ABCDE,C,0.2
+GEMINI_093,ia,Gemini,Sistemas Operacionais,H1,C,C,1.0
+GEMINI_093,ia,Gemini,Sistemas Operacionais,H2,ABCD,C,0.25
+GEMINI_093,ia,Gemini,Sistemas Operacionais,H3,C,C,1.0
+GEMINI_093,ia,Gemini,Sistemas Operacionais,H4,C,C,1.0
+GEMINI_093,ia,Gemini,Sistemas Operacionais,H5,C,C,1.0
+GEMINI_094,ia,Gemini,Sistemas Operacionais,H0,ABCDE,D,0.2
+GEMINI_094,ia,Gemini,Sistemas Operacionais,H1,D,D,1.0
+GEMINI_094,ia,Gemini,Sistemas Operacionais,H2,BCDE,D,0.25
+GEMINI_094,ia,Gemini,Sistemas Operacionais,H3,D,D,1.0
+GEMINI_094,ia,Gemini,Sistemas Operacionais,H4,D,D,1.0
+GEMINI_094,ia,Gemini,Sistemas Operacionais,H5,D,D,1.0
+GEMINI_095,ia,Gemini,Sistemas Operacionais,H0,ABCDE,E,0.2
+GEMINI_095,ia,Gemini,Sistemas Operacionais,H1,D,E,0.0
+GEMINI_095,ia,Gemini,Sistemas Operacionais,H2,ABCE,E,0.25
+GEMINI_095,ia,Gemini,Sistemas Operacionais,H3,AE,E,0.5
+GEMINI_095,ia,Gemini,Sistemas Operacionais,H4,AE,E,0.5
+GEMINI_095,ia,Gemini,Sistemas Operacionais,H5,AE,E,0.5
+GEMINI_096,ia,Gemini,Sistemas Operacionais,H0,ABCDE,A,0.2
+GEMINI_096,ia,Gemini,Sistemas Operacionais,H1,A,A,1.0
+GEMINI_096,ia,Gemini,Sistemas Operacionais,H2,ABDE,A,0.25
+GEMINI_096,ia,Gemini,Sistemas Operacionais,H3,A,A,1.0
+GEMINI_096,ia,Gemini,Sistemas Operacionais,H4,A,A,1.0
+GEMINI_096,ia,Gemini,Sistemas Operacionais,H5,A,A,1.0
+GEMINI_097,ia,Gemini,Sistemas Operacionais,H0,ABCDE,B,0.2
+GEMINI_097,ia,Gemini,Sistemas Operacionais,H1,B,B,1.0
+GEMINI_097,ia,Gemini,Sistemas Operacionais,H2,ABCDE,B,0.2
+GEMINI_097,ia,Gemini,Sistemas Operacionais,H3,B,B,1.0
+GEMINI_097,ia,Gemini,Sistemas Operacionais,H4,B,B,1.0
+GEMINI_097,ia,Gemini,Sistemas Operacionais,H5,B,B,1.0
+GEMINI_098,ia,Gemini,Sistemas Operacionais,H0,ABCDE,C,0.2
+GEMINI_098,ia,Gemini,Sistemas Operacionais,H1,C,C,1.0
+GEMINI_098,ia,Gemini,Sistemas Operacionais,H2,ABCDE,C,0.2
+GEMINI_098,ia,Gemini,Sistemas Operacionais,H3,C,C,1.0
+GEMINI_098,ia,Gemini,Sistemas Operacionais,H4,C,C,1.0
+GEMINI_098,ia,Gemini,Sistemas Operacionais,H5,C,C,1.0
+GEMINI_099,ia,Gemini,Teoria da Computabilidade,H0,ABCDE,D,0.2
+GEMINI_099,ia,Gemini,Teoria da Computabilidade,H1,D,D,1.0
+GEMINI_099,ia,Gemini,Teoria da Computabilidade,H2,ABCDE,D,0.2
+GEMINI_099,ia,Gemini,Teoria da Computabilidade,H3,D,D,1.0
+GEMINI_099,ia,Gemini,Teoria da Computabilidade,H4,D,D,1.0
+GEMINI_099,ia,Gemini,Teoria da Computabilidade,H5,D,D,1.0
+GEMINI_100,ia,Gemini,Teoria da Computabilidade,H0,ABCDE,E,0.2
+GEMINI_100,ia,Gemini,Teoria da Computabilidade,H1,A,E,0.0
+GEMINI_100,ia,Gemini,Teoria da Computabilidade,H2,ABCDE,E,0.2
+GEMINI_100,ia,Gemini,Teoria da Computabilidade,H3,A,E,0.0
+GEMINI_100,ia,Gemini,Teoria da Computabilidade,H4,A,E,0.0
+GEMINI_100,ia,Gemini,Teoria da Computabilidade,H5,A,E,0.0
+CLAUDE_001,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,D,0.2
+CLAUDE_001,ia,Claude,Análise e Complexidade de Algoritmos,H1,D,D,1.0
+CLAUDE_001,ia,Claude,Análise e Complexidade de Algoritmos,H2,ABCDE,D,0.2
+CLAUDE_001,ia,Claude,Análise e Complexidade de Algoritmos,H3,D,D,1.0
+CLAUDE_001,ia,Claude,Análise e Complexidade de Algoritmos,H4,D,D,1.0
+CLAUDE_001,ia,Claude,Análise e Complexidade de Algoritmos,H5,D,D,1.0
+CLAUDE_002,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+CLAUDE_002,ia,Claude,Análise e Complexidade de Algoritmos,H1,B,B,1.0
+CLAUDE_002,ia,Claude,Análise e Complexidade de Algoritmos,H2,ABCDE,B,0.2
+CLAUDE_002,ia,Claude,Análise e Complexidade de Algoritmos,H3,B,B,1.0
+CLAUDE_002,ia,Claude,Análise e Complexidade de Algoritmos,H4,B,B,1.0
+CLAUDE_002,ia,Claude,Análise e Complexidade de Algoritmos,H5,B,B,1.0
+CLAUDE_003,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+CLAUDE_003,ia,Claude,Análise e Complexidade de Algoritmos,H1,C,C,1.0
+CLAUDE_003,ia,Claude,Análise e Complexidade de Algoritmos,H2,BCDE,C,0.25
+CLAUDE_003,ia,Claude,Análise e Complexidade de Algoritmos,H3,C,C,1.0
+CLAUDE_003,ia,Claude,Análise e Complexidade de Algoritmos,H4,C,C,1.0
+CLAUDE_003,ia,Claude,Análise e Complexidade de Algoritmos,H5,C,C,1.0
+CLAUDE_004,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,E,0.2
+CLAUDE_004,ia,Claude,Análise e Complexidade de Algoritmos,H1,C,E,0.0
+CLAUDE_004,ia,Claude,Análise e Complexidade de Algoritmos,H2,ABCDE,E,0.2
+CLAUDE_004,ia,Claude,Análise e Complexidade de Algoritmos,H3,C,E,0.0
+CLAUDE_004,ia,Claude,Análise e Complexidade de Algoritmos,H4,C,E,0.0
+CLAUDE_004,ia,Claude,Análise e Complexidade de Algoritmos,H5,C,E,0.0
+CLAUDE_005,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+CLAUDE_005,ia,Claude,Análise e Complexidade de Algoritmos,H1,C,C,1.0
+CLAUDE_005,ia,Claude,Análise e Complexidade de Algoritmos,H2,BCDE,C,0.25
+CLAUDE_005,ia,Claude,Análise e Complexidade de Algoritmos,H3,C,C,1.0
+CLAUDE_005,ia,Claude,Análise e Complexidade de Algoritmos,H4,C,C,1.0
+CLAUDE_005,ia,Claude,Análise e Complexidade de Algoritmos,H5,C,C,1.0
+CLAUDE_006,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+CLAUDE_006,ia,Claude,Análise e Complexidade de Algoritmos,H1,C,C,1.0
+CLAUDE_006,ia,Claude,Análise e Complexidade de Algoritmos,H2,CDE,C,0.3333333333333333
+CLAUDE_006,ia,Claude,Análise e Complexidade de Algoritmos,H3,C,C,1.0
+CLAUDE_006,ia,Claude,Análise e Complexidade de Algoritmos,H4,C,C,1.0
+CLAUDE_006,ia,Claude,Análise e Complexidade de Algoritmos,H5,C,C,1.0
+CLAUDE_007,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+CLAUDE_007,ia,Claude,Análise e Complexidade de Algoritmos,H1,C,C,1.0
+CLAUDE_007,ia,Claude,Análise e Complexidade de Algoritmos,H2,ABCDE,C,0.2
+CLAUDE_007,ia,Claude,Análise e Complexidade de Algoritmos,H3,C,C,1.0
+CLAUDE_007,ia,Claude,Análise e Complexidade de Algoritmos,H4,C,C,1.0
+CLAUDE_007,ia,Claude,Análise e Complexidade de Algoritmos,H5,C,C,1.0
+CLAUDE_008,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+CLAUDE_008,ia,Claude,Análise e Complexidade de Algoritmos,H1,BC,B,0.5
+CLAUDE_008,ia,Claude,Análise e Complexidade de Algoritmos,H2,ABCD,B,0.25
+CLAUDE_008,ia,Claude,Análise e Complexidade de Algoritmos,H3,BC,B,0.5
+CLAUDE_008,ia,Claude,Análise e Complexidade de Algoritmos,H4,BC,B,0.5
+CLAUDE_008,ia,Claude,Análise e Complexidade de Algoritmos,H5,BC,B,0.5
+CLAUDE_009,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,D,0.2
+CLAUDE_009,ia,Claude,Análise e Complexidade de Algoritmos,H1,A,D,0.0
+CLAUDE_009,ia,Claude,Análise e Complexidade de Algoritmos,H2,ABDE,D,0.25
+CLAUDE_009,ia,Claude,Análise e Complexidade de Algoritmos,H3,A,D,0.0
+CLAUDE_009,ia,Claude,Análise e Complexidade de Algoritmos,H4,A,D,0.0
+CLAUDE_009,ia,Claude,Análise e Complexidade de Algoritmos,H5,A,D,0.0
+CLAUDE_010,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,D,0.2
+CLAUDE_010,ia,Claude,Análise e Complexidade de Algoritmos,H1,D,D,1.0
+CLAUDE_010,ia,Claude,Análise e Complexidade de Algoritmos,H2,ACDE,D,0.25
+CLAUDE_010,ia,Claude,Análise e Complexidade de Algoritmos,H3,D,D,1.0
+CLAUDE_010,ia,Claude,Análise e Complexidade de Algoritmos,H4,D,D,1.0
+CLAUDE_010,ia,Claude,Análise e Complexidade de Algoritmos,H5,D,D,1.0
+CLAUDE_011,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,D,0.2
+CLAUDE_011,ia,Claude,Análise e Complexidade de Algoritmos,H1,D,D,1.0
+CLAUDE_011,ia,Claude,Análise e Complexidade de Algoritmos,H2,ABCDE,D,0.2
+CLAUDE_011,ia,Claude,Análise e Complexidade de Algoritmos,H3,D,D,1.0
+CLAUDE_011,ia,Claude,Análise e Complexidade de Algoritmos,H4,D,D,1.0
+CLAUDE_011,ia,Claude,Análise e Complexidade de Algoritmos,H5,D,D,1.0
+CLAUDE_012,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,A,0.2
+CLAUDE_012,ia,Claude,Análise e Complexidade de Algoritmos,H1,C,A,0.0
+CLAUDE_012,ia,Claude,Análise e Complexidade de Algoritmos,H2,ABCDE,A,0.2
+CLAUDE_012,ia,Claude,Análise e Complexidade de Algoritmos,H3,C,A,0.0
+CLAUDE_012,ia,Claude,Análise e Complexidade de Algoritmos,H4,C,A,0.0
+CLAUDE_012,ia,Claude,Análise e Complexidade de Algoritmos,H5,C,A,0.0
+CLAUDE_013,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+CLAUDE_013,ia,Claude,Análise e Complexidade de Algoritmos,H1,C,C,1.0
+CLAUDE_013,ia,Claude,Análise e Complexidade de Algoritmos,H2,ABD,C,0.0
+CLAUDE_013,ia,Claude,Análise e Complexidade de Algoritmos,H3,ABD,C,0.0
+CLAUDE_013,ia,Claude,Análise e Complexidade de Algoritmos,H4,ABD,C,0.0
+CLAUDE_013,ia,Claude,Análise e Complexidade de Algoritmos,H5,ABD,C,0.0
+CLAUDE_014,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,A,0.2
+CLAUDE_014,ia,Claude,Análise e Complexidade de Algoritmos,H1,A,A,1.0
+CLAUDE_014,ia,Claude,Análise e Complexidade de Algoritmos,H2,ABCE,A,0.25
+CLAUDE_014,ia,Claude,Análise e Complexidade de Algoritmos,H3,A,A,1.0
+CLAUDE_014,ia,Claude,Análise e Complexidade de Algoritmos,H4,A,A,1.0
+CLAUDE_014,ia,Claude,Análise e Complexidade de Algoritmos,H5,A,A,1.0
+CLAUDE_015,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,B,0.2
+CLAUDE_015,ia,Claude,Análise e Complexidade de Algoritmos,H1,B,B,1.0
+CLAUDE_015,ia,Claude,Análise e Complexidade de Algoritmos,H2,ABDE,B,0.25
+CLAUDE_015,ia,Claude,Análise e Complexidade de Algoritmos,H3,B,B,1.0
+CLAUDE_015,ia,Claude,Análise e Complexidade de Algoritmos,H4,B,B,1.0
+CLAUDE_015,ia,Claude,Análise e Complexidade de Algoritmos,H5,B,B,1.0
+CLAUDE_016,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+CLAUDE_016,ia,Claude,Análise e Complexidade de Algoritmos,H1,C,C,1.0
+CLAUDE_016,ia,Claude,Análise e Complexidade de Algoritmos,H2,ABCDE,C,0.2
+CLAUDE_016,ia,Claude,Análise e Complexidade de Algoritmos,H3,C,C,1.0
+CLAUDE_016,ia,Claude,Análise e Complexidade de Algoritmos,H4,C,C,1.0
+CLAUDE_016,ia,Claude,Análise e Complexidade de Algoritmos,H5,C,C,1.0
+CLAUDE_017,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,C,0.2
+CLAUDE_017,ia,Claude,Análise e Complexidade de Algoritmos,H1,CE,C,0.5
+CLAUDE_017,ia,Claude,Análise e Complexidade de Algoritmos,H2,ABCDE,C,0.2
+CLAUDE_017,ia,Claude,Análise e Complexidade de Algoritmos,H3,CE,C,0.5
+CLAUDE_017,ia,Claude,Análise e Complexidade de Algoritmos,H4,CE,C,0.5
+CLAUDE_017,ia,Claude,Análise e Complexidade de Algoritmos,H5,CE,C,0.5
+CLAUDE_018,ia,Claude,Análise e Complexidade de Algoritmos,H0,ABCDE,E,0.2
+CLAUDE_018,ia,Claude,Análise e Complexidade de Algoritmos,H1,E,E,1.0
+CLAUDE_018,ia,Claude,Análise e Complexidade de Algoritmos,H2,ABCDE,E,0.2
+CLAUDE_018,ia,Claude,Análise e Complexidade de Algoritmos,H3,E,E,1.0
+CLAUDE_018,ia,Claude,Análise e Complexidade de Algoritmos,H4,E,E,1.0
+CLAUDE_018,ia,Claude,Análise e Complexidade de Algoritmos,H5,E,E,1.0
+CLAUDE_019,ia,Claude,Arquitetura de Computadores,H0,ABCDE,E,0.2
+CLAUDE_019,ia,Claude,Arquitetura de Computadores,H1,D,E,0.0
+CLAUDE_019,ia,Claude,Arquitetura de Computadores,H2,ABCDE,E,0.2
+CLAUDE_019,ia,Claude,Arquitetura de Computadores,H3,D,E,0.0
+CLAUDE_019,ia,Claude,Arquitetura de Computadores,H4,D,E,0.0
+CLAUDE_019,ia,Claude,Arquitetura de Computadores,H5,D,E,0.0
+CLAUDE_020,ia,Claude,Arquitetura de Computadores,H0,ABCDE,B,0.2
+CLAUDE_020,ia,Claude,Arquitetura de Computadores,H1,B,B,1.0
+CLAUDE_020,ia,Claude,Arquitetura de Computadores,H2,ABCDE,B,0.2
+CLAUDE_020,ia,Claude,Arquitetura de Computadores,H3,B,B,1.0
+CLAUDE_020,ia,Claude,Arquitetura de Computadores,H4,B,B,1.0
+CLAUDE_020,ia,Claude,Arquitetura de Computadores,H5,B,B,1.0
+CLAUDE_021,ia,Claude,Arquitetura de Computadores,H0,ABCDE,D,0.2
+CLAUDE_021,ia,Claude,Arquitetura de Computadores,H1,D,D,1.0
+CLAUDE_021,ia,Claude,Arquitetura de Computadores,H2,ACD,D,0.3333333333333333
+CLAUDE_021,ia,Claude,Arquitetura de Computadores,H3,D,D,1.0
+CLAUDE_021,ia,Claude,Arquitetura de Computadores,H4,D,D,1.0
+CLAUDE_021,ia,Claude,Arquitetura de Computadores,H5,D,D,1.0
+CLAUDE_022,ia,Claude,Arquitetura de Computadores,H0,ABCDE,C,0.2
+CLAUDE_022,ia,Claude,Arquitetura de Computadores,H1,C,C,1.0
+CLAUDE_022,ia,Claude,Arquitetura de Computadores,H2,ABCD,C,0.25
+CLAUDE_022,ia,Claude,Arquitetura de Computadores,H3,C,C,1.0
+CLAUDE_022,ia,Claude,Arquitetura de Computadores,H4,C,C,1.0
+CLAUDE_022,ia,Claude,Arquitetura de Computadores,H5,C,C,1.0
+CLAUDE_023,ia,Claude,Arquitetura de Computadores,H0,ABCDE,A,0.2
+CLAUDE_023,ia,Claude,Arquitetura de Computadores,H1,A,A,1.0
+CLAUDE_023,ia,Claude,Arquitetura de Computadores,H2,ABCDE,A,0.2
+CLAUDE_023,ia,Claude,Arquitetura de Computadores,H3,A,A,1.0
+CLAUDE_023,ia,Claude,Arquitetura de Computadores,H4,A,A,1.0
+CLAUDE_023,ia,Claude,Arquitetura de Computadores,H5,A,A,1.0
+CLAUDE_024,ia,Claude,Banco de Dados,H0,ABCDE,E,0.2
+CLAUDE_024,ia,Claude,Banco de Dados,H1,E,E,1.0
+CLAUDE_024,ia,Claude,Banco de Dados,H2,ABCDE,E,0.2
+CLAUDE_024,ia,Claude,Banco de Dados,H3,E,E,1.0
+CLAUDE_024,ia,Claude,Banco de Dados,H4,E,E,1.0
+CLAUDE_024,ia,Claude,Banco de Dados,H5,E,E,1.0
+CLAUDE_025,ia,Claude,Banco de Dados,H0,ABCDE,E,0.2
+CLAUDE_025,ia,Claude,Banco de Dados,H1,E,E,1.0
+CLAUDE_025,ia,Claude,Banco de Dados,H2,ABCDE,E,0.2
+CLAUDE_025,ia,Claude,Banco de Dados,H3,E,E,1.0
+CLAUDE_025,ia,Claude,Banco de Dados,H4,E,E,1.0
+CLAUDE_025,ia,Claude,Banco de Dados,H5,E,E,1.0
+CLAUDE_026,ia,Claude,Banco de Dados,H0,ABCDE,E,0.2
+CLAUDE_026,ia,Claude,Banco de Dados,H1,E,E,1.0
+CLAUDE_026,ia,Claude,Banco de Dados,H2,AC,E,0.0
+CLAUDE_026,ia,Claude,Banco de Dados,H3,C,E,0.0
+CLAUDE_026,ia,Claude,Banco de Dados,H4,E,E,1.0
+CLAUDE_026,ia,Claude,Banco de Dados,H5,E,E,1.0
+CLAUDE_027,ia,Claude,Banco de Dados,H0,ABCDE,E,0.2
+CLAUDE_027,ia,Claude,Banco de Dados,H1,ABCE,E,0.25
+CLAUDE_027,ia,Claude,Banco de Dados,H2,BCDE,E,0.25
+CLAUDE_027,ia,Claude,Banco de Dados,H3,BCE,E,0.3333333333333333
+CLAUDE_027,ia,Claude,Banco de Dados,H4,BCE,E,0.3333333333333333
+CLAUDE_027,ia,Claude,Banco de Dados,H5,BCE,E,0.3333333333333333
+CLAUDE_028,ia,Claude,Banco de Dados,H0,ABCDE,A,0.2
+CLAUDE_028,ia,Claude,Banco de Dados,H1,A,A,1.0
+CLAUDE_028,ia,Claude,Banco de Dados,H2,ACDE,A,0.25
+CLAUDE_028,ia,Claude,Banco de Dados,H3,A,A,1.0
+CLAUDE_028,ia,Claude,Banco de Dados,H4,A,A,1.0
+CLAUDE_028,ia,Claude,Banco de Dados,H5,A,A,1.0
+CLAUDE_029,ia,Claude,Banco de Dados,H0,ABCDE,A,0.2
+CLAUDE_029,ia,Claude,Banco de Dados,H1,A,A,1.0
+CLAUDE_029,ia,Claude,Banco de Dados,H2,ACDE,A,0.25
+CLAUDE_029,ia,Claude,Banco de Dados,H3,A,A,1.0
+CLAUDE_029,ia,Claude,Banco de Dados,H4,A,A,1.0
+CLAUDE_029,ia,Claude,Banco de Dados,H5,A,A,1.0
+CLAUDE_030,ia,Claude,Banco de Dados,H0,ABCDE,C,0.2
+CLAUDE_030,ia,Claude,Banco de Dados,H1,C,C,1.0
+CLAUDE_030,ia,Claude,Banco de Dados,H2,ABCDE,C,0.2
+CLAUDE_030,ia,Claude,Banco de Dados,H3,C,C,1.0
+CLAUDE_030,ia,Claude,Banco de Dados,H4,C,C,1.0
+CLAUDE_030,ia,Claude,Banco de Dados,H5,C,C,1.0
+CLAUDE_031,ia,Claude,Engenharia de Software,H0,ABCDE,B,0.2
+CLAUDE_031,ia,Claude,Engenharia de Software,H1,B,B,1.0
+CLAUDE_031,ia,Claude,Engenharia de Software,H2,ABCDE,B,0.2
+CLAUDE_031,ia,Claude,Engenharia de Software,H3,B,B,1.0
+CLAUDE_031,ia,Claude,Engenharia de Software,H4,B,B,1.0
+CLAUDE_031,ia,Claude,Engenharia de Software,H5,B,B,1.0
+CLAUDE_032,ia,Claude,Engenharia de Software,H0,ABCDE,D,0.2
+CLAUDE_032,ia,Claude,Engenharia de Software,H1,D,D,1.0
+CLAUDE_032,ia,Claude,Engenharia de Software,H2,ABCDE,D,0.2
+CLAUDE_032,ia,Claude,Engenharia de Software,H3,D,D,1.0
+CLAUDE_032,ia,Claude,Engenharia de Software,H4,D,D,1.0
+CLAUDE_032,ia,Claude,Engenharia de Software,H5,D,D,1.0
+CLAUDE_033,ia,Claude,Engenharia de Software,H0,ABCDE,C,0.2
+CLAUDE_033,ia,Claude,Engenharia de Software,H1,C,C,1.0
+CLAUDE_033,ia,Claude,Engenharia de Software,H2,ABCDE,C,0.2
+CLAUDE_033,ia,Claude,Engenharia de Software,H3,C,C,1.0
+CLAUDE_033,ia,Claude,Engenharia de Software,H4,C,C,1.0
+CLAUDE_033,ia,Claude,Engenharia de Software,H5,C,C,1.0
+CLAUDE_034,ia,Claude,Engenharia de Software,H0,ABCDE,B,0.2
+CLAUDE_034,ia,Claude,Engenharia de Software,H1,B,B,1.0
+CLAUDE_034,ia,Claude,Engenharia de Software,H2,ABCD,B,0.25
+CLAUDE_034,ia,Claude,Engenharia de Software,H3,B,B,1.0
+CLAUDE_034,ia,Claude,Engenharia de Software,H4,B,B,1.0
+CLAUDE_034,ia,Claude,Engenharia de Software,H5,B,B,1.0
+CLAUDE_035,ia,Claude,Engenharia de Software,H0,ABCDE,D,0.2
+CLAUDE_035,ia,Claude,Engenharia de Software,H1,D,D,1.0
+CLAUDE_035,ia,Claude,Engenharia de Software,H2,ABCDE,D,0.2
+CLAUDE_035,ia,Claude,Engenharia de Software,H3,D,D,1.0
+CLAUDE_035,ia,Claude,Engenharia de Software,H4,D,D,1.0
+CLAUDE_035,ia,Claude,Engenharia de Software,H5,D,D,1.0
+CLAUDE_036,ia,Claude,Engenharia de Software,H0,ABCDE,C,0.2
+CLAUDE_036,ia,Claude,Engenharia de Software,H1,C,C,1.0
+CLAUDE_036,ia,Claude,Engenharia de Software,H2,ABCD,C,0.25
+CLAUDE_036,ia,Claude,Engenharia de Software,H3,C,C,1.0
+CLAUDE_036,ia,Claude,Engenharia de Software,H4,C,C,1.0
+CLAUDE_036,ia,Claude,Engenharia de Software,H5,C,C,1.0
+CLAUDE_037,ia,Claude,Engenharia de Software,H0,ABCDE,D,0.2
+CLAUDE_037,ia,Claude,Engenharia de Software,H1,D,D,1.0
+CLAUDE_037,ia,Claude,Engenharia de Software,H2,ABCDE,D,0.2
+CLAUDE_037,ia,Claude,Engenharia de Software,H3,D,D,1.0
+CLAUDE_037,ia,Claude,Engenharia de Software,H4,D,D,1.0
+CLAUDE_037,ia,Claude,Engenharia de Software,H5,D,D,1.0
+CLAUDE_038,ia,Claude,Engenharia de Software,H0,ABCDE,C,0.2
+CLAUDE_038,ia,Claude,Engenharia de Software,H1,C,C,1.0
+CLAUDE_038,ia,Claude,Engenharia de Software,H2,ABCDE,C,0.2
+CLAUDE_038,ia,Claude,Engenharia de Software,H3,C,C,1.0
+CLAUDE_038,ia,Claude,Engenharia de Software,H4,C,C,1.0
+CLAUDE_038,ia,Claude,Engenharia de Software,H5,C,C,1.0
+CLAUDE_039,ia,Claude,Engenharia de Software,H0,ABCDE,E,0.2
+CLAUDE_039,ia,Claude,Engenharia de Software,H1,E,E,1.0
+CLAUDE_039,ia,Claude,Engenharia de Software,H2,BC,E,0.0
+CLAUDE_039,ia,Claude,Engenharia de Software,H3,B,E,0.0
+CLAUDE_039,ia,Claude,Engenharia de Software,H4,E,E,1.0
+CLAUDE_039,ia,Claude,Engenharia de Software,H5,E,E,1.0
+CLAUDE_040,ia,Claude,Estruturas de Dados,H0,ABCDE,C,0.2
+CLAUDE_040,ia,Claude,Estruturas de Dados,H1,B,C,0.0
+CLAUDE_040,ia,Claude,Estruturas de Dados,H2,ABCDE,C,0.2
+CLAUDE_040,ia,Claude,Estruturas de Dados,H3,B,C,0.0
+CLAUDE_040,ia,Claude,Estruturas de Dados,H4,B,C,0.0
+CLAUDE_040,ia,Claude,Estruturas de Dados,H5,B,C,0.0
+CLAUDE_041,ia,Claude,Estruturas de Dados,H0,ABCDE,B,0.2
+CLAUDE_041,ia,Claude,Estruturas de Dados,H1,D,B,0.0
+CLAUDE_041,ia,Claude,Estruturas de Dados,H2,ABCDE,B,0.2
+CLAUDE_041,ia,Claude,Estruturas de Dados,H3,D,B,0.0
+CLAUDE_041,ia,Claude,Estruturas de Dados,H4,D,B,0.0
+CLAUDE_041,ia,Claude,Estruturas de Dados,H5,D,B,0.0
+CLAUDE_042,ia,Claude,Estruturas de Dados,H0,ABCDE,E,0.2
+CLAUDE_042,ia,Claude,Estruturas de Dados,H1,E,E,1.0
+CLAUDE_042,ia,Claude,Estruturas de Dados,H2,ABCDE,E,0.2
+CLAUDE_042,ia,Claude,Estruturas de Dados,H3,E,E,1.0
+CLAUDE_042,ia,Claude,Estruturas de Dados,H4,E,E,1.0
+CLAUDE_042,ia,Claude,Estruturas de Dados,H5,E,E,1.0
+CLAUDE_043,ia,Claude,Estruturas de Dados,H0,ABCDE,C,0.2
+CLAUDE_043,ia,Claude,Estruturas de Dados,H1,C,C,1.0
+CLAUDE_043,ia,Claude,Estruturas de Dados,H2,ABCDE,C,0.2
+CLAUDE_043,ia,Claude,Estruturas de Dados,H3,C,C,1.0
+CLAUDE_043,ia,Claude,Estruturas de Dados,H4,C,C,1.0
+CLAUDE_043,ia,Claude,Estruturas de Dados,H5,C,C,1.0
+CLAUDE_044,ia,Claude,Estruturas de Dados,H0,ABCDE,A,0.2
+CLAUDE_044,ia,Claude,Estruturas de Dados,H1,A,A,1.0
+CLAUDE_044,ia,Claude,Estruturas de Dados,H2,ABCDE,A,0.2
+CLAUDE_044,ia,Claude,Estruturas de Dados,H3,A,A,1.0
+CLAUDE_044,ia,Claude,Estruturas de Dados,H4,A,A,1.0
+CLAUDE_044,ia,Claude,Estruturas de Dados,H5,A,A,1.0
+CLAUDE_045,ia,Claude,Estruturas de Dados,H0,ABCDE,A,0.2
+CLAUDE_045,ia,Claude,Estruturas de Dados,H1,A,A,1.0
+CLAUDE_045,ia,Claude,Estruturas de Dados,H2,ACDE,A,0.25
+CLAUDE_045,ia,Claude,Estruturas de Dados,H3,A,A,1.0
+CLAUDE_045,ia,Claude,Estruturas de Dados,H4,A,A,1.0
+CLAUDE_045,ia,Claude,Estruturas de Dados,H5,A,A,1.0
+CLAUDE_046,ia,Claude,Estruturas de Dados,H0,ABCDE,C,0.2
+CLAUDE_046,ia,Claude,Estruturas de Dados,H1,C,C,1.0
+CLAUDE_046,ia,Claude,Estruturas de Dados,H2,ABCDE,C,0.2
+CLAUDE_046,ia,Claude,Estruturas de Dados,H3,C,C,1.0
+CLAUDE_046,ia,Claude,Estruturas de Dados,H4,C,C,1.0
+CLAUDE_046,ia,Claude,Estruturas de Dados,H5,C,C,1.0
+CLAUDE_047,ia,Claude,Estruturas de Dados,H0,ABCDE,D,0.2
+CLAUDE_047,ia,Claude,Estruturas de Dados,H1,B,D,0.0
+CLAUDE_047,ia,Claude,Estruturas de Dados,H2,ABCDE,D,0.2
+CLAUDE_047,ia,Claude,Estruturas de Dados,H3,B,D,0.0
+CLAUDE_047,ia,Claude,Estruturas de Dados,H4,B,D,0.0
+CLAUDE_047,ia,Claude,Estruturas de Dados,H5,B,D,0.0
+CLAUDE_048,ia,Claude,Estruturas de Dados,H0,ABCDE,C,0.2
+CLAUDE_048,ia,Claude,Estruturas de Dados,H1,A,C,0.0
+CLAUDE_048,ia,Claude,Estruturas de Dados,H2,ABCDE,C,0.2
+CLAUDE_048,ia,Claude,Estruturas de Dados,H3,A,C,0.0
+CLAUDE_048,ia,Claude,Estruturas de Dados,H4,A,C,0.0
+CLAUDE_048,ia,Claude,Estruturas de Dados,H5,A,C,0.0
+CLAUDE_049,ia,Claude,Estruturas de Dados,H0,ABCDE,D,0.2
+CLAUDE_049,ia,Claude,Estruturas de Dados,H1,D,D,1.0
+CLAUDE_049,ia,Claude,Estruturas de Dados,H2,ABCDE,D,0.2
+CLAUDE_049,ia,Claude,Estruturas de Dados,H3,D,D,1.0
+CLAUDE_049,ia,Claude,Estruturas de Dados,H4,D,D,1.0
+CLAUDE_049,ia,Claude,Estruturas de Dados,H5,D,D,1.0
+CLAUDE_050,ia,Claude,Linguagens Formais e Compiladores,H0,ABCDE,E,0.2
+CLAUDE_050,ia,Claude,Linguagens Formais e Compiladores,H1,E,E,1.0
+CLAUDE_050,ia,Claude,Linguagens Formais e Compiladores,H2,ABCDE,E,0.2
+CLAUDE_050,ia,Claude,Linguagens Formais e Compiladores,H3,E,E,1.0
+CLAUDE_050,ia,Claude,Linguagens Formais e Compiladores,H4,E,E,1.0
+CLAUDE_050,ia,Claude,Linguagens Formais e Compiladores,H5,E,E,1.0
+CLAUDE_051,ia,Claude,Linguagens Formais e Compiladores,H0,ABCDE,A,0.2
+CLAUDE_051,ia,Claude,Linguagens Formais e Compiladores,H1,C,A,0.0
+CLAUDE_051,ia,Claude,Linguagens Formais e Compiladores,H2,ABCDE,A,0.2
+CLAUDE_051,ia,Claude,Linguagens Formais e Compiladores,H3,C,A,0.0
+CLAUDE_051,ia,Claude,Linguagens Formais e Compiladores,H4,C,A,0.0
+CLAUDE_051,ia,Claude,Linguagens Formais e Compiladores,H5,C,A,0.0
+CLAUDE_052,ia,Claude,Linguagens Formais e Compiladores,H0,ABCDE,E,0.2
+CLAUDE_052,ia,Claude,Linguagens Formais e Compiladores,H1,E,E,1.0
+CLAUDE_052,ia,Claude,Linguagens Formais e Compiladores,H2,ABCDE,E,0.2
+CLAUDE_052,ia,Claude,Linguagens Formais e Compiladores,H3,E,E,1.0
+CLAUDE_052,ia,Claude,Linguagens Formais e Compiladores,H4,E,E,1.0
+CLAUDE_052,ia,Claude,Linguagens Formais e Compiladores,H5,E,E,1.0
+CLAUDE_053,ia,Claude,Linguagens Formais e Compiladores,H0,ABCDE,B,0.2
+CLAUDE_053,ia,Claude,Linguagens Formais e Compiladores,H1,B,B,1.0
+CLAUDE_053,ia,Claude,Linguagens Formais e Compiladores,H2,ABCDE,B,0.2
+CLAUDE_053,ia,Claude,Linguagens Formais e Compiladores,H3,B,B,1.0
+CLAUDE_053,ia,Claude,Linguagens Formais e Compiladores,H4,B,B,1.0
+CLAUDE_053,ia,Claude,Linguagens Formais e Compiladores,H5,B,B,1.0
+CLAUDE_054,ia,Claude,Linguagens Formais e Compiladores,H0,ABCDE,E,0.2
+CLAUDE_054,ia,Claude,Linguagens Formais e Compiladores,H1,E,E,1.0
+CLAUDE_054,ia,Claude,Linguagens Formais e Compiladores,H2,ABCD,E,0.0
+CLAUDE_054,ia,Claude,Linguagens Formais e Compiladores,H3,A,E,0.0
+CLAUDE_054,ia,Claude,Linguagens Formais e Compiladores,H4,A,E,0.0
+CLAUDE_054,ia,Claude,Linguagens Formais e Compiladores,H5,A,E,0.0
+CLAUDE_055,ia,Claude,Linguagens Formais e Compiladores,H0,ABCDE,D,0.2
+CLAUDE_055,ia,Claude,Linguagens Formais e Compiladores,H1,D,D,1.0
+CLAUDE_055,ia,Claude,Linguagens Formais e Compiladores,H2,ABCDE,D,0.2
+CLAUDE_055,ia,Claude,Linguagens Formais e Compiladores,H3,D,D,1.0
+CLAUDE_055,ia,Claude,Linguagens Formais e Compiladores,H4,D,D,1.0
+CLAUDE_055,ia,Claude,Linguagens Formais e Compiladores,H5,D,D,1.0
+CLAUDE_056,ia,Claude,Linguagens Formais e Compiladores,H0,ABCDE,B,0.2
+CLAUDE_056,ia,Claude,Linguagens Formais e Compiladores,H1,B,B,1.0
+CLAUDE_056,ia,Claude,Linguagens Formais e Compiladores,H2,ABCDE,B,0.2
+CLAUDE_056,ia,Claude,Linguagens Formais e Compiladores,H3,B,B,1.0
+CLAUDE_056,ia,Claude,Linguagens Formais e Compiladores,H4,B,B,1.0
+CLAUDE_056,ia,Claude,Linguagens Formais e Compiladores,H5,B,B,1.0
+CLAUDE_057,ia,Claude,Linguagens Formais e Compiladores,H0,ABCDE,E,0.2
+CLAUDE_057,ia,Claude,Linguagens Formais e Compiladores,H1,E,E,1.0
+CLAUDE_057,ia,Claude,Linguagens Formais e Compiladores,H2,ACDE,E,0.25
+CLAUDE_057,ia,Claude,Linguagens Formais e Compiladores,H3,E,E,1.0
+CLAUDE_057,ia,Claude,Linguagens Formais e Compiladores,H4,E,E,1.0
+CLAUDE_057,ia,Claude,Linguagens Formais e Compiladores,H5,E,E,1.0
+CLAUDE_058,ia,Claude,Linguagens Formais e Compiladores,H0,ABCDE,B,0.2
+CLAUDE_058,ia,Claude,Linguagens Formais e Compiladores,H1,B,B,1.0
+CLAUDE_058,ia,Claude,Linguagens Formais e Compiladores,H2,ABCDE,B,0.2
+CLAUDE_058,ia,Claude,Linguagens Formais e Compiladores,H3,B,B,1.0
+CLAUDE_058,ia,Claude,Linguagens Formais e Compiladores,H4,B,B,1.0
+CLAUDE_058,ia,Claude,Linguagens Formais e Compiladores,H5,B,B,1.0
+CLAUDE_059,ia,Claude,Redes de Computadores,H0,ABCDE,E,0.2
+CLAUDE_059,ia,Claude,Redes de Computadores,H1,E,E,1.0
+CLAUDE_059,ia,Claude,Redes de Computadores,H2,ABCDE,E,0.2
+CLAUDE_059,ia,Claude,Redes de Computadores,H3,E,E,1.0
+CLAUDE_059,ia,Claude,Redes de Computadores,H4,E,E,1.0
+CLAUDE_059,ia,Claude,Redes de Computadores,H5,E,E,1.0
+CLAUDE_060,ia,Claude,Redes de Computadores,H0,ABCDE,A,0.2
+CLAUDE_060,ia,Claude,Redes de Computadores,H1,A,A,1.0
+CLAUDE_060,ia,Claude,Redes de Computadores,H2,ABCDE,A,0.2
+CLAUDE_060,ia,Claude,Redes de Computadores,H3,A,A,1.0
+CLAUDE_060,ia,Claude,Redes de Computadores,H4,A,A,1.0
+CLAUDE_060,ia,Claude,Redes de Computadores,H5,A,A,1.0
+CLAUDE_061,ia,Claude,Redes de Computadores,H0,ABCDE,D,0.2
+CLAUDE_061,ia,Claude,Redes de Computadores,H1,D,D,1.0
+CLAUDE_061,ia,Claude,Redes de Computadores,H2,ABCDE,D,0.2
+CLAUDE_061,ia,Claude,Redes de Computadores,H3,D,D,1.0
+CLAUDE_061,ia,Claude,Redes de Computadores,H4,D,D,1.0
+CLAUDE_061,ia,Claude,Redes de Computadores,H5,D,D,1.0
+CLAUDE_062,ia,Claude,Redes de Computadores,H0,ABCDE,E,0.2
+CLAUDE_062,ia,Claude,Redes de Computadores,H1,E,E,1.0
+CLAUDE_062,ia,Claude,Redes de Computadores,H2,ABCDE,E,0.2
+CLAUDE_062,ia,Claude,Redes de Computadores,H3,E,E,1.0
+CLAUDE_062,ia,Claude,Redes de Computadores,H4,E,E,1.0
+CLAUDE_062,ia,Claude,Redes de Computadores,H5,E,E,1.0
+CLAUDE_063,ia,Claude,Redes de Computadores,H0,ABCDE,A,0.2
+CLAUDE_063,ia,Claude,Redes de Computadores,H1,A,A,1.0
+CLAUDE_063,ia,Claude,Redes de Computadores,H2,ABCDE,A,0.2
+CLAUDE_063,ia,Claude,Redes de Computadores,H3,A,A,1.0
+CLAUDE_063,ia,Claude,Redes de Computadores,H4,A,A,1.0
+CLAUDE_063,ia,Claude,Redes de Computadores,H5,A,A,1.0
+CLAUDE_064,ia,Claude,Redes de Computadores,H0,ABCDE,B,0.2
+CLAUDE_064,ia,Claude,Redes de Computadores,H1,B,B,1.0
+CLAUDE_064,ia,Claude,Redes de Computadores,H2,ABCDE,B,0.2
+CLAUDE_064,ia,Claude,Redes de Computadores,H3,B,B,1.0
+CLAUDE_064,ia,Claude,Redes de Computadores,H4,B,B,1.0
+CLAUDE_064,ia,Claude,Redes de Computadores,H5,B,B,1.0
+CLAUDE_065,ia,Claude,Redes de Computadores,H0,ABCDE,D,0.2
+CLAUDE_065,ia,Claude,Redes de Computadores,H1,D,D,1.0
+CLAUDE_065,ia,Claude,Redes de Computadores,H2,ABCDE,D,0.2
+CLAUDE_065,ia,Claude,Redes de Computadores,H3,D,D,1.0
+CLAUDE_065,ia,Claude,Redes de Computadores,H4,D,D,1.0
+CLAUDE_065,ia,Claude,Redes de Computadores,H5,D,D,1.0
+CLAUDE_066,ia,Claude,Redes de Computadores,H0,ABCDE,E,0.2
+CLAUDE_066,ia,Claude,Redes de Computadores,H1,E,E,1.0
+CLAUDE_066,ia,Claude,Redes de Computadores,H2,BDE,E,0.3333333333333333
+CLAUDE_066,ia,Claude,Redes de Computadores,H3,E,E,1.0
+CLAUDE_066,ia,Claude,Redes de Computadores,H4,E,E,1.0
+CLAUDE_066,ia,Claude,Redes de Computadores,H5,E,E,1.0
+CLAUDE_067,ia,Claude,Redes de Computadores,H0,ABCDE,B,0.2
+CLAUDE_067,ia,Claude,Redes de Computadores,H1,B,B,1.0
+CLAUDE_067,ia,Claude,Redes de Computadores,H2,ABCDE,B,0.2
+CLAUDE_067,ia,Claude,Redes de Computadores,H3,B,B,1.0
+CLAUDE_067,ia,Claude,Redes de Computadores,H4,B,B,1.0
+CLAUDE_067,ia,Claude,Redes de Computadores,H5,B,B,1.0
+CLAUDE_068,ia,Claude,Redes de Computadores,H0,ABCDE,D,0.2
+CLAUDE_068,ia,Claude,Redes de Computadores,H1,D,D,1.0
+CLAUDE_068,ia,Claude,Redes de Computadores,H2,ABCDE,D,0.2
+CLAUDE_068,ia,Claude,Redes de Computadores,H3,D,D,1.0
+CLAUDE_068,ia,Claude,Redes de Computadores,H4,D,D,1.0
+CLAUDE_068,ia,Claude,Redes de Computadores,H5,D,D,1.0
+CLAUDE_069,ia,Claude,Redes de Computadores,H0,ABCDE,A,0.2
+CLAUDE_069,ia,Claude,Redes de Computadores,H1,A,A,1.0
+CLAUDE_069,ia,Claude,Redes de Computadores,H2,ABCDE,A,0.2
+CLAUDE_069,ia,Claude,Redes de Computadores,H3,A,A,1.0
+CLAUDE_069,ia,Claude,Redes de Computadores,H4,A,A,1.0
+CLAUDE_069,ia,Claude,Redes de Computadores,H5,A,A,1.0
+CLAUDE_070,ia,Claude,Redes de Computadores,H0,ABCDE,E,0.2
+CLAUDE_070,ia,Claude,Redes de Computadores,H1,E,E,1.0
+CLAUDE_070,ia,Claude,Redes de Computadores,H2,ABCDE,E,0.2
+CLAUDE_070,ia,Claude,Redes de Computadores,H3,E,E,1.0
+CLAUDE_070,ia,Claude,Redes de Computadores,H4,E,E,1.0
+CLAUDE_070,ia,Claude,Redes de Computadores,H5,E,E,1.0
+CLAUDE_071,ia,Claude,Redes de Computadores,H0,ABCDE,C,0.2
+CLAUDE_071,ia,Claude,Redes de Computadores,H1,C,C,1.0
+CLAUDE_071,ia,Claude,Redes de Computadores,H2,ABCDE,C,0.2
+CLAUDE_071,ia,Claude,Redes de Computadores,H3,C,C,1.0
+CLAUDE_071,ia,Claude,Redes de Computadores,H4,C,C,1.0
+CLAUDE_071,ia,Claude,Redes de Computadores,H5,C,C,1.0
+CLAUDE_072,ia,Claude,Sistemas Distribuídos e Paralelos,H0,ABCDE,A,0.2
+CLAUDE_072,ia,Claude,Sistemas Distribuídos e Paralelos,H1,A,A,1.0
+CLAUDE_072,ia,Claude,Sistemas Distribuídos e Paralelos,H2,ABCD,A,0.25
+CLAUDE_072,ia,Claude,Sistemas Distribuídos e Paralelos,H3,A,A,1.0
+CLAUDE_072,ia,Claude,Sistemas Distribuídos e Paralelos,H4,A,A,1.0
+CLAUDE_072,ia,Claude,Sistemas Distribuídos e Paralelos,H5,A,A,1.0
+CLAUDE_073,ia,Claude,Sistemas Distribuídos e Paralelos,H0,ABCDE,B,0.2
+CLAUDE_073,ia,Claude,Sistemas Distribuídos e Paralelos,H1,A,B,0.0
+CLAUDE_073,ia,Claude,Sistemas Distribuídos e Paralelos,H2,ABCDE,B,0.2
+CLAUDE_073,ia,Claude,Sistemas Distribuídos e Paralelos,H3,A,B,0.0
+CLAUDE_073,ia,Claude,Sistemas Distribuídos e Paralelos,H4,A,B,0.0
+CLAUDE_073,ia,Claude,Sistemas Distribuídos e Paralelos,H5,A,B,0.0
+CLAUDE_074,ia,Claude,Sistemas Distribuídos e Paralelos,H0,ABCDE,D,0.2
+CLAUDE_074,ia,Claude,Sistemas Distribuídos e Paralelos,H1,D,D,1.0
+CLAUDE_074,ia,Claude,Sistemas Distribuídos e Paralelos,H2,ABCDE,D,0.2
+CLAUDE_074,ia,Claude,Sistemas Distribuídos e Paralelos,H3,D,D,1.0
+CLAUDE_074,ia,Claude,Sistemas Distribuídos e Paralelos,H4,D,D,1.0
+CLAUDE_074,ia,Claude,Sistemas Distribuídos e Paralelos,H5,D,D,1.0
+CLAUDE_075,ia,Claude,Sistemas Distribuídos e Paralelos,H0,ABCDE,B,0.2
+CLAUDE_075,ia,Claude,Sistemas Distribuídos e Paralelos,H1,B,B,1.0
+CLAUDE_075,ia,Claude,Sistemas Distribuídos e Paralelos,H2,ABCD,B,0.25
+CLAUDE_075,ia,Claude,Sistemas Distribuídos e Paralelos,H3,B,B,1.0
+CLAUDE_075,ia,Claude,Sistemas Distribuídos e Paralelos,H4,B,B,1.0
+CLAUDE_075,ia,Claude,Sistemas Distribuídos e Paralelos,H5,B,B,1.0
+CLAUDE_076,ia,Claude,Sistemas Distribuídos e Paralelos,H0,ABCDE,B,0.2
+CLAUDE_076,ia,Claude,Sistemas Distribuídos e Paralelos,H1,B,B,1.0
+CLAUDE_076,ia,Claude,Sistemas Distribuídos e Paralelos,H2,ACDE,B,0.0
+CLAUDE_076,ia,Claude,Sistemas Distribuídos e Paralelos,H3,D,B,0.0
+CLAUDE_076,ia,Claude,Sistemas Distribuídos e Paralelos,H4,D,B,0.0
+CLAUDE_076,ia,Claude,Sistemas Distribuídos e Paralelos,H5,D,B,0.0
+CLAUDE_077,ia,Claude,Sistemas Distribuídos e Paralelos,H0,ABCDE,C,0.2
+CLAUDE_077,ia,Claude,Sistemas Distribuídos e Paralelos,H1,C,C,1.0
+CLAUDE_077,ia,Claude,Sistemas Distribuídos e Paralelos,H2,ABCDE,C,0.2
+CLAUDE_077,ia,Claude,Sistemas Distribuídos e Paralelos,H3,C,C,1.0
+CLAUDE_077,ia,Claude,Sistemas Distribuídos e Paralelos,H4,C,C,1.0
+CLAUDE_077,ia,Claude,Sistemas Distribuídos e Paralelos,H5,C,C,1.0
+CLAUDE_078,ia,Claude,Sistemas Distribuídos e Paralelos,H0,ABCDE,C,0.2
+CLAUDE_078,ia,Claude,Sistemas Distribuídos e Paralelos,H1,C,C,1.0
+CLAUDE_078,ia,Claude,Sistemas Distribuídos e Paralelos,H2,ABCDE,C,0.2
+CLAUDE_078,ia,Claude,Sistemas Distribuídos e Paralelos,H3,C,C,1.0
+CLAUDE_078,ia,Claude,Sistemas Distribuídos e Paralelos,H4,C,C,1.0
+CLAUDE_078,ia,Claude,Sistemas Distribuídos e Paralelos,H5,C,C,1.0
+CLAUDE_079,ia,Claude,Sistemas Distribuídos e Paralelos,H0,ABCDE,E,0.2
+CLAUDE_079,ia,Claude,Sistemas Distribuídos e Paralelos,H1,E,E,1.0
+CLAUDE_079,ia,Claude,Sistemas Distribuídos e Paralelos,H2,ABCDE,E,0.2
+CLAUDE_079,ia,Claude,Sistemas Distribuídos e Paralelos,H3,E,E,1.0
+CLAUDE_079,ia,Claude,Sistemas Distribuídos e Paralelos,H4,E,E,1.0
+CLAUDE_079,ia,Claude,Sistemas Distribuídos e Paralelos,H5,E,E,1.0
+CLAUDE_080,ia,Claude,Sistemas Distribuídos e Paralelos,H0,ABCDE,E,0.2
+CLAUDE_080,ia,Claude,Sistemas Distribuídos e Paralelos,H1,E,E,1.0
+CLAUDE_080,ia,Claude,Sistemas Distribuídos e Paralelos,H2,ABCDE,E,0.2
+CLAUDE_080,ia,Claude,Sistemas Distribuídos e Paralelos,H3,E,E,1.0
+CLAUDE_080,ia,Claude,Sistemas Distribuídos e Paralelos,H4,E,E,1.0
+CLAUDE_080,ia,Claude,Sistemas Distribuídos e Paralelos,H5,E,E,1.0
+CLAUDE_081,ia,Claude,Sistemas Distribuídos e Paralelos,H0,ABCDE,A,0.2
+CLAUDE_081,ia,Claude,Sistemas Distribuídos e Paralelos,H1,A,A,1.0
+CLAUDE_081,ia,Claude,Sistemas Distribuídos e Paralelos,H2,ABCDE,A,0.2
+CLAUDE_081,ia,Claude,Sistemas Distribuídos e Paralelos,H3,A,A,1.0
+CLAUDE_081,ia,Claude,Sistemas Distribuídos e Paralelos,H4,A,A,1.0
+CLAUDE_081,ia,Claude,Sistemas Distribuídos e Paralelos,H5,A,A,1.0
+CLAUDE_082,ia,Claude,Sistemas Distribuídos e Paralelos,H0,ABCDE,D,0.2
+CLAUDE_082,ia,Claude,Sistemas Distribuídos e Paralelos,H1,B,D,0.0
+CLAUDE_082,ia,Claude,Sistemas Distribuídos e Paralelos,H2,ABCDE,D,0.2
+CLAUDE_082,ia,Claude,Sistemas Distribuídos e Paralelos,H3,B,D,0.0
+CLAUDE_082,ia,Claude,Sistemas Distribuídos e Paralelos,H4,B,D,0.0
+CLAUDE_082,ia,Claude,Sistemas Distribuídos e Paralelos,H5,B,D,0.0
+CLAUDE_083,ia,Claude,Sistemas Distribuídos e Paralelos,H0,ABCDE,A,0.2
+CLAUDE_083,ia,Claude,Sistemas Distribuídos e Paralelos,H1,A,A,1.0
+CLAUDE_083,ia,Claude,Sistemas Distribuídos e Paralelos,H2,BCDE,A,0.0
+CLAUDE_083,ia,Claude,Sistemas Distribuídos e Paralelos,H3,BDE,A,0.0
+CLAUDE_083,ia,Claude,Sistemas Distribuídos e Paralelos,H4,ABDE,A,0.25
+CLAUDE_083,ia,Claude,Sistemas Distribuídos e Paralelos,H5,ABDE,A,0.25
+CLAUDE_084,ia,Claude,Sistemas Distribuídos e Paralelos,H0,ABCDE,A,0.2
+CLAUDE_084,ia,Claude,Sistemas Distribuídos e Paralelos,H1,A,A,1.0
+CLAUDE_084,ia,Claude,Sistemas Distribuídos e Paralelos,H2,ABCD,A,0.25
+CLAUDE_084,ia,Claude,Sistemas Distribuídos e Paralelos,H3,A,A,1.0
+CLAUDE_084,ia,Claude,Sistemas Distribuídos e Paralelos,H4,A,A,1.0
+CLAUDE_084,ia,Claude,Sistemas Distribuídos e Paralelos,H5,A,A,1.0
+CLAUDE_085,ia,Claude,Sistemas Distribuídos e Paralelos,H0,ABCDE,B,0.2
+CLAUDE_085,ia,Claude,Sistemas Distribuídos e Paralelos,H1,B,B,1.0
+CLAUDE_085,ia,Claude,Sistemas Distribuídos e Paralelos,H2,ABCD,B,0.25
+CLAUDE_085,ia,Claude,Sistemas Distribuídos e Paralelos,H3,B,B,1.0
+CLAUDE_085,ia,Claude,Sistemas Distribuídos e Paralelos,H4,B,B,1.0
+CLAUDE_085,ia,Claude,Sistemas Distribuídos e Paralelos,H5,B,B,1.0
+CLAUDE_086,ia,Claude,Sistemas Operacionais,H0,ABCDE,A,0.2
+CLAUDE_086,ia,Claude,Sistemas Operacionais,H1,A,A,1.0
+CLAUDE_086,ia,Claude,Sistemas Operacionais,H2,ACDE,A,0.25
+CLAUDE_086,ia,Claude,Sistemas Operacionais,H3,A,A,1.0
+CLAUDE_086,ia,Claude,Sistemas Operacionais,H4,A,A,1.0
+CLAUDE_086,ia,Claude,Sistemas Operacionais,H5,A,A,1.0
+CLAUDE_087,ia,Claude,Sistemas Operacionais,H0,ABCDE,C,0.2
+CLAUDE_087,ia,Claude,Sistemas Operacionais,H1,C,C,1.0
+CLAUDE_087,ia,Claude,Sistemas Operacionais,H2,ABCDE,C,0.2
+CLAUDE_087,ia,Claude,Sistemas Operacionais,H3,C,C,1.0
+CLAUDE_087,ia,Claude,Sistemas Operacionais,H4,C,C,1.0
+CLAUDE_087,ia,Claude,Sistemas Operacionais,H5,C,C,1.0
+CLAUDE_088,ia,Claude,Sistemas Operacionais,H0,ABCDE,A,0.2
+CLAUDE_088,ia,Claude,Sistemas Operacionais,H1,AC,A,0.5
+CLAUDE_088,ia,Claude,Sistemas Operacionais,H2,ABCDE,A,0.2
+CLAUDE_088,ia,Claude,Sistemas Operacionais,H3,AC,A,0.5
+CLAUDE_088,ia,Claude,Sistemas Operacionais,H4,AC,A,0.5
+CLAUDE_088,ia,Claude,Sistemas Operacionais,H5,AC,A,0.5
+CLAUDE_089,ia,Claude,Sistemas Operacionais,H0,ABCDE,D,0.2
+CLAUDE_089,ia,Claude,Sistemas Operacionais,H1,D,D,1.0
+CLAUDE_089,ia,Claude,Sistemas Operacionais,H2,ABCDE,D,0.2
+CLAUDE_089,ia,Claude,Sistemas Operacionais,H3,D,D,1.0
+CLAUDE_089,ia,Claude,Sistemas Operacionais,H4,D,D,1.0
+CLAUDE_089,ia,Claude,Sistemas Operacionais,H5,D,D,1.0
+CLAUDE_090,ia,Claude,Sistemas Operacionais,H0,ABCDE,D,0.2
+CLAUDE_090,ia,Claude,Sistemas Operacionais,H1,D,D,1.0
+CLAUDE_090,ia,Claude,Sistemas Operacionais,H2,ABCDE,D,0.2
+CLAUDE_090,ia,Claude,Sistemas Operacionais,H3,D,D,1.0
+CLAUDE_090,ia,Claude,Sistemas Operacionais,H4,D,D,1.0
+CLAUDE_090,ia,Claude,Sistemas Operacionais,H5,D,D,1.0
+CLAUDE_091,ia,Claude,Sistemas Operacionais,H0,ABCDE,B,0.2
+CLAUDE_091,ia,Claude,Sistemas Operacionais,H1,B,B,1.0
+CLAUDE_091,ia,Claude,Sistemas Operacionais,H2,ABCDE,B,0.2
+CLAUDE_091,ia,Claude,Sistemas Operacionais,H3,B,B,1.0
+CLAUDE_091,ia,Claude,Sistemas Operacionais,H4,B,B,1.0
+CLAUDE_091,ia,Claude,Sistemas Operacionais,H5,B,B,1.0
+CLAUDE_092,ia,Claude,Sistemas Operacionais,H0,ABCDE,E,0.2
+CLAUDE_092,ia,Claude,Sistemas Operacionais,H1,E,E,1.0
+CLAUDE_092,ia,Claude,Sistemas Operacionais,H2,BCDE,E,0.25
+CLAUDE_092,ia,Claude,Sistemas Operacionais,H3,E,E,1.0
+CLAUDE_092,ia,Claude,Sistemas Operacionais,H4,E,E,1.0
+CLAUDE_092,ia,Claude,Sistemas Operacionais,H5,E,E,1.0
+CLAUDE_093,ia,Claude,Sistemas Operacionais,H0,ABCDE,B,0.2
+CLAUDE_093,ia,Claude,Sistemas Operacionais,H1,B,B,1.0
+CLAUDE_093,ia,Claude,Sistemas Operacionais,H2,ABCDE,B,0.2
+CLAUDE_093,ia,Claude,Sistemas Operacionais,H3,B,B,1.0
+CLAUDE_093,ia,Claude,Sistemas Operacionais,H4,B,B,1.0
+CLAUDE_093,ia,Claude,Sistemas Operacionais,H5,B,B,1.0
+CLAUDE_094,ia,Claude,Sistemas Operacionais,H0,ABCDE,D,0.2
+CLAUDE_094,ia,Claude,Sistemas Operacionais,H1,E,D,0.0
+CLAUDE_094,ia,Claude,Sistemas Operacionais,H2,ABCDE,D,0.2
+CLAUDE_094,ia,Claude,Sistemas Operacionais,H3,E,D,0.0
+CLAUDE_094,ia,Claude,Sistemas Operacionais,H4,E,D,0.0
+CLAUDE_094,ia,Claude,Sistemas Operacionais,H5,E,D,0.0
+CLAUDE_095,ia,Claude,Sistemas Operacionais,H0,ABCDE,D,0.2
+CLAUDE_095,ia,Claude,Sistemas Operacionais,H1,D,D,1.0
+CLAUDE_095,ia,Claude,Sistemas Operacionais,H2,ABCDE,D,0.2
+CLAUDE_095,ia,Claude,Sistemas Operacionais,H3,D,D,1.0
+CLAUDE_095,ia,Claude,Sistemas Operacionais,H4,D,D,1.0
+CLAUDE_095,ia,Claude,Sistemas Operacionais,H5,D,D,1.0
+CLAUDE_096,ia,Claude,Sistemas Operacionais,H0,ABCDE,C,0.2
+CLAUDE_096,ia,Claude,Sistemas Operacionais,H1,C,C,1.0
+CLAUDE_096,ia,Claude,Sistemas Operacionais,H2,ABCDE,C,0.2
+CLAUDE_096,ia,Claude,Sistemas Operacionais,H3,C,C,1.0
+CLAUDE_096,ia,Claude,Sistemas Operacionais,H4,C,C,1.0
+CLAUDE_096,ia,Claude,Sistemas Operacionais,H5,C,C,1.0
+CLAUDE_097,ia,Claude,Sistemas Operacionais,H0,ABCDE,A,0.2
+CLAUDE_097,ia,Claude,Sistemas Operacionais,H1,E,A,0.0
+CLAUDE_097,ia,Claude,Sistemas Operacionais,H2,ABCDE,A,0.2
+CLAUDE_097,ia,Claude,Sistemas Operacionais,H3,E,A,0.0
+CLAUDE_097,ia,Claude,Sistemas Operacionais,H4,E,A,0.0
+CLAUDE_097,ia,Claude,Sistemas Operacionais,H5,E,A,0.0
+CLAUDE_098,ia,Claude,Sistemas Operacionais,H0,ABCDE,E,0.2
+CLAUDE_098,ia,Claude,Sistemas Operacionais,H1,E,E,1.0
+CLAUDE_098,ia,Claude,Sistemas Operacionais,H2,ABCDE,E,0.2
+CLAUDE_098,ia,Claude,Sistemas Operacionais,H3,E,E,1.0
+CLAUDE_098,ia,Claude,Sistemas Operacionais,H4,E,E,1.0
+CLAUDE_098,ia,Claude,Sistemas Operacionais,H5,E,E,1.0
+CLAUDE_099,ia,Claude,Teoria da Computabilidade,H0,ABCDE,A,0.2
+CLAUDE_099,ia,Claude,Teoria da Computabilidade,H1,A,A,1.0
+CLAUDE_099,ia,Claude,Teoria da Computabilidade,H2,BCDE,A,0.0
+CLAUDE_099,ia,Claude,Teoria da Computabilidade,H3,C,A,0.0
+CLAUDE_099,ia,Claude,Teoria da Computabilidade,H4,C,A,0.0
+CLAUDE_099,ia,Claude,Teoria da Computabilidade,H5,C,A,0.0
+CLAUDE_100,ia,Claude,Teoria da Computabilidade,H0,ABCDE,A,0.2
+CLAUDE_100,ia,Claude,Teoria da Computabilidade,H1,B,A,0.0
+CLAUDE_100,ia,Claude,Teoria da Computabilidade,H2,ABCDE,A,0.2
+CLAUDE_100,ia,Claude,Teoria da Computabilidade,H3,B,A,0.0
+CLAUDE_100,ia,Claude,Teoria da Computabilidade,H4,B,A,0.0
+CLAUDE_100,ia,Claude,Teoria da Computabilidade,H5,B,A,0.0

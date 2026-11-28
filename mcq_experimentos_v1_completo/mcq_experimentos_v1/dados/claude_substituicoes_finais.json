@@ -1,0 +1,30 @@
+[
+  {
+    "id": 22,
+    "disciplina": "Arquitetura de Computadores",
+    "assunto": "Lei de Amdahl",
+    "enunciado": "Uma equipe de projeto de processadores dispõe de recursos para aprimorar apenas um de dois componentes. O componente X é responsável por uma pequena fração do tempo total de execução dos programas-alvo, mas pode ser acelerado dezenas de vezes. O componente Y é responsável por uma grande fração desse tempo, mas só pode ser acelerado por um fator modesto. Considerando a Lei de Amdahl, qual é a conclusão mais adequada para orientar a decisão?",
+    "alternativas": {
+      "A": "O componente X deve ser priorizado, pois o ganho global é determinado principalmente pelo maior fator de aceleração obtido em uma parte do sistema, independentemente da fração do tempo que ela representa.",
+      "B": "A decisão é indiferente, pois a Lei de Amdahl afirma que o ganho global depende apenas do número de componentes aprimorados, e não de quanto cada um contribui para o tempo de execução.",
+      "C": "É necessário calcular o ganho global considerando a fração de tempo afetada e o fator de aceleração de cada opção, e o componente Y tende a ser mais vantajoso, pois melhorar o caso frequente costuma render mais que acelerar muito uma parte rara.",
+      "D": "O componente Y deve ser descartado, pois partes que ocupam grande fração do tempo de execução já se encontram próximas do limite de otimização e não admitem melhorias relevantes.",
+      "E": "O componente X é sempre preferível, pois a Lei de Amdahl garante que acelerar uma parte por um fator suficientemente grande elimina a influência das demais partes sobre o tempo total."
+    },
+    "gabarito": "C"
+  },
+  {
+    "id": 79,
+    "disciplina": "Sistemas Distribuídos e Paralelos",
+    "assunto": "Lei de Gustafson",
+    "enunciado": "Um grupo de pesquisa executa simulações em um cluster e, ao aumentar o número de nós, amplia proporcionalmente o tamanho da malha simulada, de modo que o tempo total de execução permaneça aproximadamente constante. O trecho sequencial do programa, como leitura de parâmetros e inicialização, mantém duração aproximadamente fixa. Qual modelo de análise de desempenho descreve melhor essa situação e por quê?",
+    "alternativas": {
+      "A": "A Lei de Amdahl, pois ela supõe que o tamanho do problema cresce com o número de processadores, o que torna o speedup ilimitado.",
+      "B": "A Lei de Amdahl, pois a fração sequencial determina um limite máximo de speedup independentemente de o tamanho do problema ser ampliado.",
+      "C": "A Lei de Little, pois o número médio de tarefas em execução é igual ao produto da taxa de chegada pelo tempo médio de permanência, o que explica o tempo constante.",
+      "D": "A Lei de Moore, pois o aumento do número de nós equivale à duplicação periódica do número de transistores, mantendo o tempo constante.",
+      "E": "A Lei de Gustafson, pois a parcela paralelizável da carga cresce com o número de processadores enquanto a parte sequencial permanece com duração aproximadamente fixa, o que permite um speedup escalado próximo do linear."
+    },
+    "gabarito": "E"
+  }
+]

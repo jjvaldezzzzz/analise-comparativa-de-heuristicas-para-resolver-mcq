@@ -1,0 +1,8 @@
+{
+  "dataset_sha256": "b3859e72f7b060ca531a45a2dbdc95160f28e2b908bbefe260bf952479489fc9",
+  "seed": 20261127,
+  "repeticoes": 30,
+  "bootstrap": 5000,
+  "ic": "percentil de bootstrap por itens; contraste estratificado por disciplina; não implica amostra aleatória populacional",
+  "robustez": "probabilidades exatas invariantes em todas as permutações testadas"
+}

@@ -1,0 +1,15 @@
+{
+  "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+  "sistema": "Windows-11-10.0.26200-SP0",
+  "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "cpus_logicas": 8,
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "seed": 20261127,
+  "repeticoes": 12,
+  "alvo_bloco_ns": 2000000,
+  "tempo": "por lote, sem geração, I/O, instrumentação ou criação RNG; inclui loop Python",
+  "memoria": "pico de alocações Python durante uma execução do lote; não RSS; RNG e entrada pré-alocados",
+  "operacoes": "chamadas de estatisticas e caracteres/tokens de entrada examinados; não contagem de todas as instruções",
+  "instancias": "semente por repetição/configuração; mesmos lotes entre métodos"
+}
